@@ -12,6 +12,49 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="/css/style.css?v=5">
   <script src="https://kit.fontawesome.com/2ad381089d.js" crossorigin="anonymous" defer></script>
+
+  <style>
+    /* Dark Mode Toggle Button & Badge Enhancements */
+    .dark-mode-toggle-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--bg-pill, #262930);
+      border: 1px solid var(--border-subtle, #3a3f4b);
+      color: var(--text-primary, #f3f4f6);
+      padding: 5px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 500;
+      transition: all 0.2s ease;
+    }
+    .dark-mode-toggle-btn:hover {
+      border-color: #60a5fa;
+    }
+    .dark-mode-toggle-btn.active {
+      background: #1e293b;
+      border-color: #38bdf8;
+      color: #38bdf8;
+    }
+    .dark-mode-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 11px;
+      font-weight: 600;
+      color: #38bdf8;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      padding: 2px 7px;
+      border-radius: 999px;
+      margin-left: 6px;
+    }
+    .preview-modal-stage.dark-stage {
+      background: #0b0d10 !important;
+      transition: background 0.25s ease;
+    }
+  </style>
 </head>
 
 <body class="greyer w3-content" style="max-width:1600px">
@@ -230,18 +273,26 @@
 
   </main>
 
-  <!-- Interactive Desktop / Mobile Preview Modal -->
+  <!-- Interactive Desktop / Mobile / Dark Mode Preview Modal -->
   <div id="previewModal" class="preview-modal-backdrop" onclick="closePreviewOnBackdrop(event)">
     <div class="preview-modal-box">
-      <div class="preview-modal-toolbar">
+      <div class="preview-modal-toolbar" style="flex-wrap:wrap; gap:10px;">
         <h4 id="previewModalTitle" class="preview-modal-title">Email Preview</h4>
 
-        <div class="viewport-toggle-group">
-          <button type="button" id="btnDesktopView" class="viewport-btn active" onclick="setViewport('desktop')">
-            <i class="fa fa-desktop"></i> Desktop (640px)
-          </button>
-          <button type="button" id="btnMobileView" class="viewport-btn" onclick="setViewport('mobile')">
-            <i class="fa fa-mobile"></i> Mobile (375px)
+        <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+          <div class="viewport-toggle-group">
+            <button type="button" id="btnDesktopView" class="viewport-btn active" onclick="setViewport('desktop')">
+              <i class="fa fa-desktop"></i> Desktop (640px)
+            </button>
+            <button type="button" id="btnMobileView" class="viewport-btn" onclick="setViewport('mobile')">
+              <i class="fa fa-mobile"></i> Mobile (375px)
+            </button>
+          </div>
+
+          <!-- Dark Mode Toggle (Shown for emails with dark mode support) -->
+          <button type="button" id="btnDarkModeToggle" class="dark-mode-toggle-btn" onclick="toggleEmailDarkMode()" aria-pressed="false" title="Toggle Email Dark Mode Preview">
+            <i id="darkModeIcon" class="fa fa-moon-o"></i>
+            <span id="darkModeLabel">Dark Mode: Off</span>
           </button>
         </div>
 
@@ -255,7 +306,7 @@
         </div>
       </div>
 
-      <div class="preview-modal-stage">
+      <div id="previewModalStage" class="preview-modal-stage">
         <iframe id="previewIframe" class="preview-iframe" src="" title="Live HTML Email Preview"></iframe>
       </div>
     </div>
@@ -271,6 +322,7 @@
         file: "emailtemplate6.html",
         thumb: "https://felixzavala.com/assets/img/ZenniCryptoThumb_400x460.jpg",
         tags: ["Animated GIF", "Dark Mode", "VML Outlook"],
+        hasDarkMode: true,
         lazy: false
       },
       {
@@ -279,6 +331,7 @@
         file: "emailtemplate7.html",
         thumb: "https://felixzavala.com/img/AbandonedCart400x460.jpg",
         tags: ["Responsive", "Dynamic Block", "Litmus Tested"],
+        hasDarkMode: false,
         lazy: false
       },
       {
@@ -287,6 +340,7 @@
         file: "emailtemplate4.html",
         thumb: "https://felixzavala.com/img/HCO-Preview400x460.jpg",
         tags: ["WCAG Accessible", "Fluid Hybrid", "CAN-SPAM"],
+        hasDarkMode: false,
         lazy: false
       },
       {
@@ -295,6 +349,7 @@
         file: "emailtemplate3.html",
         thumb: "https://felixzavala.com/img/NeoTechEmailPreview400x460.jpg",
         tags: ["Modular Layout", "HubSpot Ready", "Cross-Client QA"],
+        hasDarkMode: true,
         lazy: false
       },
       {
@@ -303,6 +358,7 @@
         file: "emailtemplate8.html",
         thumb: "https://felixzavala.com/img/kidsbooks400x460.jpg",
         tags: ["HTML5/CSS3", "Mobile-First", "CTA Optimization"],
+        hasDarkMode: false,
         lazy: true
       },
       {
@@ -311,6 +367,7 @@
         file: "emailtemplate5.html",
         thumb: "https://felixzavala.com/img/Gamestore_preview400x460.jpg",
         tags: ["Multi-Column", "Responsive Stack", "Mailchimp Ready"],
+        hasDarkMode: false,
         lazy: true
       },
       {
@@ -319,6 +376,7 @@
         file: "emailtemplate9.html",
         thumb: "https://felixzavala.com/img/GWFundraiser400x460.jpg",
         tags: ["High Contrast", "Bulletproof CTA", "Email on Acid"],
+        hasDarkMode: false,
         lazy: true
       },
       {
@@ -327,34 +385,40 @@
         file: "emailtemplate1.html",
         thumb: "https://felixzavala.com/img/modernsimplethumb400x460.jpg",
         tags: ["Clean Typography", "SFMC Ready", "Lightweight Code"],
+        hasDarkMode: true,
         lazy: true
       }
     ];
 
-    document.getElementById("emailGrid").innerHTML = emailProjects.map(p => {
+    let isEmailDarkMode = false;
+
+    document.getElementById("emailGrid").innerHTML = emailProjects.map((p, idx) => {
       const liveUrl = `https://felixzavala.com/${p.file}`;
       const modalTitle = `${p.title} — ${p.subtitle}`;
       const lazyAttr = p.lazy ? ' loading="lazy"' : '';
       const tagsHtml = p.tags.map(t => `<span class="tech-tag">${t}</span>`).join("");
+      const darkBadge = p.hasDarkMode
+        ? `<span class="dark-mode-badge" title="Supports Dark Mode Preview"><i class="fa fa-moon-o"></i> Dark Mode</span>`
+        : "";
 
       return `
         <div class="w3-col l3 m6 s12" style="margin-bottom:24px;">
           <div class="project-card">
-            <div class="project-thumb-link" onclick="openPreview('${modalTitle}', '${liveUrl}', 'desktop')">
+            <div class="project-thumb-link" onclick="openPreview('${modalTitle}', '${liveUrl}', 'desktop', ${p.hasDarkMode})">
               <img src="${p.thumb}" alt="${p.title} ${p.subtitle}" width="400" height="460"${lazyAttr}>
             </div>
             <div class="card-header-row">
-              <p class="imgTitle">${p.title}</p>
+              <p class="imgTitle">${p.title}${darkBadge}</p>
               <div class="device-icons">
-                <button type="button" class="device-btn" title="Desktop Preview" aria-label="Desktop preview for ${p.title}" onclick="openPreview('${modalTitle}', '${liveUrl}', 'desktop')"><i class="fa fa-desktop"></i></button>
-                <button type="button" class="device-btn" title="Mobile Preview" aria-label="Mobile preview for ${p.title}" onclick="openPreview('${modalTitle}', '${liveUrl}', 'mobile')"><i class="fa fa-mobile"></i></button>
+                <button type="button" class="device-btn" title="Desktop Preview" aria-label="Desktop preview for ${p.title}" onclick="openPreview('${modalTitle}', '${liveUrl}', 'desktop', ${p.hasDarkMode})"><i class="fa fa-desktop"></i></button>
+                <button type="button" class="device-btn" title="Mobile Preview" aria-label="Mobile preview for ${p.title}" onclick="openPreview('${modalTitle}', '${liveUrl}', 'mobile', ${p.hasDarkMode})"><i class="fa fa-mobile"></i></button>
               </div>
             </div>
             <p class="project-subtitle">${p.subtitle}</p>
             <div class="tag-group">${tagsHtml}</div>
             <div class="card-actions">
               <a href="${REPO_BASE}${p.file}" target="_blank" rel="noopener" aria-label="View source code for ${p.title}"><i class="fa fa-code"></i> View Source</a>
-              <button type="button" aria-label="Open live preview for ${p.title}" onclick="openPreview('${modalTitle}', '${liveUrl}', 'desktop')"><i class="fa fa-eye"></i> Preview</button>
+              <button type="button" aria-label="Open live preview for ${p.title}" onclick="openPreview('${modalTitle}', '${liveUrl}', 'desktop', ${p.hasDarkMode})"><i class="fa fa-eye"></i> Preview</button>
             </div>
           </div>
         </div>
@@ -371,13 +435,97 @@
       document.getElementById("myOverlay").style.display = "none";
     }
 
-    function openPreview(title, url, mode) {
+    function openPreview(title, url, mode, hasDarkMode = false) {
+      const iframe = document.getElementById("previewIframe");
+      const toggleBtn = document.getElementById("btnDarkModeToggle");
+
       document.getElementById("previewModalTitle").textContent = title;
-      document.getElementById("previewIframe").src = url;
       document.getElementById("previewNewTabLink").href = url;
+
+      // Reset dark mode to Off on open and show/hide button based on email capability
+      isEmailDarkMode = false;
+      updateDarkModeButtonUI();
+      toggleBtn.style.display = hasDarkMode ? "inline-flex" : "none";
+
+      iframe.onload = function() {
+        applyDarkModeToIframe(isEmailDarkMode);
+      };
+
+      iframe.src = url;
       setViewport(mode || "desktop");
       document.getElementById("previewModal").classList.add("active");
       document.body.style.overflow = "hidden";
+    }
+
+    function toggleEmailDarkMode() {
+      isEmailDarkMode = !isEmailDarkMode;
+      updateDarkModeButtonUI();
+      applyDarkModeToIframe(isEmailDarkMode);
+    }
+
+    function updateDarkModeButtonUI() {
+      const btn = document.getElementById("btnDarkModeToggle");
+      const icon = document.getElementById("darkModeIcon");
+      const label = document.getElementById("darkModeLabel");
+      const stage = document.getElementById("previewModalStage");
+
+      if (isEmailDarkMode) {
+        btn.classList.add("active");
+        btn.setAttribute("aria-pressed", "true");
+        icon.className = "fa fa-sun-o";
+        label.textContent = "Dark Mode: On";
+        stage.classList.add("dark-stage");
+      } else {
+        btn.classList.remove("active");
+        btn.setAttribute("aria-pressed", "false");
+        icon.className = "fa fa-moon-o";
+        label.textContent = "Dark Mode: Off";
+        stage.classList.remove("dark-stage");
+      }
+    }
+
+    function applyDarkModeToIframe(enable) {
+      const iframe = document.getElementById("previewIframe");
+      try {
+        const doc = iframe.contentDocument || iframe.contentWindow.document;
+        if (!doc || !doc.head) return;
+
+        const existingStyle = doc.getElementById("portfolio-dark-mode-sim");
+        if (existingStyle) existingStyle.remove();
+
+        if (enable) {
+          doc.documentElement.style.colorScheme = "dark";
+
+          // Extract any @media (prefers-color-scheme: dark) rules inside the email and activate them
+          let extractedDarkRules = "";
+          Array.from(doc.styleSheets).forEach(sheet => {
+            try {
+              Array.from(sheet.cssRules || []).forEach(rule => {
+                if (rule.media && rule.media.mediaText.includes("prefers-color-scheme: dark")) {
+                  Array.from(rule.cssRules || []).forEach(innerRule => {
+                    extractedDarkRules += innerRule.cssText + "\n";
+                  });
+                }
+              });
+            } catch (e) { /* Ignore cross-origin stylesheet restrictions */ }
+          });
+
+          const styleTag = doc.createElement("style");
+          styleTag.id = "portfolio-dark-mode-sim";
+          styleTag.textContent = extractedDarkRules || `
+            html, body { background-color: #121417 !important; color: #f3f4f6 !important; }
+            table, td, th { background-color: #1c1f24 !important; color: #e5e7eb !important; border-color: #2f3540 !important; }
+            h1, h2, h3, h4, p, span, li { color: #f3f4f6 !important; }
+            a { color: #38bdf8 !important; }
+          `;
+          doc.head.appendChild(styleTag);
+        } else {
+          doc.documentElement.style.colorScheme = "light";
+        }
+      } catch (err) {
+        // Fallback if previewed across different origins
+        iframe.style.filter = enable ? "invert(0.9) hue-rotate(180deg)" : "none";
+      }
     }
 
     function setViewport(mode) {
@@ -399,6 +547,8 @@
     function closePreview() {
       document.getElementById("previewModal").classList.remove("active");
       document.getElementById("previewIframe").src = "";
+      document.getElementById("previewModalStage").classList.remove("dark-stage");
+      isEmailDarkMode = false;
       document.body.style.overflow = "";
     }
 
