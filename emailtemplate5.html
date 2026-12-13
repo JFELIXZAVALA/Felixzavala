@@ -1,491 +1,411 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office" lang="en" xml:lang="en" style="color-scheme: light dark; supported-color-schemes: light dark;" class="dm-background--222222">
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office" lang="en" xml:lang="en">
 
 <head>
-
-
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="format-detection" content="telephone=no, date=no, address=no, email=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=yes">
+    <meta name="format-detection" content="telephone=no, date=no, address=no, email=no, url=no">
     <meta name="x-apple-disable-message-reformatting">
+    <meta name="color-scheme" content="dark">
+    <meta name="supported-color-schemes" content="dark">
 
-  
-    <!-- Browser Tabs -->
-    <title>Gamestore Warehouse</title>
+    <title>Gamestore Warehouse — Epic Loot Drops Await</title>
 
+    <!-- Fonts -->
+    <!--[if !mso]><!-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <!--<![endif]-->
 
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-            <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
-        <link href="https://use.typekit.net/dos7trz.css" rel="stylesheet">
+    <!-- Base & Reset Styles -->
+    <style>
+        html * { box-sizing: border-box; }
+        *, *::before, *::after { box-sizing: inherit; }
+        body { margin: 0 auto !important; padding: 0 !important; width: 100% !important; background-color: #121417; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; font-family: 'Roboto', Arial, sans-serif; }
+        table, td, th { mso-table-lspace: 0pt; mso-table-rspace: 0pt; border-collapse: collapse; }
+        img { border: 0; height: auto; line-height: 100%; outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; }
+        p, h1, h2, h3 { margin: 0; padding: 0; }
+        a { text-decoration: none; }
+        .hover-btn:hover { background-color: #3be3ff !important; }
+        .hover-link:hover { color: #ffffff !important; border-bottom-color: #ffffff !important; }
+    </style>
+
+    <!-- Outlook Specific -->
+    <!--[if mso]>
         <style>
-            @import url('https://use.typekit.net/mfu8ybq.css');
+            table, td, th, h1, h2, h3, p, span, strong, b, a { font-family: Arial, sans-serif !important; mso-hyphenate: none !important; }
         </style>
+    <![endif]-->
+    <!--[if gte mso 9]><xml>
+        <o:OfficeDocumentSettings>
+            <o:AllowPNG/>
+            <o:PixelsPerInch>96</o:PixelsPerInch>
+        </o:OfficeDocumentSettings>
+    </xml><![endif]-->
 
-    <!-- Media Queries -->
+    <!-- Media Queries (Aligned to 640px Container) -->
     <style>
-        @media only screen and (max-width: 600px) {
-            .m--hide {display: none !important; line-height: 0px !important;}
-            .m--show {max-height: none !important; width: 100% !important; display: inline !important;}
-            .m--stack {width: 100% !important; display: block !important; min-width: 0px !important; max-width: 100% !important; clear: both !important;}
-            .m-display--block {display: block !important;}
-            .m-width--auto {width: auto !important;}
-            .m-width--100p {width: 100% !important;}
-            .m-width--20 {width: 20px !important;}
-            .m-height--auto {height: auto !important;}
-            .m-pad--0 {padding: 0px !important;}
-            .m-pad-tb--0 {padding-top: 0px !important; padding-bottom: 0px !important;}
-            .m-pad-lr--0 {padding-left: 0px !important; padding-right: 0px !important;}
-            .m-pad-t--0 {padding-top: 0px !important;}
-            .m-pad-t--5 {padding-top: 5px !important;}
-            .m-pad-t--10 {padding-top: 10px !important;}
-            .m-pad-t--15 {padding-top: 15px !important;}
-            .m-pad-t--20 {padding-top: 20px !important;}
-            .m-pad-t--40 {padding-top: 40px !important;}
-            .m-pad-b--0 {padding-bottom: 0px !important;}
-            .m-pad-b--40 {padding-bottom: 40px !important;}
-            .m-pad-lr--20 {padding-left: 20px !important; padding-right: 20px !important;}
-            .m-float--left {float: left !important;}
-            .m-float--center {float: inherit !important;}
-            .m-float--right {float: right !important;}
-            .m-textAlign--left {text-align: left !important;}
-            .m-textAlign--center {text-align: center !important;}
-            .m-textAlign--right {text-align: right !important;}
-            .m-margin--0-auto {margin: 0px auto !important;}
-            .m-margin-r--0 {margin-right: 0px !important;}
-            .m-border--none {border: none !important;}
-            .m-fontSize--16 {font-size: 16px !important;}
-            .m-background--container {width: 100vw !important; height: auto !important; background-size: 100% !important; background-position: top center !important; background-color: #FFFFFF !important;}
-            .m-background--overlay {height: auto !important; display: block !important; margin-top: 67vw !important;}
-            .m-background--overlay-55 {height: auto !important; display: block !important; margin-top: 55vw !important;}
-            
+        @media only screen and (max-width: 640px) {
+            .m-hide { display: none !important; line-height: 0px !important; }
+            .m-stack { width: 100% !important; display: block !important; min-width: 0px !important; max-width: 100% !important; }
+            .m-width--100p { width: 100% !important; max-width: 100% !important; }
+            .m-pad-t--36 { padding-top: 36px !important; }
+            .m-pad-lr--20 { padding-left: 20px !important; padding-right: 20px !important; }
+            .m-float--center { float: none !important; margin: 0 auto !important; }
+            .m-textAlign--center { text-align: center !important; }
+            .m-h1 { font-size: 28px !important; line-height: 1.2 !important; }
         }
     </style>
-
-    <style>
-        @media (prefers-color-scheme: dark) {
-            .dm-background--222222 {background-color: #222222 !important;}
-            .dm-color--1A1A1A {color: #1A1A1A !important;}
-            .dm-color--FFFFFF {color: #FFFFFF !important;}
-            .dm-border--1A1A1A {border-color: #1A1A1A !important;}
-            .dm--image {display: block !important;}
-            .lm--image {display: none; display: none !important;}
-        }
-        [data-ogsc] .dm-background--222222 {background-color: #222222 !important;}
-        [data-ogsc] .dm-color--1A1A1A {color: #1A1A1A !important;}
-        [data-ogsc] .dm-color--FFFFFF {color: #FFFFFF !important;}
-        [data-ogsc] .dm-border--1A1A1A {border-color: #1A1A1A !important;}
-        [data-ogsc] .dm--image {display: block !important;}
-        [data-ogsc] .lm--image {display: none; display: none !important;}
-    </style>
-
 </head>
 
-<body id="body" class="dm-background--222222" style="width: 100%; padding: 0px; margin: 0px auto;">
+<body id="body" style="width: 100%; padding: 0; margin: 0 auto; background-color: #121417;">
 
-    <div style="display: none; max-height: 0px; overflow: hidden;" aria-hidden="true">The Gamestore!</div>
+    <!-- START: Preheader -->
+    <div style="display: none; max-height: 0px; overflow: hidden;" aria-hidden="true">Upgrade your battlestation—RGB headsets, wireless mice, and mechanical keyboards starting at $14.99.</div>
+    <!--[if !mso]><!-->
+    <div style="display: none; max-height: 0px; overflow: hidden;" aria-hidden="true">
+    &nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;<wbr>&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;<wbr>&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;<wbr>&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;<wbr>&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;<wbr>&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;</div>
+    <!--<![endif]-->
+    <!-- END: Preheader -->
 
-    <div role="article" aria-roledescription="email" aria-label="SubjectLineHere" lang="en" style="font-size: 1rem;">
+    <!-- START: Accessible Article -->
+    <div role="article" aria-roledescription="email" aria-label="Gamestore Warehouse: Epic Loot Drops Await You" lang="en" style="font-size: 1rem;">
 
-        <table class="m-width--100p m-float--center" width="100%" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%; margin: 0px auto; float: none;">
+        <!-- START: Email Wrapper -->
+        <table width="100%" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%; margin: 0 auto; background-color: #121417;">
             <tr>
-                <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; mso-line-height-rule: exactly;">
+                <td width="100%" align="center" style="padding: 20px 10px;">
 
-                    <table class="m-width--100p m-float--center" width="640" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 640px; max-width: 640px; margin: 0px auto; float: none;">
+                    <!-- START: Email Container (640px) -->
+                    <table class="m-width--100p" width="640" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 640px; max-width: 640px; margin: 0 auto; background-color: #000000; border: 1px solid #1E242B;">
 
+                        <!-- START: Header -->
                         <tr>
-                            <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; mso-line-height-rule: exactly;">
-                                <table class="m-width--100p m-float--center" width="100%" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%; margin: 0px auto; float: none;">
-
-                                   <tr>
-                                    <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-top: 20px; mso-line-height-rule: exactly; background-color: #000000;">
-                                        <table class="m-width--100p m-float--center" width="100%" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="width: 100%; margin: 0px auto;">
-                                            <tr>
-                                                <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-bottom: 10px; padding-left: 20px; padding-right: 20px; mso-line-height-rule: exactly; background-color: #000000;">
-                                                    <table class="m-width--100p m-float--center" width="100%" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="width: 100%; margin: 0px auto;">
-                                                        <tr>
-                                                            <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; mso-line-height-rule: exactly;">
-                                                                <table class="m-width--100p m-float--center" width="100%" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="width: 100%; margin: 0px auto; float: none;">
-                                                                    <tr>
-                                                                   
-                                                                        <td class="m--stack m-textAlign--center m-pad-t--5" width="50%" align="center" border="0" style="width: 50%; padding: 0px; vertical-align: middle; mso-line-height-rule: exactly;">
-                                                                            <p class="m-text--p m-textAlign--center" style="padding: 0px; margin: 0px; font-family: 'Roboto', Arial, sans-serif; font-size: 10px; font-weight: 400; color: #ffffff; mso-line-height-alt: 13px; line-height: 1.3; letter-spacing: normal; text-align: right;"><a href="#" target="_blank" style="font-family: 'Roboto', Arial, sans-serif; color: #8E969E; text-decoration: none;" name="Header_ViewOnline_link">View in Browser&nbsp;&rsaquo;</a></p>
-                                                                         
-                                                                        </td>
-                                                                    </tr>
-                                                                </table>
-                                                            </td>
-                                                        </tr>
-                                                        <tr>
-                                                            <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-top: 10px; mso-line-height-rule: exactly;"><a href="#" target="_blank" style="" name="Header_LogoName_image" alias="Header_LogoName_image"><img class="m-width--100p" src="https://felixzavala.com/img/GameStoreLogo.png" border="0" style="display: block; margin: 0px auto; max-width: 150px; " width="150" height="" alt=""></a>
-                                                            </td>
-                                                        </tr>
-                                                    </table>
-                                                </td>
-                                            </tr>
-                                        </table>
-                                    </td>
-                                   </tr>
-
+                            <td class="m-pad-lr--20" style="padding: 18px 28px 14px 28px; background-color: #000000;">
+                                <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                    <!-- Top Utility Bar -->
+                                    <tr>
+                                        <td class="m-stack m-textAlign--center" width="50%" align="left" style="width: 50%;">
+                                            <p class="m-textAlign--center" style="font-family: 'Roboto', Arial, sans-serif; font-size: 11px; font-weight: 500; color: #04D9FF; letter-spacing: 1px; text-transform: uppercase; text-align: left;">
+                                                PC GEAR &amp; GAMING HARDWARE
+                                            </p>
+                                        </td>
+                                        <td class="m-stack m-textAlign--center" width="50%" align="right" style="width: 50%;">
+                                            <p class="m-textAlign--center" style="font-family: 'Roboto', Arial, sans-serif; font-size: 11px; font-weight: 400; color: #8E969E; text-align: right;">
+                                                <a href="#SPCLICKTOVIEW" target="_blank" style="color: #8E969E; text-decoration: underline;" name="Header_ViewOnline_link" xt="SPCLICKTOVIEW">View in Browser &rsaquo;</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                    <!-- Centered Logo -->
+                                    <tr>
+                                        <td colspan="2" align="center" style="padding-top: 16px;">
+                                            <a href="#" target="_blank" name="Header_LogoName_image" alias="Header_LogoName_image">
+                                                <img src="https://felixzavala.com/img/GameStoreLogo.png" width="150" alt="Gamestore Warehouse" style="display: block; margin: 0 auto; width: 150px; max-width: 150px; height: auto; border: 0;">
+                                            </a>
+                                        </td>
+                                    </tr>
                                 </table>
                             </td>
                         </tr>
+                        <!-- END: Header -->
 
+                        <!-- START: Hero Image -->
                         <tr>
-                            <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-top: 10px; padding-bottom: 80px; mso-line-height-rule: exactly; background-color: #000000;">
-                                <table class="m-width--100p m-float--center" width="100%" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%; margin: 0px auto; float: none;">
+                            <td width="100%" align="center" style="padding-top: 10px; background-color: #000000;">
+                                <a href="#" target="_blank" name="Hero_image">
+                                    <img class="m-width--100p" src="https://felixzavala.com/img/PC_Accessories-.jpg" width="640" alt="RGB PC Gaming Accessories Setup" style="display: block; margin: 0 auto; width: 100%; max-width: 640px; height: auto; border: 0;">
+                                </a>
+                            </td>
+                        </tr>
+                        <!-- END: Hero Image -->
 
-                                    <tr>
-                                        <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-top: 20px; mso-line-height-rule: exactly;">
-                                            <table class="m-width--100p m-float--center" width="100%" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="width: 100%; margin: 0px auto; float: none;">
-                                                <tr>
-                                                    <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; mso-line-height-rule: exactly;">
-                                                        <table class="m-width--100p m-float--center" width="100%" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="width: 100%; margin: 0px auto; float: none;">
-                                                            <tr>
-                                                                <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; mso-line-height-rule: exactly;"><a href="#" target="_blank" style="" name="ImageName_image" alias="ImageName_image"><img class="m-width--100p" src="https://felixzavala.com/img/PC_Accessories-.jpg" border="0" style="display: block; margin: 0px auto; max-width: 640px;" width="640" height="" alt=""></a>
-                                                                </td>
-                                                            </tr>
-                                                        </table>
-                                                    </td>
-                                                </tr>
-                                            </table>
-                                        </td>
-                                    </tr>
-                                    <tr>
-                                        <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-top: 50px; mso-line-height-rule: exactly;">
-                                            <table class="m-width--100p m-float--center" width="100%" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="width: 100%; margin: 0px auto; float: none;">
-                                                <tr>
-                                                    <td class="m-pad-lr--20" width="100%" align="center" border="0" style="width: 100%; padding: 0px 40px; mso-line-height-rule: exactly;">
-                                                        <h1 class="m-text--h1" style="padding: 0px; margin: 0px; font-family: 'Roboto', Arial, sans-serif; font-size: 32px; font-weight: 700; color: #ffffff; mso-line-height-alt: 32px; line-height: 1.0; letter-spacing: normal; text-align: center;">Epic <span style=" color: #04D9FF;">Loot Drops</span> Await You!</h1>
-                                                        <p class="m-text--p" style="padding: 0px; margin: 0px; margin-top: 10px; font-family: 'Roboto', Arial, sans-serif; font-size: 16px; font-weight: 400; color: #ffffff; mso-line-height-alt: 23px; line-height: 1.4; letter-spacing: normal; text-align: center;">We have the PC gaming accessories you want at prices that you'll love.</p>
-                                                    </td>
-                                                </tr>
-                                            </table>
-                                        </td>
-                                    </tr>
-                                    <tr>
-                                        <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-top: 50px; mso-line-height-rule: exactly;">
-                                            <table class="m-width--100p m-float--center" width="100%" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="width: 100%; margin: 0px auto; float: none;">
-                                                <tr>
-                                                    <td width="100%" align="center" border="0" style="width: 100%; padding: 0px 34px; mso-line-height-rule: exactly;">
-                                                        <table class="m-width--100p m-float--center" width="100%" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="width: 100%; margin: 0px auto; float: none;">
-                                                            <tr>
-                                                                <td class="m--stack" width="275" align="center" border="0" style="width: 275px; padding: 0px; mso-line-height-rule: exactly; vertical-align: top;">
-                                                                    <table class="m-width--100p m-float--center" width="100%" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="width: 100%; margin: 0px auto; float: none;">
-                                                                        <tr>
-                                                                            <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; mso-line-height-rule: exactly;"><a href="#" target="_blank" style="" name="ImageName_image" alias="ImageName_image"><img class="m-width--100p" src="https://felixzavala.com/img/gaming-headset-.jpg" border="0" style="display: block; margin: 0px auto; max-width: 550px;" width="275" height="" alt=""></a>
-                                                                            </td>
-                                                                        </tr>
-                                                                        <tr>
-                                                                            <td class="m-pad-lr--20" width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-top: 20px; mso-line-height-rule: exactly;">
-                                                                                <p class="m-text--eyebrow m-textAlign--center" style="padding: 0px; margin: 0px; font-family: 'Roboto', Arial, sans-serif; font-size: 12px; font-weight: 700; color: #04D9FF; mso-line-height-alt: 17px; line-height: 1.4; letter-spacing: normal; text-align: left;">$39.99 USD </p>
-                                                                                <h3 class="m-text--h3 m-textAlign--center" style="padding: 0px; margin: 0px; margin-top: 5px; font-family: 'Roboto', Arial, sans-serif; font-size: 16px; font-weight: 700; color: #FFFFFF; mso-line-height-alt: 23px; line-height: 1.4; letter-spacing: normal; text-align: left;">Pro Gaming Headset</h3>
-                                                                                <p class="m-text--p m-textAlign--center" style="padding: 0px; margin: 0px; margin-top: 10px; font-family: 'Roboto', Arial, sans-serif; font-size: 14px; font-weight: 400; color: #FFFFFF; mso-line-height-alt: 20px; line-height: 1.4; letter-spacing: normal; text-align: left;">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus.</p>
-                                                                            </td>
-                                                                        </tr>
-                                                                        <tr>
-                                                                            <td class="m-pad-lr--20" width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-top: 15px; mso-line-height-rule: exactly;">
-                                                                                <table class="m-float--center" width="" align="left" border="0" cellpadding="0" cellspacing="0" role="presentation" style="margin: 0px auto; float: left;">
-                                                                                    <tr>
-                                                                                        <td class="m-text--link" width="100%" align="center" border="0" style="width: 100%; padding: 0px; mso-line-height-rule: exactly; font-family: 'Roboto', Arial, sans-serif; font-size: 14px; font-weight: 700; color: #04D9FF; mso-line-height-alt: 21px; line-height: 1.5; letter-spacing: normal; text-align: center; border-bottom: 2px solid #04D9FF;"><a href="#" target="_blank" style="font-family: 'Roboto', Arial, sans-serif; color: #04D9FF; text-decoration: none;" name="LinkName_link" alias="LinkName_link">BUY NOW › </a>
-                                                                                        </td>
-                                                                                    </tr>
-                                                                                </table>
-                                                                            </td>
-                                                                        </tr>
-                                                                  
-                                                                    </table>
-                                                                </td>
-                                                                <td class="m--hide" width="20" align="center" border="0" style="width: 20px; padding: 0px 0px 0px; text-align: center; vertical-align: top;">&nbsp;</td>
-                                                                <td class="m--stack m-pad-t--40" width="275" align="center" border="0" style="width: 275px; padding: 0px; mso-line-height-rule: exactly; vertical-align: top;">
-                                                                    <table class="m-width--100p m-float--center" width="100%" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="width: 100%; margin: 0px auto; float: none;">
-                                                                        <tr>
-                                                                            <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; mso-line-height-rule: exactly;"><a href="#" target="_blank" style="" name="ImageName_image" alias="ImageName_image"><img class="m-width--100p" src="https://felixzavala.com/img/RGB-Gaming-Headset-Stand-.jpg" border="0" style="display: block; margin: 0px auto; max-width: 550px;" width="275" height="" alt=""></a>
-                                                                            </td>
-                                                                        </tr>
-                                                                        <tr>
-                                                                            <td class="m-pad-lr--20" width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-top: 20px; mso-line-height-rule: exactly;">
-                                                                                <p class="m-text--eyebrow m-textAlign--center" style="padding: 0px; margin: 0px; font-family: 'Roboto', Arial, sans-serif; font-size: 12px; font-weight: 700; color: #04D9FF; mso-line-height-alt: 17px; line-height: 1.4; letter-spacing: normal; text-align: left;">$14.99 USD</p>
-                                                                                <h3 class="m-text--h3 m-textAlign--center" style="padding: 0px; margin: 0px; margin-top: 5px; font-family: 'Roboto', Arial, sans-serif; font-size: 16px; font-weight: 700; color: #FFFFFF; mso-line-height-alt: 23px; line-height: 1.4; letter-spacing: normal; text-align: left;"> RGB Headset Stand</h3>
-                                                                                <p class="m-text--p m-textAlign--center" style="padding: 0px; margin: 0px; margin-top: 10px; font-family: 'Roboto', Arial, sans-serif; font-size: 14px; font-weight: 400; color: #FFFFFF; mso-line-height-alt: 20px; line-height: 1.4; letter-spacing: normal; text-align: left;"> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus.</p>
-                                                                            </td>
-                                                                        </tr>
-                                                                        <tr>
-                                                                            <td class="m-pad-lr--20" width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-top: 15px; mso-line-height-rule: exactly;">
-                                                                                <table class="m-float--center" width="" align="left" border="0" cellpadding="0" cellspacing="0" role="presentation" style="margin: 0px auto; float: left;">
-                                                                                    <tr>
-                                                                                        <td class="m-text--link" width="100%" align="center" border="0" style="width: 100%; padding: 0px; mso-line-height-rule: exactly; font-family: 'Roboto', Arial, sans-serif; font-size: 14px; font-weight: 700; color: #04D9FF; mso-line-height-alt: 21px; line-height: 1.5; letter-spacing: normal; text-align: center; border-bottom: 2px solid #04D9FF;"><a href="#" target="_blank" style="font-family: 'Roboto', Arial, sans-serif; color: #04D9FF; text-decoration: none;" name="LinkName_link" alias="LinkName_link">
-                                                                                            BUY NOW ›</a>
-                                                                                        </td>
-                                                                                    </tr>
-                                                                                </table>
-                                                                            </td>
-                                                                        </tr>
-                                                                
-                                                                    </table>
-                                                                </td>
-                                                            </tr>
-                                                        </table>
-                                                    </td>
-                                                </tr>
-                                            </table>
-                                        </td>
-                                    </tr>
-                                    <tr>
-                                        <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-top: 50px; mso-line-height-rule: exactly;">
-                                            <table class="m-width--100p m-float--center" width="100%" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="width: 100%; margin: 0px auto; float: none;">
-                                                <tr>
-                                                    <td width="100%" align="center" border="0" style="width: 100%; padding: 0px 34px; mso-line-height-rule: exactly;">
-                                                        <table class="m-width--100p m-float--center" width="100%" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="width: 100%; margin: 0px auto; float: none;">
-                                                            <tr>
-                                                                <td class="m--stack" width="275" align="center" border="0" style="width: 275px; padding: 0px; mso-line-height-rule: exactly; vertical-align: top;">
-                                                                    <table class="m-width--100p m-float--center" width="100%" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="width: 100%; margin: 0px auto; float: none;">
-                                                                        <tr>
-                                                                            <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; mso-line-height-rule: exactly;"><a href="#" target="_blank" style="" name="ImageName_image" alias="ImageName_image"><img class="m-width--100p" src="https://felixzavala.com/img/gaming-mouse-.jpg" border="0" style="display: block; margin: 0px auto; max-width: 550px;" width="275" height="" alt=""></a>
-                                                                            </td>
-                                                                        </tr>
-                                                                        <tr>
-                                                                            <td class="m-pad-lr--20" width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-top: 20px; mso-line-height-rule: exactly;">
-                                                                                <p class="m-text--eyebrow m-textAlign--center" style="padding: 0px; margin: 0px; font-family: 'Roboto', Arial, sans-serif; font-size: 12px; font-weight: 700; color: #04D9FF; mso-line-height-alt: 17px; line-height: 1.4; letter-spacing: normal; text-align: left;">$29.99 USD </p>
-                                                                                <h3 class="m-text--h3 m-textAlign--center" style="padding: 0px; margin: 0px; margin-top: 5px; font-family: 'Roboto', Arial, sans-serif; font-size: 16px; font-weight: 700; color: #FFFFFF; mso-line-height-alt: 23px; line-height: 1.4; letter-spacing: normal; text-align: left;">Wireless Gaming Mouse</h3>
-                                                                                <p class="m-text--p m-textAlign--center" style="padding: 0px; margin: 0px; margin-top: 10px; font-family: 'Roboto', Arial, sans-serif; font-size: 14px; font-weight: 400; color: #FFFFFF; mso-line-height-alt: 20px; line-height: 1.4; letter-spacing: normal; text-align: left;">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus.</p>
-                                                                            </td>
-                                                                        </tr>
-                                                                        <tr>
-                                                                            <td class="m-pad-lr--20" width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-top: 15px; mso-line-height-rule: exactly;">
-                                                                                <table class="m-float--center" width="" align="left" border="0" cellpadding="0" cellspacing="0" role="presentation" style="margin: 0px auto; float: left;">
-                                                                                    <tr>
-                                                                                        <td class="m-text--link" width="100%" align="center" border="0" style="width: 100%; padding: 0px; mso-line-height-rule: exactly; font-family: 'Roboto', Arial, sans-serif; font-size: 14px; font-weight: 700; color: #04D9FF; mso-line-height-alt: 21px; line-height: 1.5; letter-spacing: normal; text-align: center; border-bottom: 2px solid #04D9FF;"><a href="#" target="_blank" style="font-family: 'Roboto', Arial, sans-serif; color: #04D9FF; text-decoration: none;" name="LinkName_link" alias="LinkName_link">
-                                                                                            BUY NOW ›</a>
-                                                                                        </td>
-                                                                                    </tr>
-                                                                                </table>
-                                                                            </td>
-                                                                        </tr>
-                                                                      
-                                                                    </table>
-                                                                </td>
-                                                                <td class="m--hide" width="20" align="center" border="0" style="width: 20px; padding: 0px 0px 0px; text-align: center; vertical-align: top;">&nbsp;</td>
-                                                                <td class="m--stack m-pad-t--40" width="275" align="center" border="0" style="width: 275px; padding: 0px; mso-line-height-rule: exactly; vertical-align: top;">
-                                                                    <table class="m-width--100p m-float--center" width="100%" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="width: 100%; margin: 0px auto; float: none;">
-                                                                        <tr>
-                                                                            <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; mso-line-height-rule: exactly;"><a href="#" target="_blank" style="" name="ImageName_image" alias="ImageName_image"><img class="m-width--100p" src="https://felixzavala.com/img/RGB-Gaming-KB-.jpg" border="0" style="display: block; margin: 0px auto; max-width: 550px;" width="275" height="" alt=""></a>
-                                                                            </td>
-                                                                        </tr>
-                                                                        <tr>
-                                                                            <td class="m-pad-lr--20" width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-top: 20px; mso-line-height-rule: exactly;">
-                                                                                <p class="m-text--eyebrow m-textAlign--center" style="padding: 0px; margin: 0px; font-family: 'Roboto', Arial, sans-serif; font-size: 12px; font-weight: 700; color: #04D9FF; mso-line-height-alt: 17px; line-height: 1.4; letter-spacing: normal; text-align: left;">$49.99 USD</p>
-                                                                                <h3 class="m-text--h3 m-textAlign--center" style="padding: 0px; margin: 0px; margin-top: 5px; font-family: 'Roboto', Arial, sans-serif; font-size: 16px; font-weight: 700; color: #FFFFFF; mso-line-height-alt: 23px; line-height: 1.4; letter-spacing: normal; text-align: left;"> RGB Gaming Keyboard</h3>
-                                                                                <p class="m-text--p m-textAlign--center" style="padding: 0px; margin: 0px; margin-top: 10px; font-family: 'Roboto', Arial, sans-serif; font-size: 14px; font-weight: 400; color: #FFFFFF; mso-line-height-alt: 20px; line-height: 1.4; letter-spacing: normal; text-align: left;"> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus.</p>
-                                                                            </td>
-                                                                        </tr>
-                                                                        <tr>
-                                                                            <td class="m-pad-lr--20" width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-top: 15px; mso-line-height-rule: exactly;">
-                                                                                <table class="m-float--center" width="" align="left" border="0" cellpadding="0" cellspacing="0" role="presentation" style="margin: 0px auto; float: left;">
-                                                                                    <tr>
-                                                                                        <td class="m-text--link" width="100%" align="center" border="0" style="width: 100%; padding: 0px; mso-line-height-rule: exactly; font-family: 'Roboto', Arial, sans-serif; font-size: 14px; font-weight: 700; color: #04D9FF; mso-line-height-alt: 21px; line-height: 1.5; letter-spacing: normal; text-align: center; border-bottom: 2px solid #04D9FF;"><a href="#" target="_blank" style="font-family: 'Roboto', Arial, sans-serif; color: #04D9FF; text-decoration: none;" name="LinkName_link" alias="LinkName_link">
-                                                                                            BUY NOW ›</a>
-                                                                                        </td>
-                                                                                    </tr>
-                                                                                </table>
-                                                                            </td>
-                                                                        </tr>
-                                                             
-                                                                    </table>
-                                                                </td>
-                                                            </tr>
-                                                        </table>
-                                                    </td>
-                                                </tr>
-                                            </table>
-                                        </td>
-                                    </tr>
-                                    <tr>
-                                        <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-top: 50px; mso-line-height-rule: exactly;">
-                                            <table class="m-width--100p m-float--center" width="100%" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="width: 100%; margin: 0px auto; float: none;">
-                                                <tr>
-                                                    <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; mso-line-height-rule: exactly;">
-                                                        <table class="m-float--center" width="100%" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%; margin: 0px auto; float: none;">
-                                                            <tr>
-                                                                <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; mso-line-height-rule: exactly;">
-                                                                    <table class="m-float--center" width="" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="margin: 0px auto; float: none;">
-                                                                        <tr>
-                                                                            <td class="m-text--button" width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-top: 16px; padding-right: 40px; padding-bottom: 16px; padding-left: 40px; mso-line-height-rule: exactly; background: #04D9FF; font-family: 'Roboto', Arial, sans-serif; font-size: 16px; font-weight: 600; color: #FFFFFF; mso-line-height-alt: 14px; line-height: 1.0; letter-spacing: 1.1px; text-align: center; border: 0px solid transparent; border-radius: 10px;"><a href="#" target="_blank" style="font-family: 'Roboto', Arial, sans-serif; color: #000000; text-decoration: none;" name="ButtonName_button" alias="ButtonName_button">SHOP ALL GAMING ACCESSORIES</a>
-                                                                            </td>
-                                                                        </tr>
-                                                                    </table>
-                                                                </td>
-                                                            </tr>
-                                                        </table>
-                                                    </td>
-                                                </tr>
-                                            </table>
-                                        </td>
-                                    </tr>
-                                    <tr>
-                                        <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-top: 80px; mso-line-height-rule: exactly;">
-                                            <table class="m-width--100p m-float--center" width="100%" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="width: 100%; margin: 0px auto; float: none;">
-                                                <tr>
-                                                    <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; mso-line-height-rule: exactly;">
-                                                        <table class="m-width--100p m-float--center" width="100%" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="width: 100%; margin: 0px auto; float: none;">
-                                                            <tr>
-                                                                <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; mso-line-height-rule: exactly;"><a href="#" target="_blank" style="" name="ImageName_image" alias="ImageName_image"><img class="m-width--100p" src="https://raw.githubusercontent.com/JFELIXZAVALA/Felixzavala/98134ba4d3a8b4f4b3eb33679721b97dc1974d8f/img/Oculus-Play-min.jpg" border="0" style="display: block; margin: 0px auto; max-width: 640px;" width="640" height="" alt=""></a>
-                                                                </td>
-                                                            </tr>
-                                                        </table>
-                                                    </td>
-                                                </tr>
-                                            </table>
-                                        </td>
-                                    </tr>
-                                    <tr>
-                                        <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-top: 50px; mso-line-height-rule: exactly;">
-                                            <table class="m-width--100p m-float--center" width="100%" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="width: 100%; margin: 0px auto; float: none;">
-                                                <tr>
-                                                    <td class="m-pad-lr--20" width="100%" align="center" border="0" style="width: 100%; padding: 0px; mso-line-height-rule: exactly;">
-                                                        <h1 class="m-text--h1" style="padding: 0px; margin: 0px; font-family: 'Roboto', Arial, sans-serif; font-size: 32px; font-weight: 700; color: #ffffff; mso-line-height-alt: 32px; line-height: 1.0; letter-spacing: normal; text-align: center;">Are <span style=" color: #04D9FF;">VR Headsets</span> Worth It?</h1>
-                                                        <p class="m-text--p" style="padding: 0px 40px; margin: 0px; margin-top: 10px; font-family: 'Roboto', Arial, sans-serif; font-size: 16px; font-weight: 400; color: #ffffff; mso-line-height-alt: 23px; line-height: 1.4; letter-spacing: normal; text-align: center;">Let's take an in-depth look in our latest video blog. Check us out on YouTube!</p>
-                                                      
-                                                    </td>
-                                                </tr>
-                                            </table>
-                                        </td>
-                                    </tr>
-                                            <tr>
-                                                <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-top: 50px; mso-line-height-rule: exactly;">
-                                                    <table class="m-width--100p m-float--center" width="100%" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="width: 100%; margin: 0px auto; float: none;">
-                                                        <tr>
-                                                            <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; mso-line-height-rule: exactly;">
-                                                                <table class="m-float--center" width="100%" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%; margin: 0px auto; float: none;">
-                                                                    <tr>
-                                                                        <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; mso-line-height-rule: exactly;">
-                                                                            <table class="m-float--center" width="" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="margin: 0px auto; float: none;">
-                                                                                <tr>
-                                                                                    <td class="m-text--button" width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-top: 16px; padding-right: 40px; padding-bottom: 16px; padding-left: 40px; mso-line-height-rule: exactly; background: #04D9FF; font-family: 'Roboto', Arial, sans-serif; font-size: 16px; font-weight: 600; color: #FFFFFF; mso-line-height-alt: 14px; line-height: 1.0; letter-spacing: 1.1px; text-align: center; border: 0px solid transparent; border-radius: 10px;"><a href="#" target="_blank" style="font-family: 'Roboto', Arial, sans-serif; color: #000000; text-decoration: none;" name="ButtonName_button" alias="ButtonName_button">WATCH VIDEO BLOG</a>
-                                                                                    </td>
-                                                                                </tr>
-                                                                            </table>
-                                                                        </td>
-                                                                    </tr>
-                                                                </table>
-                                                            </td>
-                                                        </tr>
-                                                    </table>
-                                                </td>
-                                            </tr>
+                        <!-- START: Hero Headline & Intro -->
+                        <tr>
+                            <td class="m-pad-lr--20" align="center" style="padding: 40px 44px 10px 44px; background-color: #000000;">
+                                <h1 class="m-h1" style="font-family: 'Roboto', Arial, sans-serif; font-size: 34px; font-weight: 900; color: #ffffff; line-height: 1.15; letter-spacing: 0.4px; text-align: center;">
+                                    Epic <span style="color: #04D9FF;">Loot Drops</span> Await You!
+                                </h1>
+                                <p style="margin: 14px auto 0 auto; max-width: 480px; font-family: 'Roboto', Arial, sans-serif; font-size: 16px; font-weight: 400; color: #D0D7DE; line-height: 1.5; text-align: center;">
+                                    Level up your desk setup with tournament-grade PC gaming peripherals at warehouse prices.
+                                </p>
+                            </td>
+                        </tr>
+                        <!-- END: Hero Headline & Intro -->
 
+                        <!-- START: Product Grid Row 1 -->
+                        <tr>
+                            <td class="m-pad-lr--20" style="padding: 36px 34px 0 34px; background-color: #000000;">
+                                <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                    <tr>
+                                        <!-- Product 1 -->
+                                        <td class="m-stack" width="275" align="center" valign="top" style="width: 275px; background-color: #0B0E12; border: 1px solid #1C232B; border-radius: 8px; overflow: hidden;">
+                                            <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                <tr>
+                                                    <td align="center">
+                                                        <a href="#" target="_blank">
+                                                            <img class="m-width--100p" src="https://felixzavala.com/img/gaming-headset-.jpg" width="275" alt="Pro Gaming Headset" style="display: block; width: 100%; max-width: 275px; height: auto; border: 0;">
+                                                        </a>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="m-textAlign--center" style="padding: 20px;">
+                                                        <p class="m-textAlign--center" style="font-family: 'Roboto', Arial, sans-serif; font-size: 13px; font-weight: 700; color: #04D9FF; letter-spacing: 0.5px; text-align: left;">
+                                                            $39.99 USD
+                                                        </p>
+                                                        <h3 class="m-textAlign--center" style="margin-top: 4px; font-family: 'Roboto', Arial, sans-serif; font-size: 17px; font-weight: 700; color: #FFFFFF; line-height: 1.3; text-align: left;">
+                                                            Pro Gaming Headset
+                                                        </h3>
+                                                        <p class="m-textAlign--center" style="margin-top: 8px; font-family: 'Roboto', Arial, sans-serif; font-size: 14px; font-weight: 400; color: #B8C0C8; line-height: 1.45; text-align: left;">
+                                                            7.1 surround sound drivers with noise-canceling flip mic and memory-foam ear cushions.
+                                                        </p>
+                                                        <p class="m-textAlign--center" style="margin-top: 14px; font-family: 'Roboto', Arial, sans-serif; font-size: 14px; font-weight: 700; text-align: left;">
+                                                            <a class="hover-link" href="#" target="_blank" style="color: #04D9FF; text-decoration: none; border-bottom: 2px solid #04D9FF; padding-bottom: 2px;">BUY NOW &rsaquo;</a>
+                                                        </p>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </td>
+
+                                        <!-- Spacer -->
+                                        <td class="m-hide" width="20" style="width: 20px;">&nbsp;</td>
+
+                                        <!-- Product 2 -->
+                                        <td class="m-stack m-pad-t--36" width="275" align="center" valign="top" style="width: 275px;">
+                                            <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background-color: #0B0E12; border: 1px solid #1C232B; border-radius: 8px; overflow: hidden;">
+                                                <tr>
+                                                    <td align="center">
+                                                        <a href="#" target="_blank">
+                                                            <img class="m-width--100p" src="https://felixzavala.com/img/RGB-Gaming-Headset-Stand-.jpg" width="275" alt="RGB Headset Stand" style="display: block; width: 100%; max-width: 275px; height: auto; border: 0;">
+                                                        </a>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="m-textAlign--center" style="padding: 20px;">
+                                                        <p class="m-textAlign--center" style="font-family: 'Roboto', Arial, sans-serif; font-size: 13px; font-weight: 700; color: #04D9FF; letter-spacing: 0.5px; text-align: left;">
+                                                            $14.99 USD
+                                                        </p>
+                                                        <h3 class="m-textAlign--center" style="margin-top: 4px; font-family: 'Roboto', Arial, sans-serif; font-size: 17px; font-weight: 700; color: #FFFFFF; line-height: 1.3; text-align: left;">
+                                                            RGB Headset Stand
+                                                        </h3>
+                                                        <p class="m-textAlign--center" style="margin-top: 8px; font-family: 'Roboto', Arial, sans-serif; font-size: 14px; font-weight: 400; color: #B8C0C8; line-height: 1.45; text-align: left;">
+                                                            Weighted non-slip base with 10 dynamic lighting modes and 2 built-in USB pass-through ports.
+                                                        </p>
+                                                        <p class="m-textAlign--center" style="margin-top: 14px; font-family: 'Roboto', Arial, sans-serif; font-size: 14px; font-weight: 700; text-align: left;">
+                                                            <a class="hover-link" href="#" target="_blank" style="color: #04D9FF; text-decoration: none; border-bottom: 2px solid #04D9FF; padding-bottom: 2px;">BUY NOW &rsaquo;</a>
+                                                        </p>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </td>
+                                    </tr>
                                 </table>
                             </td>
                         </tr>
+                        <!-- END: Product Grid Row 1 -->
 
+                        <!-- START: Product Grid Row 2 -->
                         <tr>
-                            <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; mso-line-height-rule: exactly;">
-                                <table class="m-width--100p m-float--center" width="100%" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%; margin: 0px auto; float: none;">
+                            <td class="m-pad-lr--20" style="padding: 28px 34px 0 34px; background-color: #000000;">
+                                <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                    <tr>
+                                        <!-- Product 3 -->
+                                        <td class="m-stack" width="275" align="center" valign="top" style="width: 275px; background-color: #0B0E12; border: 1px solid #1C232B; border-radius: 8px; overflow: hidden;">
+                                            <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                                <tr>
+                                                    <td align="center">
+                                                        <a href="#" target="_blank">
+                                                            <img class="m-width--100p" src="https://felixzavala.com/img/gaming-mouse-.jpg" width="275" alt="Wireless Gaming Mouse" style="display: block; width: 100%; max-width: 275px; height: auto; border: 0;">
+                                                        </a>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="m-textAlign--center" style="padding: 20px;">
+                                                        <p class="m-textAlign--center" style="font-family: 'Roboto', Arial, sans-serif; font-size: 13px; font-weight: 700; color: #04D9FF; letter-spacing: 0.5px; text-align: left;">
+                                                            $29.99 USD
+                                                        </p>
+                                                        <h3 class="m-textAlign--center" style="margin-top: 4px; font-family: 'Roboto', Arial, sans-serif; font-size: 17px; font-weight: 700; color: #FFFFFF; line-height: 1.3; text-align: left;">
+                                                            Wireless Gaming Mouse
+                                                        </h3>
+                                                        <p class="m-textAlign--center" style="margin-top: 8px; font-family: 'Roboto', Arial, sans-serif; font-size: 14px; font-weight: 400; color: #B8C0C8; line-height: 1.45; text-align: left;">
+                                                            Ultra-light 62g chassis with 16,000 DPI optical sensor and lag-free 2.4GHz wireless connectivity.
+                                                        </p>
+                                                        <p class="m-textAlign--center" style="margin-top: 14px; font-family: 'Roboto', Arial, sans-serif; font-size: 14px; font-weight: 700; text-align: left;">
+                                                            <a class="hover-link" href="#" target="_blank" style="color: #04D9FF; text-decoration: none; border-bottom: 2px solid #04D9FF; padding-bottom: 2px;">BUY NOW &rsaquo;</a>
+                                                        </p>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </td>
 
-                                    <tr>
-                                        <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; mso-line-height-rule: exactly;">
-                                            <table class="m-width--100p m-float--center" width="100%" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="width: 100%; margin: 0px auto; float: none;">
-                                                <tr>
-                                                    <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-top: 30px; padding-right: 30px; padding-left: 30px; mso-line-height-rule: exactly; border-top: 1px solid #CCCCCC; background-color: #000000;">
-                                                        <table class="m-width--100p m-float--center" width="100%" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="width: 100%; margin: 0px auto; float: none;">
-                                                            <tr>
-                                                                <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; mso-line-height-rule: exactly;"><a href="#" target="_blank" style="" name="Footer_LogoName_image" alias="Footer_LogoName_image"><img class="m-width--100p" src="https://felixzavala.com/img/GameStoreLogo.png" border="0" style="display: block; margin: 0px auto; max-width: 100px;" width="100" height="" alt=""></a>
-                                                                </td>
-                                                            </tr>
-                                                  
-                                                        </table>
-                                                    </td>
-                                                </tr>
-                                            </table>
-                                        </td>
-                                    </tr>
-                                       <tr>
-                                        <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-top: 20px; padding-bottom: 20px; mso-line-height-rule: exactly; background-color: #000000;">
-                                            <table class="m-width--100p m-float--center" width="100%" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="width: 100%; margin: 0px auto; float: none;">
-                                                <tr>
-                                                    <td class="m-pad-lr--20" width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-left: 30px; padding-right: 30px; mso-line-height-rule: exactly; background-color: #000000;">
-                                                        <table class="m-width--100p m-float--center" width="100%" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="width: 100%; margin: 0px auto; float: none;">
-                                                            <tr>
-                                                                <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; mso-line-height-rule: exactly;">
-                                                                    <p class="m-text--p" style="padding: 0px; margin: 0px; font-family: 'Roboto', Arial, sans-serif; font-size: 11px; font-weight: 400; color: #616D77; mso-line-height-alt: 16px; line-height: 1.4; letter-spacing: normal; text-align: center;">4937 Tienz Plaza, Ste 202, Brooklyn, New York 11241<br>(800) 941-5913</p>
-                                                                
-                                                                
-                                                       
-                                                                </td>
-                                                            </tr>
-                                                        </table>
-                                                    </td>
-                                                </tr>
-                                            </table>
-                                        </td>
-                                    </tr>
-                                    <tr>
-                                        <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-bottom: 20px; mso-line-height-rule: exactly; background-color: #000000;">
-                                            <table class="m-width--100p m-float--center" width="100%" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="width: 100%; margin: 0px auto; float: none;">
-                                                <tr>
-                                                    <td class="m-pad-lr--20" width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-left: 30px; padding-right: 30px; mso-line-height-rule: exactly; background-color: #000000;">
-                                                        <table class="m-width--100p m-float--center" width="100%" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="width: 100%; margin: 0px auto; float: none;">
-                                                            <tr>
-                                                                <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; mso-line-height-rule: exactly;">
-                                                                    <p class="m-text--p" style="padding: 0px; margin: 0px; font-family: 'Roboto', Arial, sans-serif; font-size: 11px; font-weight: 400; color: #616D77; mso-line-height-alt: 16px; line-height: 1.4; letter-spacing: normal; text-align: center;">Please click here if you wish to <a href="#" target="_blank" style="font-family: 'Roboto', Arial, sans-serif; color: #04D9FF; text-decoration: underline;" name="Footer_DisclaimerName_link" alias="Footer_LinkName_link">unsubscribe</a>.</p>
-                                                                
-                                                                
-                                                       
-                                                                </td>
-                                                            </tr>
-                                                        </table>
-                                                    </td>
-                                                </tr>
-                                            </table>
-                                        </td>
-                                    </tr>
-                                    
-                                    <tr>
-                                        <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-top: 20px; padding-bottom: 40px; mso-line-height-rule: exactly; background-color: #000000;">
-                                            <table class="m-width--100p m-float--center" width="100%" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="width: 100%; margin: 0px auto; float: none;">
-                                                <tr>
-                                                    <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-left: 30px; padding-right: 30px; mso-line-height-rule: exactly; background-color: #000000;">
-                                                        <table class="m-float--center" width="" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="margin: 0px auto; float: none;">
-                                                            <tr>
-                                                                <td width="40" align="center" border="0" style="width: 40px; padding: 0px; mso-line-height-rule: exactly;"><a href="#" target="_blank" style="" name="Footer_SocialName_image" alias="Footer_SocialName_image"><img class="m-width--100p" src="https://felixzavala.com/assets/img/Facebook_Black.png" border="0" style="display: block; margin: 0px auto; max-width: 40px;" width="40" height="" alt=""></a>
-                                                                </td>
-                                                                <td width="40" align="center" border="0" style="width: 40px; padding: 0px 0px 0px; text-align: center; vertical-align: top;">&nbsp;</td>
-                                                                <td width="40" align="center" border="0" style="width: 40px; padding: 0px; mso-line-height-rule: exactly;"><a href="#" target="_blank" style="" name="Footer_SocialName_image" alias="Footer_SocialName_image"><img class="m-width--100p" src="https://felixzavala.com/assets/img/Twitter_Black.png" border="0" style="display: block; margin: 0px auto; max-width: 40px;" width="40" height="" alt=""></a>
-                                                                </td>
-                                                                <td width="40" align="center" border="0" style="width: 40px; padding: 0px 0px 0px; text-align: center; vertical-align: top;">&nbsp;</td>
-                                                                <td width="40" align="center" border="0" style="width: 40px; padding: 0px; mso-line-height-rule: exactly;"><a href="#" target="_blank" style="" name="Footer_SocialName_image" alias="Footer_SocialName_image"><img class="m-width--100p" src="https://felixzavala.com/assets/img/YouTube_Black.png" border="0" style="display: block; margin: 0px auto; max-width: 40px;" width="40" height="" alt=""></a>
-                                                                </td>
-                                                            </tr>
-                                                            
-                                                        </table>
-                                                    </td>
-                                                </tr>
-                                            </table>
-                                        </td>
-                                    </tr>
-                                                   
-                                    
-                                 
+                                        <!-- Spacer -->
+                                        <td class="m-hide" width="20" style="width: 20px;">&nbsp;</td>
 
+                                        <!-- Product 4 -->
+                                        <td class="m-stack m-pad-t--36" width="275" align="center" valign="top" style="width: 275px;">
+                                            <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background-color: #0B0E12; border: 1px solid #1C232B; border-radius: 8px; overflow: hidden;">
+                                                <tr>
+                                                    <td align="center">
+                                                        <a href="#" target="_blank">
+                                                            <img class="m-width--100p" src="https://felixzavala.com/img/RGB-Gaming-KB-.jpg" width="275" alt="RGB Gaming Keyboard" style="display: block; width: 100%; max-width: 275px; height: auto; border: 0;">
+                                                        </a>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="m-textAlign--center" style="padding: 20px;">
+                                                        <p class="m-textAlign--center" style="font-family: 'Roboto', Arial, sans-serif; font-size: 13px; font-weight: 700; color: #04D9FF; letter-spacing: 0.5px; text-align: left;">
+                                                            $49.99 USD
+                                                        </p>
+                                                        <h3 class="m-textAlign--center" style="margin-top: 4px; font-family: 'Roboto', Arial, sans-serif; font-size: 17px; font-weight: 700; color: #FFFFFF; line-height: 1.3; text-align: left;">
+                                                            RGB Gaming Keyboard
+                                                        </h3>
+                                                        <p class="m-textAlign--center" style="margin-top: 8px; font-family: 'Roboto', Arial, sans-serif; font-size: 14px; font-weight: 400; color: #B8C0C8; line-height: 1.45; text-align: left;">
+                                                            Tactile mechanical switches, full-key anti-ghosting, and per-key customizable RGB backlighting.
+                                                        </p>
+                                                        <p class="m-textAlign--center" style="margin-top: 14px; font-family: 'Roboto', Arial, sans-serif; font-size: 14px; font-weight: 700; text-align: left;">
+                                                            <a class="hover-link" href="#" target="_blank" style="color: #04D9FF; text-decoration: none; border-bottom: 2px solid #04D9FF; padding-bottom: 2px;">BUY NOW &rsaquo;</a>
+                                                        </p>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </td>
+                                    </tr>
                                 </table>
                             </td>
                         </tr>
+                        <!-- END: Product Grid Row 2 -->
+
+                        <!-- START: Bulletproof Shop All CTA Button -->
+                        <tr>
+                            <td class="m-pad-lr--20" align="center" style="padding: 40px 20px 60px 20px; background-color: #000000;">
+                                <!--[if mso]>
+                                <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="#" style="height:50px;v-text-anchor:middle;width:320px;" arcsize="16%" stroke="f" fillcolor="#04D9FF">
+                                    <w:anchorlock/>
+                                    <center style="color:#000000;font-family:Arial,sans-serif;font-size:15px;font-weight:bold;letter-spacing:1px;">SHOP ALL GAMING ACCESSORIES</center>
+                                </v:roundrect>
+                                <![endif]-->
+                                <!--[if !mso]><!-->
+                                <a class="hover-btn" href="#" target="_blank" name="ShopAll_button" style="background-color: #04D9FF; border-radius: 8px; color: #000000; display: inline-block; font-family: 'Roboto', Arial, sans-serif; font-size: 15px; font-weight: 900; letter-spacing: 0.8px; line-height: 50px; text-align: center; text-decoration: none; width: 320px; max-width: 100%; -webkit-text-size-adjust: none;">
+                                    SHOP ALL GAMING ACCESSORIES
+                                </a>
+                                <!--<![endif]-->
+                            </td>
+                        </tr>
+                        <!-- END: Bulletproof Shop All CTA Button -->
+
+                        <!-- START: Video Feature Image -->
+                        <tr>
+                            <td width="100%" align="center" style="padding: 0; background-color: #000000;">
+                                <a href="#" target="_blank" name="VR_Video_image">
+                                    <img class="m-width--100p" src="https://raw.githubusercontent.com/JFELIXZAVALA/Felixzavala/98134ba4d3a8b4f4b3eb33679721b97dc1974d8f/img/Oculus-Play-min.jpg" width="640" alt="Gamer testing a VR headset" style="display: block; margin: 0 auto; width: 100%; max-width: 640px; height: auto; border: 0;">
+                                </a>
+                            </td>
+                        </tr>
+                        <!-- END: Video Feature Image -->
+
+                        <!-- START: Video Blog Feature Copy & CTA -->
+                        <tr>
+                            <td class="m-pad-lr--20" align="center" style="padding: 40px 44px 64px 44px; background-color: #000000;">
+                                <p style="font-family: 'Roboto', Arial, sans-serif; font-size: 11px; font-weight: 700; color: #04D9FF; letter-spacing: 1.5px; text-transform: uppercase; text-align: center; margin-bottom: 8px;">
+                                    NEW ON YOUTUBE
+                                </p>
+                                <h2 class="m-h1" style="font-family: 'Roboto', Arial, sans-serif; font-size: 30px; font-weight: 900; color: #ffffff; line-height: 1.2; text-align: center;">
+                                    Are <span style="color: #04D9FF;">VR Headsets</span> Worth It?
+                                </h2>
+                                <p style="margin: 14px auto 0 auto; max-width: 480px; font-family: 'Roboto', Arial, sans-serif; font-size: 16px; font-weight: 400; color: #D0D7DE; line-height: 1.5; text-align: center;">
+                                    We put today's top headsets head-to-head on latency, comfort, and PCVR game libraries in our latest video breakdown.
+                                </p>
+
+                                <!-- Bulletproof Video CTA Button -->
+                                <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="margin: 28px auto 0 auto;">
+                                    <tr>
+                                        <td align="center">
+                                            <!--[if mso]>
+                                            <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="#" style="height:50px;v-text-anchor:middle;width:240px;" arcsize="16%" stroke="f" fillcolor="#04D9FF">
+                                                <w:anchorlock/>
+                                                <center style="color:#000000;font-family:Arial,sans-serif;font-size:15px;font-weight:bold;letter-spacing:1px;">WATCH VIDEO BLOG</center>
+                                            </v:roundrect>
+                                            <![endif]-->
+                                            <!--[if !mso]><!-->
+                                            <a class="hover-btn" href="#" target="_blank" name="WatchVideo_button" style="background-color: #04D9FF; border-radius: 8px; color: #000000; display: inline-block; font-family: 'Roboto', Arial, sans-serif; font-size: 15px; font-weight: 900; letter-spacing: 0.8px; line-height: 50px; text-align: center; text-decoration: none; width: 240px; -webkit-text-size-adjust: none;">
+                                                WATCH VIDEO BLOG
+                                            </a>
+                                            <!--<![endif]-->
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                        <!-- END: Video Blog Feature Copy & CTA -->
+
+                        <!-- START: Footer -->
+                        <tr>
+                            <td class="m-pad-lr--20" align="center" style="padding: 36px 30px 36px 30px; border-top: 1px solid #262C34; background-color: #000000;">
+                                <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                    <!-- Footer Logo -->
+                                    <tr>
+                                        <td align="center">
+                                            <a href="#" target="_blank" name="Footer_LogoName_image">
+                                                <img src="https://felixzavala.com/img/GameStoreLogo.png" width="110" alt="Gamestore Warehouse" style="display: block; margin: 0 auto; width: 110px; max-width: 110px; height: auto; border: 0;">
+                                            </a>
+                                        </td>
+                                    </tr>
+
+                                    <!-- White Social Icons (Visible on #000000 Dark Background) -->
+                                    <tr>
+                                        <td align="center" style="padding-top: 24px;">
+                                            <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="margin: 0 auto;">
+                                                <tr>
+                                                    <td width="32" align="center">
+                                                        <a href="#" target="_blank">
+                                                            <img src="https://felixzavala.com/img/white-facebook256x256.png" width="32" alt="Facebook" style="display: block; width: 32px; max-width: 32px; height: auto; border: 0;">
+                                                        </a>
+                                                    </td>
+                                                    <td width="24" style="width: 24px;">&nbsp;</td>
+                                                    <td width="32" align="center">
+                                                        <a href="#" target="_blank">
+                                                            <img src="https://felixzavala.com/img/white-twitter256x256.png" width="32" alt="X" style="display: block; width: 32px; max-width: 32px; height: auto; border: 0;">
+                                                        </a>
+                                                    </td>
+                                                    <td width="24" style="width: 24px;">&nbsp;</td>
+                                                    <td width="32" align="center">
+                                                        <a href="#" target="_blank">
+                                                            <img src="https://felixzavala.com/img/white-instagram256x256.png" width="32" alt="Instagram" style="display: block; width: 32px; max-width: 32px; height: auto; border: 0;">
+                                                        </a>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </td>
+                                    </tr>
+
+                                    <!-- Company Info, Unsubscribe & Copyright -->
+                                    <tr>
+                                        <td align="center" style="padding-top: 24px;">
+                                            <p style="font-family: 'Roboto', Arial, sans-serif; font-size: 12px; font-weight: 400; color: #8E969E; line-height: 1.5; text-align: center;">
+                                                4937 Tienz Plaza, Ste 202, Brooklyn, New York 11241 &bull; (800) 941-5913
+                                            </p>
+                                            <p style="margin-top: 10px; font-family: 'Roboto', Arial, sans-serif; font-size: 11px; font-weight: 400; color: #8E969E; line-height: 1.5; text-align: center;">
+                                                Please click here if you wish to <a href="#" target="_blank" style="color: #04D9FF; text-decoration: underline;">unsubscribe</a> or <a href="#" target="_blank" style="color: #04D9FF; text-decoration: underline;">manage preferences</a>.<br>
+                                                &copy; 2026 Gamestore Warehouse. All rights reserved.
+                                            </p>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                        <!-- END: Footer -->
 
                     </table>
+                    <!-- END: Email Container (640px) -->
 
                 </td>
             </tr>
         </table>
-
-        <div class="gmailFix" style="white-space: nowrap; font: 15px courier; line-height: 0;">
-            &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
-        </div>
+        <!-- END: Email Wrapper -->
 
     </div>
-
-
+    <!-- END: Accessible Article -->
 
 </body>
-
 </html>
