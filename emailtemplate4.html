@@ -7,8 +7,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=yes">
     <meta name="format-detection" content="telephone=no, date=no, address=no, email=no, url=no">
     <meta name="x-apple-disable-message-reformatting">
-    <meta name="color-scheme" content="light dark">
-    <meta name="supported-color-schemes" content="light dark">
+    <meta name="color-scheme" content="light">
+    <meta name="supported-color-schemes" content="light">
 
     <title>HelpCo — Changing Lives With Your Help</title>
 
@@ -19,9 +19,8 @@
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
     <!--<![endif]-->
 
-    <!-- Base & Dark Mode Styles -->
+    <!-- Base Styles -->
     <style>
-        :root { color-scheme: light dark; supported-color-schemes: light dark; }
         html * { box-sizing: border-box; }
         *, *::before, *::after { box-sizing: inherit; }
         body { margin: 0 auto !important; padding: 0 !important; width: 100% !important; background-color: #8E969E; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; font-family: 'Roboto', Arial, sans-serif; }
@@ -32,15 +31,6 @@
         .hover-btn:hover { background-color: #c81700 !important; }
         .hover-tier:hover { background-color: #ef1b00 !important; border-color: #ef1b00 !important; color: #ffffff !important; }
         .hover-link:hover { opacity: 0.8 !important; }
-
-        @media (prefers-color-scheme: dark) {
-            body, .dm-wrapper { background-color: #121417 !important; }
-            .dm-bg-white { background-color: #1C1F24 !important; }
-            .dm-bg-card { background-color: #262A30 !important; }
-            .dm-text-dark { color: #F2F4F7 !important; }
-            .dm-text-muted { color: #B0B7C0 !important; }
-            .dm-tier-btn { background-color: #262A30 !important; border-color: #3A404A !important; color: #F2F4F7 !important; }
-        }
     </style>
 
     <!-- Outlook Specific -->
@@ -94,27 +84,27 @@
     <div role="article" aria-roledescription="email" aria-label="HelpCo: Changing Lives With Your Help" lang="en" style="font-size: 1rem;">
 
         <!-- START: Email Wrapper -->
-        <table class="dm-wrapper" width="100%" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%; margin: 0 auto; background-color: #8E969E;">
+        <table width="100%" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%; margin: 0 auto; background-color: #8E969E;">
             <tr>
                 <td width="100%" align="center" style="padding: 20px 10px;">
 
                     <!-- START: Email Container - 600px -->
-                    <table class="m-width--100p dm-bg-white" width="600" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 600px; max-width: 600px; margin: 0 auto; background-color: #ffffff;">
+                    <table class="m-width--100p" width="600" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 600px; max-width: 600px; margin: 0 auto; background-color: #ffffff;">
 
                         <!-- START: Header -->
                         <tr>
-                            <td class="m-pad-lr--20 dm-bg-white" style="padding: 14px 24px 18px 24px; background-color: #ffffff;">
+                            <td class="m-pad-lr--20" style="padding: 14px 24px 18px 24px; background-color: #ffffff;">
                                 <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
                                     <!-- Top Utility Bar -->
                                     <tr>
                                         <td class="m--stack m-textAlign--center" width="50%" align="left" style="width: 50%;">
-                                            <p class="m-textAlign--center dm-text-muted" style="font-family: 'Roboto', Arial, sans-serif; font-size: 11px; font-weight: 400; color: #6E767E; line-height: 1.3; text-align: left;">
+                                            <p class="m-textAlign--center" style="font-family: 'Roboto', Arial, sans-serif; font-size: 11px; font-weight: 400; color: #6E767E; line-height: 1.3; text-align: left;">
                                                 Changing Lives With Your Help
                                             </p>
                                         </td>
                                         <td class="m--stack m-textAlign--center m-pad-t--5" width="50%" align="right" style="width: 50%;">
                                             <p class="m-textAlign--center" style="font-family: 'Roboto', Arial, sans-serif; font-size: 11px; font-weight: 400; color: #6E767E; line-height: 1.3; text-align: right;">
-                                                <a class="dm-text-muted" href="%%view_email_url%%" target="_blank" style="color: #6E767E; text-decoration: underline;">View in browser</a>
+                                                <a href="%%view_email_url%%" target="_blank" style="color: #6E767E; text-decoration: underline;">View in browser</a>
                                             </p>
                                         </td>
                                     </tr>
@@ -158,10 +148,10 @@
 
                         <!-- START: Hero Background Overlay Module -->
                         <tr>
-                            <td class="dm-bg-white" width="100%" align="center" style="padding: 10px 0 0 0; background-color: #ffffff;">
+                            <td width="100%" align="center" style="padding: 10px 0 0 0; background-color: #ffffff;">
                                 <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
                                     <tr>
-                                        <td class="m-background--container dm-bg-white" width="600" height="580" align="center" valign="bottom" bgcolor="#FFFFFF" background="https://felixzavala.com/img/HeroImage1.jpg" style="width: 600px; height: 580px; background-image: url('https://felixzavala.com/img/HeroImage1.jpg'); background-position: top center; background-size: 600px auto; background-repeat: no-repeat; background-color: #FFFFFF; vertical-align: bottom;">
+                                        <td class="m-background--container" width="600" height="580" align="center" valign="bottom" bgcolor="#FFFFFF" background="https://felixzavala.com/img/HeroImage1.jpg" style="width: 600px; height: 580px; background-image: url('https://felixzavala.com/img/HeroImage1.jpg'); background-position: top center; background-size: 600px auto; background-repeat: no-repeat; background-color: #FFFFFF; vertical-align: bottom;">
                                             <!--[if gte mso 9]>
                                                 <v:image xmlns:v="urn:schemas-microsoft-com:vml" fill="true" stroke="false" style="border: 0; display: inline-block; width: 450pt; height: 300pt;" src="https://felixzavala.com/img/HeroImage1.jpg" />
                                                 <v:rect xmlns:v="urn:schemas-microsoft-com:vml" fill="true" stroke="false" style="border: 0; display: inline-block; position: absolute; width: 450pt; height: 435pt; v-text-anchor: bottom;">
@@ -175,11 +165,11 @@
                                                             <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
                                                                 <tr>
                                                                     <td class="m-width--20" width="35" style="width: 35px;">&nbsp;</td>
-                                                                    <td class="m-pad-lr--20 dm-bg-card" align="center" style="background-color: #f4f4f4; border-radius: 20px; padding: 32px 32px 36px 32px;">
-                                                                        <h1 class="dm-text-dark" style="font-family: 'Roboto', Arial, sans-serif; font-size: 24px; font-weight: 700; color: #111111; line-height: 1.25; text-align: center;">
+                                                                    <td class="m-pad-lr--20" align="center" style="background-color: #f4f4f4; border-radius: 20px; padding: 32px 32px 36px 32px;">
+                                                                        <h1 style="font-family: 'Roboto', Arial, sans-serif; font-size: 24px; font-weight: 700; color: #111111; line-height: 1.25; text-align: center;">
                                                                             HelpCo Is Changing Lives With Your Help
                                                                         </h1>
-                                                                        <p class="dm-text-muted" style="margin-top: 12px; font-family: 'Roboto', Arial, sans-serif; font-size: 14px; font-weight: 400; color: #041727; line-height: 1.5; text-align: center;">
+                                                                        <p style="margin-top: 12px; font-family: 'Roboto', Arial, sans-serif; font-size: 14px; font-weight: 400; color: #041727; line-height: 1.5; text-align: center;">
                                                                             Volunteer doctors run a vital mobile clinic, delivering urgent care to communities cut off from medical services after severe damage to their local clinic—preventing treatable conditions from becoming life-threatening emergencies.
                                                                         </p>
                                                                         <!-- Bulletproof Hero CTA -->
@@ -221,29 +211,29 @@
 
                         <!-- START: Quick-Select Donation Tier Bar -->
                         <tr>
-                            <td class="m-pad-lr--20 dm-bg-white" style="padding: 36px 24px 0 24px; background-color: #ffffff;">
-                                <table class="dm-bg-card" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background-color: #F8F9FA; border: 1px solid #E2E6EA; border-radius: 14px;">
+                            <td class="m-pad-lr--20" style="padding: 36px 24px 0 24px; background-color: #ffffff;">
+                                <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background-color: #F8F9FA; border: 1px solid #E2E6EA; border-radius: 14px;">
                                     <tr>
                                         <td align="center" style="padding: 24px 20px;">
-                                            <p class="dm-text-dark" style="font-family: 'Roboto', Arial, sans-serif; font-size: 15px; font-weight: 700; color: #041727; line-height: 1.3; text-align: center;">
+                                            <p style="font-family: 'Roboto', Arial, sans-serif; font-size: 15px; font-weight: 700; color: #041727; line-height: 1.3; text-align: center;">
                                                 Choose a Gift Amount to Deliver Immediate Aid
                                             </p>
-                                            <p class="dm-text-muted" style="margin-top: 4px; font-family: 'Roboto', Arial, sans-serif; font-size: 12px; font-weight: 400; color: #616D77; line-height: 1.4; text-align: center;">
+                                            <p style="margin-top: 4px; font-family: 'Roboto', Arial, sans-serif; font-size: 12px; font-weight: 400; color: #616D77; line-height: 1.4; text-align: center;">
                                                 $25 provides essential medical supplies for a mobile clinic visit.
                                             </p>
                                             <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="margin: 16px auto 0 auto;">
                                                 <tr>
                                                     <td class="m-tier-cell" style="padding: 0 5px;">
-                                                        <a class="hover-tier dm-tier-btn m-tier-link" href="#" target="_blank" style="display: inline-block; width: 100px; line-height: 40px; background-color: #ffffff; border: 2px solid #ef1b00; border-radius: 6px; font-family: 'Roboto', Arial, sans-serif; font-size: 15px; font-weight: 700; color: #ef1b00; text-align: center; text-decoration: none;">$25</a>
+                                                        <a class="hover-tier m-tier-link" href="#" target="_blank" style="display: inline-block; width: 100px; line-height: 40px; background-color: #ffffff; border: 2px solid #ef1b00; border-radius: 6px; font-family: 'Roboto', Arial, sans-serif; font-size: 15px; font-weight: 700; color: #ef1b00; text-align: center; text-decoration: none;">$25</a>
                                                     </td>
                                                     <td class="m-tier-cell" style="padding: 0 5px;">
-                                                        <a class="hover-tier dm-tier-btn m-tier-link" href="#" target="_blank" style="display: inline-block; width: 100px; line-height: 40px; background-color: #ffffff; border: 2px solid #ef1b00; border-radius: 6px; font-family: 'Roboto', Arial, sans-serif; font-size: 15px; font-weight: 700; color: #ef1b00; text-align: center; text-decoration: none;">$50</a>
+                                                        <a class="hover-tier m-tier-link" href="#" target="_blank" style="display: inline-block; width: 100px; line-height: 40px; background-color: #ffffff; border: 2px solid #ef1b00; border-radius: 6px; font-family: 'Roboto', Arial, sans-serif; font-size: 15px; font-weight: 700; color: #ef1b00; text-align: center; text-decoration: none;">$50</a>
                                                     </td>
                                                     <td class="m-tier-cell" style="padding: 0 5px;">
-                                                        <a class="hover-tier dm-tier-btn m-tier-link" href="#" target="_blank" style="display: inline-block; width: 100px; line-height: 40px; background-color: #ffffff; border: 2px solid #ef1b00; border-radius: 6px; font-family: 'Roboto', Arial, sans-serif; font-size: 15px; font-weight: 700; color: #ef1b00; text-align: center; text-decoration: none;">$100</a>
+                                                        <a class="hover-tier m-tier-link" href="#" target="_blank" style="display: inline-block; width: 100px; line-height: 40px; background-color: #ffffff; border: 2px solid #ef1b00; border-radius: 6px; font-family: 'Roboto', Arial, sans-serif; font-size: 15px; font-weight: 700; color: #ef1b00; text-align: center; text-decoration: none;">$100</a>
                                                     </td>
                                                     <td class="m-tier-cell" style="padding: 0 5px;">
-                                                        <a class="hover-tier dm-tier-btn m-tier-link" href="#" target="_blank" style="display: inline-block; width: 100px; line-height: 40px; background-color: #ffffff; border: 2px solid #ef1b00; border-radius: 6px; font-family: 'Roboto', Arial, sans-serif; font-size: 15px; font-weight: 700; color: #ef1b00; text-align: center; text-decoration: none;">$250</a>
+                                                        <a class="hover-tier m-tier-link" href="#" target="_blank" style="display: inline-block; width: 100px; line-height: 40px; background-color: #ffffff; border: 2px solid #ef1b00; border-radius: 6px; font-family: 'Roboto', Arial, sans-serif; font-size: 15px; font-weight: 700; color: #ef1b00; text-align: center; text-decoration: none;">$250</a>
                                                     </td>
                                                 </tr>
                                             </table>
@@ -256,7 +246,7 @@
 
                         <!-- START: Alternating 2-Column Stories & News -->
                         <tr>
-                            <td class="m-pad-lr--20 dm-bg-white" style="padding: 48px 24px 10px 24px; background-color: #ffffff;">
+                            <td class="m-pad-lr--20" style="padding: 48px 24px 10px 24px; background-color: #ffffff;">
                                 <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
 
                                     <!-- Story 1 (Image Left / Text Right) -->
@@ -274,10 +264,10 @@
                                                         <p class="m-textAlign--center" style="font-family: 'Roboto', Arial, sans-serif; font-size: 12px; font-weight: 700; color: #ef1b00; letter-spacing: 0.8px; text-transform: uppercase; text-align: left;">
                                                             NEWS
                                                         </p>
-                                                        <h3 class="m-textAlign--center dm-text-dark" style="margin-top: 4px; font-family: 'Roboto', Arial, sans-serif; font-size: 17px; font-weight: 700; color: #041727; line-height: 1.35; text-align: left;">
+                                                        <h3 class="m-textAlign--center" style="margin-top: 4px; font-family: 'Roboto', Arial, sans-serif; font-size: 17px; font-weight: 700; color: #041727; line-height: 1.35; text-align: left;">
                                                             Volunteer Doctors Offer Vital Medical Care
                                                         </h3>
-                                                        <p class="m-textAlign--center dm-text-muted" style="margin-top: 8px; font-family: 'Roboto', Arial, sans-serif; font-size: 14px; font-weight: 400; color: #334350; line-height: 1.5; text-align: left;">
+                                                        <p class="m-textAlign--center" style="margin-top: 8px; font-family: 'Roboto', Arial, sans-serif; font-size: 14px; font-weight: 400; color: #334350; line-height: 1.5; text-align: left;">
                                                             HelpCo coordinates directly with partner relief organizations through pre-established agreements—ensuring rapid medical deployment and recovery support the moment disasters strike.
                                                         </p>
                                                         <p class="m-textAlign--center" style="margin-top: 14px; font-family: 'Roboto', Arial, sans-serif; font-size: 14px; font-weight: 700; text-align: left;">
@@ -304,10 +294,10 @@
                                                         <p class="m-textAlign--center" style="font-family: 'Roboto', Arial, sans-serif; font-size: 12px; font-weight: 700; color: #ef1b00; letter-spacing: 0.8px; text-transform: uppercase; text-align: left;">
                                                             IMPACT REPORT
                                                         </p>
-                                                        <h3 class="m-textAlign--center dm-text-dark" style="margin-top: 4px; font-family: 'Roboto', Arial, sans-serif; font-size: 17px; font-weight: 700; color: #041727; line-height: 1.35; text-align: left;">
+                                                        <h3 class="m-textAlign--center" style="margin-top: 4px; font-family: 'Roboto', Arial, sans-serif; font-size: 17px; font-weight: 700; color: #041727; line-height: 1.35; text-align: left;">
                                                             Celebrating Milestones: Our Recent Achievements
                                                         </h3>
-                                                        <p class="m-textAlign--center dm-text-muted" style="margin-top: 8px; font-family: 'Roboto', Arial, sans-serif; font-size: 14px; font-weight: 400; color: #334350; line-height: 1.5; text-align: left;">
+                                                        <p class="m-textAlign--center" style="margin-top: 8px; font-family: 'Roboto', Arial, sans-serif; font-size: 14px; font-weight: 400; color: #334350; line-height: 1.5; text-align: left;">
                                                             Reflect on the milestones HelpCo achieved over the past year. Your support made every clinic visit and meal delivery possible, laying the foundation for greater impact ahead.
                                                         </p>
                                                         <p class="m-textAlign--center" style="margin-top: 14px; font-family: 'Roboto', Arial, sans-serif; font-size: 14px; font-weight: 700; text-align: left;">
@@ -334,10 +324,10 @@
                                                         <p class="m-textAlign--center" style="font-family: 'Roboto', Arial, sans-serif; font-size: 12px; font-weight: 700; color: #ef1b00; letter-spacing: 0.8px; text-transform: uppercase; text-align: left;">
                                                             BLOG
                                                         </p>
-                                                        <h3 class="m-textAlign--center dm-text-dark" style="margin-top: 4px; font-family: 'Roboto', Arial, sans-serif; font-size: 17px; font-weight: 700; color: #041727; line-height: 1.35; text-align: left;">
+                                                        <h3 class="m-textAlign--center" style="margin-top: 4px; font-family: 'Roboto', Arial, sans-serif; font-size: 17px; font-weight: 700; color: #041727; line-height: 1.35; text-align: left;">
                                                             Cultivating Compassion in Our Youth
                                                         </h3>
-                                                        <p class="m-textAlign--center dm-text-muted" style="margin-top: 8px; font-family: 'Roboto', Arial, sans-serif; font-size: 14px; font-weight: 400; color: #334350; line-height: 1.5; text-align: left;">
+                                                        <p class="m-textAlign--center" style="margin-top: 8px; font-family: 'Roboto', Arial, sans-serif; font-size: 14px; font-weight: 400; color: #334350; line-height: 1.5; text-align: left;">
                                                             Discover how community mentorship builds empathy, kindness, and resilience in the next generation—empowering young leaders to create a stronger, more compassionate world.
                                                         </p>
                                                         <p class="m-textAlign--center" style="margin-top: 14px; font-family: 'Roboto', Arial, sans-serif; font-size: 14px; font-weight: 700; text-align: left;">
@@ -356,7 +346,7 @@
 
                         <!-- START: Red Divider -->
                         <tr>
-                            <td class="dm-bg-white" style="padding: 48px 0 0 0; background-color: #ffffff;">
+                            <td style="padding: 48px 0 0 0; background-color: #ffffff;">
                                 <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
                                     <tr>
                                         <td height="2" style="border-top: 2px solid #ef1b00; font-size: 0; line-height: 0;">&nbsp;</td>
@@ -368,14 +358,14 @@
 
                         <!-- START: Impact Stats Module -->
                         <tr>
-                            <td class="m-pad-lr--20 dm-bg-white" style="padding: 48px 24px 0 24px; background-color: #ffffff;">
-                                <table class="dm-bg-card" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background-color: #EBEDEE; border-radius: 20px;">
+                            <td class="m-pad-lr--20" style="padding: 48px 24px 0 24px; background-color: #ffffff;">
+                                <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background-color: #EBEDEE; border-radius: 20px;">
                                     <tr>
                                         <td class="m-pad-lr--20" align="center" style="padding: 40px 30px;">
                                             <p class="m-stat-num" style="color: #ef1b00; font-family: 'Roboto', Arial, sans-serif; font-size: 64px; font-weight: 700; line-height: 1.0; text-align: center;">
                                                 94%
                                             </p>
-                                            <p class="dm-text-dark" style="color: #334350; font-family: 'Roboto', Arial, sans-serif; font-size: 15px; font-weight: 400; line-height: 1.5; margin: 12px auto 0 auto; max-width: 400px; text-align: center;">
+                                            <p style="color: #334350; font-family: 'Roboto', Arial, sans-serif; font-size: 15px; font-weight: 400; line-height: 1.5; margin: 12px auto 0 auto; max-width: 400px; text-align: center;">
                                                 of all funds go directly to charitable programs, ensuring maximum impact for families in need.
                                             </p>
 
@@ -388,7 +378,7 @@
                                             <p class="m-stat-num" style="color: #ef1b00; font-family: 'Roboto', Arial, sans-serif; font-size: 64px; font-weight: 700; line-height: 1.0; text-align: center;">
                                                 10,000+
                                             </p>
-                                            <p class="dm-text-dark" style="color: #334350; font-family: 'Roboto', Arial, sans-serif; font-size: 15px; font-weight: 400; line-height: 1.5; margin: 12px auto 0 auto; max-width: 400px; text-align: center;">
+                                            <p style="color: #334350; font-family: 'Roboto', Arial, sans-serif; font-size: 15px; font-weight: 400; line-height: 1.5; margin: 12px auto 0 auto; max-width: 400px; text-align: center;">
                                                 nutritious meals delivered to families facing hunger, offering sustenance and hope for a brighter tomorrow.
                                             </p>
                                         </td>
@@ -400,7 +390,7 @@
 
                         <!-- START: Red Divider -->
                         <tr>
-                            <td class="dm-bg-white" style="padding: 48px 0 0 0; background-color: #ffffff;">
+                            <td style="padding: 48px 0 0 0; background-color: #ffffff;">
                                 <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
                                     <tr>
                                         <td height="2" style="border-top: 2px solid #ef1b00; font-size: 0; line-height: 0;">&nbsp;</td>
@@ -412,14 +402,14 @@
 
                         <!-- START: Events Calendar Module -->
                         <tr>
-                            <td class="m-pad-lr--20 dm-bg-white" style="padding: 48px 24px 48px 24px; background-color: #ffffff;">
+                            <td class="m-pad-lr--20" style="padding: 48px 24px 48px 24px; background-color: #ffffff;">
                                 <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
                                     <tr>
                                         <td>
-                                            <h2 class="m-textAlign--center dm-text-dark" style="color: #334350; font-family: 'Roboto', Arial, sans-serif; font-size: 24px; font-weight: 700; line-height: 1.3; text-align: left;">
+                                            <h2 class="m-textAlign--center" style="color: #334350; font-family: 'Roboto', Arial, sans-serif; font-size: 24px; font-weight: 700; line-height: 1.3; text-align: left;">
                                                 Upcoming Events
                                             </h2>
-                                            <p class="m-textAlign--center dm-text-muted" style="color: #616D77; font-family: 'Roboto', Arial, sans-serif; font-size: 14px; font-weight: 400; line-height: 1.5; margin-top: 6px; text-align: left;">
+                                            <p class="m-textAlign--center" style="color: #616D77; font-family: 'Roboto', Arial, sans-serif; font-size: 14px; font-weight: 400; line-height: 1.5; margin-top: 6px; text-align: left;">
                                                 Event dates and times are subject to change without notice.
                                             </p>
                                         </td>
@@ -431,7 +421,7 @@
                                             <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
                                                 <tr>
                                                     <td class="m--stack" width="96" align="center" valign="middle" style="width: 96px;">
-                                                        <table class="m-float--center dm-bg-card" width="96" height="96" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 96px; height: 96px; background-color: #EBEDEE; border-radius: 48px;">
+                                                        <table class="m-float--center" width="96" height="96" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 96px; height: 96px; background-color: #EBEDEE; border-radius: 48px;">
                                                             <tr>
                                                                 <td align="center" valign="middle">
                                                                     <p style="color: #ef1b00; font-family: 'Roboto', Arial, sans-serif; font-size: 24px; font-weight: 700; line-height: 1.1; text-align: center;">31</p>
@@ -447,13 +437,13 @@
                                                     </td>
                                                     <td class="m--hide" width="24" style="width: 24px;">&nbsp;</td>
                                                     <td class="m--stack m-pad-t--15 m-textAlign--center" width="322" align="left" valign="middle" style="width: 322px;">
-                                                        <p class="m-textAlign--center dm-text-dark" style="color: #041727; font-family: 'Roboto', Arial, sans-serif; font-size: 15px; font-weight: 700; line-height: 1.4; text-align: left;">
+                                                        <p class="m-textAlign--center" style="color: #041727; font-family: 'Roboto', Arial, sans-serif; font-size: 15px; font-weight: 700; line-height: 1.4; text-align: left;">
                                                             Giving Back Charity Gala
                                                         </p>
-                                                        <p class="m-textAlign--center dm-text-muted" style="color: #334350; font-family: 'Roboto', Arial, sans-serif; font-size: 14px; font-weight: 400; line-height: 1.45; margin-top: 4px; text-align: left;">
+                                                        <p class="m-textAlign--center" style="color: #334350; font-family: 'Roboto', Arial, sans-serif; font-size: 14px; font-weight: 400; line-height: 1.45; margin-top: 4px; text-align: left;">
                                                             Enjoy a night of gourmet dining, live music, and silent auctions in support of local families.
                                                         </p>
-                                                        <p class="m-textAlign--center dm-text-muted" style="color: #616D77; font-family: 'Roboto', Arial, sans-serif; font-size: 13px; font-weight: 400; line-height: 1.4; margin-top: 6px; text-align: left;">
+                                                        <p class="m-textAlign--center" style="color: #616D77; font-family: 'Roboto', Arial, sans-serif; font-size: 13px; font-weight: 400; line-height: 1.4; margin-top: 6px; text-align: left;">
                                                             <em>May 31 &bull; 6:30 PM ET</em>
                                                         </p>
                                                     </td>
@@ -473,7 +463,7 @@
                                             <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
                                                 <tr>
                                                     <td class="m--stack" width="96" align="center" valign="middle" style="width: 96px;">
-                                                        <table class="m-float--center dm-bg-card" width="96" height="96" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 96px; height: 96px; background-color: #EBEDEE; border-radius: 48px;">
+                                                        <table class="m-float--center" width="96" height="96" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 96px; height: 96px; background-color: #EBEDEE; border-radius: 48px;">
                                                             <tr>
                                                                 <td align="center" valign="middle">
                                                                     <p style="color: #ef1b00; font-family: 'Roboto', Arial, sans-serif; font-size: 24px; font-weight: 700; line-height: 1.1; text-align: center;">29</p>
@@ -489,13 +479,13 @@
                                                     </td>
                                                     <td class="m--hide" width="24" style="width: 24px;">&nbsp;</td>
                                                     <td class="m--stack m-pad-t--15 m-textAlign--center" width="322" align="left" valign="middle" style="width: 322px;">
-                                                        <p class="m-textAlign--center dm-text-dark" style="color: #041727; font-family: 'Roboto', Arial, sans-serif; font-size: 15px; font-weight: 700; line-height: 1.4; text-align: left;">
+                                                        <p class="m-textAlign--center" style="color: #041727; font-family: 'Roboto', Arial, sans-serif; font-size: 15px; font-weight: 700; line-height: 1.4; text-align: left;">
                                                             HelpCo Fundraising Walkathon
                                                         </p>
-                                                        <p class="m-textAlign--center dm-text-muted" style="color: #334350; font-family: 'Roboto', Arial, sans-serif; font-size: 14px; font-weight: 400; line-height: 1.45; margin-top: 4px; text-align: left;">
+                                                        <p class="m-textAlign--center" style="color: #334350; font-family: 'Roboto', Arial, sans-serif; font-size: 14px; font-weight: 400; line-height: 1.45; margin-top: 4px; text-align: left;">
                                                             Lace up your sneakers and join our community for our annual 5K fundraising Walkathon.
                                                         </p>
-                                                        <p class="m-textAlign--center dm-text-muted" style="color: #616D77; font-family: 'Roboto', Arial, sans-serif; font-size: 13px; font-weight: 400; line-height: 1.4; margin-top: 6px; text-align: left;">
+                                                        <p class="m-textAlign--center" style="color: #616D77; font-family: 'Roboto', Arial, sans-serif; font-size: 13px; font-weight: 400; line-height: 1.4; margin-top: 6px; text-align: left;">
                                                             <em>June 29 &bull; 12:30 PM ET</em>
                                                         </p>
                                                     </td>
@@ -515,7 +505,7 @@
                                             <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
                                                 <tr>
                                                     <td class="m--stack" width="96" align="center" valign="middle" style="width: 96px;">
-                                                        <table class="m-float--center dm-bg-card" width="96" height="96" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 96px; height: 96px; background-color: #EBEDEE; border-radius: 48px;">
+                                                        <table class="m-float--center" width="96" height="96" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 96px; height: 96px; background-color: #EBEDEE; border-radius: 48px;">
                                                             <tr>
                                                                 <td align="center" valign="middle">
                                                                     <p style="color: #ef1b00; font-family: 'Roboto', Arial, sans-serif; font-size: 24px; font-weight: 700; line-height: 1.1; text-align: center;">14</p>
@@ -531,13 +521,13 @@
                                                     </td>
                                                     <td class="m--hide" width="24" style="width: 24px;">&nbsp;</td>
                                                     <td class="m--stack m-pad-t--15 m-textAlign--center" width="322" align="left" valign="middle" style="width: 322px;">
-                                                        <p class="m-textAlign--center dm-text-dark" style="color: #041727; font-family: 'Roboto', Arial, sans-serif; font-size: 15px; font-weight: 700; line-height: 1.4; text-align: left;">
+                                                        <p class="m-textAlign--center" style="color: #041727; font-family: 'Roboto', Arial, sans-serif; font-size: 15px; font-weight: 700; line-height: 1.4; text-align: left;">
                                                             Annual HelpCo Charity Concert
                                                         </p>
-                                                        <p class="m-textAlign--center dm-text-muted" style="color: #334350; font-family: 'Roboto', Arial, sans-serif; font-size: 14px; font-weight: 400; line-height: 1.45; margin-top: 4px; text-align: left;">
+                                                        <p class="m-textAlign--center" style="color: #334350; font-family: 'Roboto', Arial, sans-serif; font-size: 14px; font-weight: 400; line-height: 1.45; margin-top: 4px; text-align: left;">
                                                             Experience the power of music for a cause—every ticket directly funds our mobile health programs.
                                                         </p>
-                                                        <p class="m-textAlign--center dm-text-muted" style="color: #616D77; font-family: 'Roboto', Arial, sans-serif; font-size: 13px; font-weight: 400; line-height: 1.4; margin-top: 6px; text-align: left;">
+                                                        <p class="m-textAlign--center" style="color: #616D77; font-family: 'Roboto', Arial, sans-serif; font-size: 13px; font-weight: 400; line-height: 1.4; margin-top: 6px; text-align: left;">
                                                             <em>July 14 &bull; 7:00 PM ET</em>
                                                         </p>
                                                     </td>
@@ -587,7 +577,7 @@
 
                         <!-- START: Footer -->
                         <tr>
-                            <td class="m-pad-lr--20 dm-bg-white" style="padding: 40px 30px 36px 30px; background-color: #ffffff;">
+                            <td class="m-pad-lr--20" style="padding: 40px 30px 36px 30px; background-color: #ffffff;">
                                 <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
                                     <!-- Footer Logo -->
                                     <tr>
@@ -600,7 +590,7 @@
                                     <!-- Tagline -->
                                     <tr>
                                         <td align="center" style="padding-top: 10px;">
-                                            <p class="dm-text-muted" style="font-family: 'Roboto', Arial, sans-serif; font-size: 14px; font-weight: 400; color: #616D77; line-height: 1.4; text-align: center;">
+                                            <p style="font-family: 'Roboto', Arial, sans-serif; font-size: 14px; font-weight: 400; color: #616D77; line-height: 1.4; text-align: center;">
                                                 <em>Changing Lives With Your Help.</em>
                                             </p>
                                         </td>
@@ -634,16 +624,16 @@
                                     <!-- Legal & Unsubscribe -->
                                     <tr>
                                         <td style="padding-top: 30px;">
-                                            <p class="m-textAlign--center dm-text-muted" style="font-family: 'Roboto', Arial, sans-serif; font-size: 11px; font-weight: 400; color: #616D77; line-height: 1.5; text-align: left;">
+                                            <p class="m-textAlign--center" style="font-family: 'Roboto', Arial, sans-serif; font-size: 11px; font-weight: 400; color: #616D77; line-height: 1.5; text-align: left;">
                                                 1710 Simmons Rd, Billings, Montana 59101
                                             </p>
-                                            <p class="m-textAlign--center dm-text-muted" style="margin-top: 10px; font-family: 'Roboto', Arial, sans-serif; font-size: 11px; font-weight: 400; color: #616D77; line-height: 1.5; text-align: left;">
+                                            <p class="m-textAlign--center" style="margin-top: 10px; font-family: 'Roboto', Arial, sans-serif; font-size: 11px; font-weight: 400; color: #616D77; line-height: 1.5; text-align: left;">
                                                 We do not distribute or sell any of your information to anyone. Your privacy is our top priority; we uphold strict policies to ensure that we never compromise your trust or privacy.
                                             </p>
-                                            <p class="m-textAlign--center dm-text-muted" style="margin-top: 10px; font-family: 'Roboto', Arial, sans-serif; font-size: 11px; font-weight: 400; color: #616D77; line-height: 1.5; text-align: left;">
+                                            <p class="m-textAlign--center" style="margin-top: 10px; font-family: 'Roboto', Arial, sans-serif; font-size: 11px; font-weight: 400; color: #616D77; line-height: 1.5; text-align: left;">
                                                 Personalize your <a href="%%profile_center_url%%" target="_blank" style="color: #ef1b00; text-decoration: underline;">email preferences</a> or click here to <a href="%%unsub_center_url%%" target="_blank" style="color: #ef1b00; text-decoration: underline;">unsubscribe</a>.
                                             </p>
-                                            <p class="m-textAlign--center dm-text-muted" style="margin-top: 10px; font-family: 'Roboto', Arial, sans-serif; font-size: 11px; font-weight: 400; color: #616D77; line-height: 1.5; text-align: left;">
+                                            <p class="m-textAlign--center" style="margin-top: 10px; font-family: 'Roboto', Arial, sans-serif; font-size: 11px; font-weight: 400; color: #616D77; line-height: 1.5; text-align: left;">
                                                 &copy; 1997 &ndash; 2026 HelpCo. All rights reserved.
                                             </p>
                                         </td>
