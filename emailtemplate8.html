@@ -2,358 +2,277 @@
 <html xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office" lang="en" xml:lang="en">
 
 <head>
-
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="format-detection" content="telephone=no, date=no, address=no, email=no">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=yes">
+    <meta name="format-detection" content="telephone=no, date=no, address=no, email=no, url=no">
     <meta name="x-apple-disable-message-reformatting">
+    <meta name="color-scheme" content="light">
+    <meta name="supported-color-schemes" content="light">
 
+    <!-- Browser Tab -->
+    <title>Lil One Books — Books for Every Little</title>
 
-    <!-- Browser Tabs  -->
-    <title>Books For Littles</title>
-
-    <!-- Font Awesome Kit -->
-    <script src="https://kit.fontawesome.com/2ad381089d.js" crossorigin="anonymous"></script>
-
-
-    <!--  Fonts  -->
+    <!-- Fonts -->
+    <!--[if !mso]><!-->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <!-- Raleway -->
-    <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-    <!-- Roboto -->
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
-
-    <!--[if !mso]><!-->
-        <!-- Google Preconnect (Informs the browser that your page intends to establish a connection to another domain) -->
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-
-   
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@500;600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
     <!--<![endif]-->
 
-    <!--  Desktop Global Style  -->
+    <!-- Base & Reset Styles -->
     <style>
-        /* Box Sizing Resets */
-        html * {box-sizing: border-box;}
-        *, *::before, *::after {box-sizing: inherit;}
-        a, a:link, a:active, a:visited {color: #1A1A1A; text-decoration: none; padding: 0px;}
-        a img, a:visited img, a:link img {border: 0px; text-decoration: none; padding: 0px;}
+        html * { box-sizing: border-box; }
+        *, *::before, *::after { box-sizing: inherit; }
+        body { margin: 0 auto !important; padding: 0 !important; width: 100% !important; background-color: #F4F1F8; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; font-family: 'Roboto', Arial, sans-serif; }
+        table, td, th { mso-table-lspace: 0pt; mso-table-rspace: 0pt; border-collapse: collapse; }
+        img { border: 0; height: auto; line-height: 100%; outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; }
+        p, h1, h2, h3 { margin: 0; padding: 0; }
+        a { text-decoration: none; }
+        .hover-btn:hover { background-color: #1F2937 !important; }
+        .hover-link:hover { text-decoration: underline !important; }
 
+        /* Gmail full-width body fix */
+        u + #body a { color: inherit; text-decoration: none; font-size: inherit; font-family: inherit; font-weight: inherit; line-height: inherit; }
+        #MessageViewBody a { color: inherit; text-decoration: none; font-size: inherit; font-family: inherit; font-weight: inherit; line-height: inherit; }
     </style>
 
-    <!--  Gmail Specific  -->
-    <style type="text/css" data-embed="">
+    <!-- Outlook Specific -->
+    <!--[if mso]>
+        <style type="text/css">
+            body, table, td, th, h1, h2, h3, p, a, span { font-family: Arial, sans-serif !important; }
+        </style>
+    <![endif]-->
+    <!--[if gte mso 9]>
+        <xml>
+            <o:OfficeDocumentSettings>
+                <o:AllowPNG/>
+                <o:PixelsPerInch>96</o:PixelsPerInch>
+            </o:OfficeDocumentSettings>
+        </xml>
+    <![endif]-->
+
+    <!-- Media Queries -->
+    <style>
         @media only screen and (max-width: 600px) {
-            /* Gmail full width body fix */
-            #gbt_container {transform: none !important;}
-            #gbt_innerContainer {margin: 0px auto !important;}
-            u + #body {width: 100vw !important; max-width: 100% !important;}
+            u + #body { width: 100vw !important; max-width: 100% !important; }
+            .m-width-100p { width: 100% !important; max-width: 100% !important; }
+            .m-stack { width: 100% !important; display: block !important; max-width: 100% !important; }
+            .m-pad-lr-20 { padding-left: 20px !important; padding-right: 20px !important; }
+            .m-pad-t-15 { padding-top: 15px !important; }
+            .m-pad-t-24 { padding-top: 24px !important; }
+            .m-float-center { float: none !important; margin: 0 auto !important; }
+            .m-textAlign-center { text-align: center !important; }
+            .m-h1 { font-size: 26px !important; line-height: 1.25 !important; }
+            .m-lead { font-size: 16px !important; line-height: 1.55 !important; }
         }
     </style>
-    <style type="text/css" data-embed="">
-        .gmailFix {display: none; display: none !important;}
-    </style>
-
-
-<!--  Media Queries  -->
-    <style>
-        @media only screen and (max-width: 600px) {
-
-            .m-width-100p {width: 100% !important;}
-            .m-pad-lr-20 {padding-left: 20px !important; padding-right: 20px !important;}
-            .m-float-center {float: inherit !important;}
-            .m-textAlign-center {text-align: center !important;}
-
-        }
-    </style>
-
 </head>
 
-<body id="body" style="width: 100%; padding: 0px; margin: 0px auto;">
+<body id="body" style="width: 100%; padding: 0; margin: 0 auto; background-color: #F4F1F8;">
 
-    <!--  START: Preheader -->
-    <div style="display: none; max-height: 0px; overflow: hidden;" aria-hidden="true">Kids Books for every Little in your life.</div>
+    <!-- START: Preheader -->
+    <div style="display: none; max-height: 0px; overflow: hidden;" aria-hidden="true">Three colorful, rhyming board books for ages 1–3—reserve your pre-order bundle at a special launch price!</div>
     <!--[if !mso]><!-->
     <div style="display: none; max-height: 0px; overflow: hidden;" aria-hidden="true">
-    &nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;<wbr>&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;<wbr>&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;<wbr>&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;<wbr>&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;<wbr>&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;<wbr>&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;<wbr>&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;<wbr>&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;<wbr>&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;<wbr>&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;<wbr>&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;</div>
+    &nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;<wbr>&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;<wbr>&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;<wbr>&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;<wbr>&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;<wbr>&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;</div>
     <!--<![endif]-->
-    <!--  END: Preheader -->
+    <!-- END: Preheader -->
 
     <!-- START: Accessible Email Article -->
-    <div role="article" aria-roledescription="email" aria-label="KidsBooks" lang="en">
+    <div role="article" aria-roledescription="email" aria-label="Lil One Books: Books for Every Little Pre-Order" lang="en" style="font-size: 1rem;">
 
-        <!-- START: Email Wrapper (Background area outside the main email) -->
-        <table class="m-width-100p m-float-center" width="100%" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%; margin: 0px auto; float: none;">
+        <!-- START: Email Wrapper -->
+        <table width="100%" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%; margin: 0 auto; background-color: #F4F1F8;">
             <tr>
-                <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; mso-line-height-rule: exactly; padding-top: 0px; padding-bottom: 20px;">
+                <td width="100%" align="center" style="padding: 20px 10px 30px 10px;">
 
-                    <!--  START: Email Container -->
-                    <table class="m-width-100p m-float-center" width="600" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 600px; max-width: 600px; margin: 0px auto; float: none; background-color: #d8cbe9;">
+                    <!-- START: Email Container (600px) -->
+                    <table class="m-width-100p" width="600" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 600px; max-width: 600px; margin: 0 auto; background-color: #d8cbe9; border-radius: 12px; overflow: hidden;">
 
-                        <!--  START: Header Container  -->
+                        <!-- START: Top Brand Bar -->
                         <tr>
-                            <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; mso-line-height-rule: exactly;">
-                                <table class="m-width-100p m-float-center" width="100%" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%; margin: 0px auto; float: none;">
-
-                                    <!-- START: Full-Width Image -->
+                            <td class="m-pad-lr-20" style="padding: 18px 28px 14px 28px; background-color: #d8cbe9;">
+                                <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
                                     <tr>
-                                        <!-- container for vertical spacing -->
-                                        <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-top: 50px; mso-line-height-rule: exactly;">
-                                            <table class="m-width-100p m-float-center" width="100%" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="width: 100%; margin: 0px auto; float: none;">
-                                                <tr>
-                                                    <!-- container for horizontal spacing and background -->
-                                                    <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; mso-line-height-rule: exactly;">
-                                                        <table class="m-width-100p m-float-center" width="100%" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="width: 100%; margin: 0px auto; float: none;">
-                                                            <!-- image -->
-                                                            <tr>
-                                                                <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; mso-line-height-rule: exactly;"><a href="#" target="_blank" style=""><img class="m-width-100p" src="https://www.felixzavala.com/img/KidsBooksHeroImg.jpg" border="0" style="display: block; margin: 0px auto; max-width: 600px;" width="600" height="" alt="Kids Books"></a>
-                                                                </td>
-                                                            </tr>
-                                                        </table>
-                                                    </td>
-                                                </tr>
-                                            </table>
+                                        <td class="m-stack m-textAlign-center" width="60%" align="left" valign="middle" style="width: 60%;">
+                                            <a href="#" target="_blank" style="font-family: 'Raleway', Arial, sans-serif; font-size: 18px; font-weight: 800; color: #041727; letter-spacing: 1px; text-decoration: none;">
+                                                LIL ONE BOOKS
+                                            </a>
+                                        </td>
+                                        <td class="m-stack m-textAlign-center m-pad-t-15" width="40%" align="right" valign="middle" style="width: 40%;">
+                                            <p class="m-textAlign-center" style="font-family: 'Roboto', Arial, sans-serif; font-size: 12px; font-weight: 500; color: #2D233C; text-align: right;">
+                                                <a class="hover-link" href="#" target="_blank" style="color: #2D233C; text-decoration: underline;">View in browser</a>
+                                            </p>
                                         </td>
                                     </tr>
-                                    <!-- END: Full-Width Image -->
-                             
-
                                 </table>
                             </td>
                         </tr>
-                        <!--  END: Header Container  -->
+                        <!-- END: Top Brand Bar -->
 
-                        <!--  START: Body Container  -->
+                        <!-- START: Hero Header Image -->
                         <tr>
-                            <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-top: 40px; padding-bottom: 60px; mso-line-height-rule: exactly;">
-                                <table class="m-width-100p m-float-center" width="100%" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%; margin: 0px auto; float: none;">
+                            <td width="100%" align="center" style="padding: 0;">
+                                <a href="#" target="_blank">
+                                    <img class="m-width-100p" src="https://felixzavala.com/img/KidsBooksHeroImg.jpg" width="600" alt="Books for Every Little — New Board Book Series" style="display: block; margin: 0 auto; width: 100%; max-width: 600px; height: auto; border: 0;">
+                                </a>
+                            </td>
+                        </tr>
+                        <!-- END: Hero Header Image -->
 
-                                    <!-- START: Full-Width Image -->
+                        <!-- START: Secondary Feature Banner Image -->
+                        <tr>
+                            <td width="100%" align="center" style="padding: 28px 0 0 0;">
+                                <a href="#" target="_blank">
+                                    <img class="m-width-100p" src="https://felixzavala.com/img/kidsbooksfullwidthimage.jpg" width="600" alt="Vibrant children's board book illustrations" style="display: block; margin: 0 auto; width: 100%; max-width: 600px; height: auto; border: 0;">
+                                </a>
+                            </td>
+                        </tr>
+                        <!-- END: Secondary Feature Banner Image -->
+
+                        <!-- START: Series Intro Copy & Highlights -->
+                        <tr>
+                            <td class="m-pad-lr-20" align="center" style="padding: 36px 40px 10px 40px;">
+                                <p style="font-family: 'Raleway', Arial, sans-serif; font-size: 12px; font-weight: 800; color: #3D2B56; text-transform: uppercase; letter-spacing: 1.5px; text-align: center; margin-bottom: 10px;">
+                                    NEW BOARD BOOK SERIES &bull; AGES 1&ndash;3
+                                </p>
+                                <h1 class="m-h1" style="font-family: 'Raleway', Arial, sans-serif; font-size: 30px; font-weight: 800; color: #041727; line-height: 1.2; text-align: center;">
+                                    Books for Every Little
+                                </h1>
+                                <p class="m-lead" style="margin-top: 16px; font-family: 'Roboto', Arial, sans-serif; font-size: 17px; font-weight: 400; color: #1A2332; line-height: 1.6; text-align: center;">
+                                    Spark early curiosity with our brand-new 3-book board book collection. Designed for little hands, each title pairs vibrant artwork with playful rhyming stories that nurture early literacy and growth.
+                                </p>
+                            </td>
+                        </tr>
+
+                        <!-- START: 3-Pill Value Highlights -->
+                        <tr>
+                            <td class="m-pad-lr-20" style="padding: 20px 36px 8px 36px;">
+                                <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background-color: #EDE6F6; border-radius: 10px;">
                                     <tr>
-                                        <!-- container for vertical spacing -->
-                                        <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-top: 50px; mso-line-height-rule: exactly;">
-                                            <table class="m-width-100p m-float-center" width="100%" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="width: 100%; margin: 0px auto; float: none;">
-                                                <tr>
-                                                    <!-- container for horizontal spacing and background -->
-                                                    <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; mso-line-height-rule: exactly;">
-                                                        <table class="m-width-100p m-float-center" width="100%" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="width: 100%; margin: 0px auto; float: none;">
-                                                            <!-- image -->
-                                                            <tr>
-                                                                <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; mso-line-height-rule: exactly;"><a href="#" target="_blank" style=""><img class="m-width-100p" src="https://www.felixzavala.com/img/kidsbooksfullwidthimage.jpg" border="0" style="display: block; margin: 0px auto; max-width: 600px;" width="600" height="" alt="Kids Books"></a>
-                                                                </td>
-                                                            </tr>
-                                                        </table>
-                                                    </td>
-                                                </tr>
-                                            </table>
+                                        <td class="m-stack m-textAlign-center" width="33.33%" align="center" style="width: 33.33%; padding: 14px 10px; font-family: 'Raleway', Arial, sans-serif; font-size: 13px; font-weight: 700; color: #041727;">
+                                            &#9733; 3 Engaging Titles
+                                        </td>
+                                        <td class="m-stack m-textAlign-center" width="33.33%" align="center" style="width: 33.33%; padding: 14px 10px; font-family: 'Raleway', Arial, sans-serif; font-size: 13px; font-weight: 700; color: #041727;">
+                                            &#9733; Toddler-Tough Pages
+                                        </td>
+                                        <td class="m-stack m-textAlign-center" width="33.33%" align="center" style="width: 33.33%; padding: 14px 10px; font-family: 'Raleway', Arial, sans-serif; font-size: 13px; font-weight: 700; color: #041727;">
+                                            &#9733; Gift-Ready Bundle
                                         </td>
                                     </tr>
-                                    <!-- END: Full-Width Image -->
-
-
-                        
-                                    <!--  START: Heading and Text  -->
-                                    <tr>
-                                        <!-- container for vertical spacing -->
-                                        <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-top: 40px; mso-line-height-rule: exactly;">
-                                            <table class="m-width-100p m-float-center" width="100%" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="width: 100%; margin: 0px auto; float: none;">
-                                                <tr>
-                                                    <!-- container for horizontal spacing and background -->
-                                                    <td class="m-pad-lr-20" width="100%" align="center" border="0" style="width: 100%; padding: 0px 40px; mso-line-height-rule: exactly;">
-                                                  
-                                                        <p class="m-text--p" style="padding: 0px; margin: 0px; margin-top: 10px; font-family: 'Raleway', Arial, sans-serif; font-size: 22px; font-weight: 700; color: #041727; mso-line-height-alt: 23px; line-height: 1.4; letter-spacing: normal; text-align: center;">Discover our new children's board book series, <span style="font-weight: 800">Books for Every Little,</span> with three engaging titles for kids 1-3. Featuring vibrant illustrations and rhyming text, these durable books promote literacy and growth, perfect for home libraries and gifts.
-
-
-                                                        </p>
-                                                   
-                                                    </td>
-                                                </tr>
-                                            </table>
-                                        </td>
-                                    </tr>
-                                    <!--  END: Heading and Text  -->
-                       
-
-
-                                    <!-- START: Full-Width Image -->
-                                    <tr>
-                                        <!-- container for vertical spacing -->
-                                        <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-top: 50px; mso-line-height-rule: exactly; ">
-                                            <table class="m-width-100p m-float-center" width="100%" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="width: 100%; margin: 0px auto; float: none;">
-                                                <tr>
-                                                    <!-- container for horizontal spacing and background -->
-                                                    <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; mso-line-height-rule: exactly;">
-                                                        <table class="m-width-100p m-float-center" width="100%" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="width: 100%; margin: 0px auto; float: none;">
-                                                            <!-- image -->
-                                                            <tr>
-                                                                <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; mso-line-height-rule: exactly;"><a href="#" target="_blank" style=""><img class="m-width-100p" src="https://www.felixzavala.com/img/kidsbooks2.jpg" border="0" style="display: block; margin: 0px auto; max-width: 600px;" width="600" height="" alt="Kids Books"></a>
-                                                                </td>
-                                                            </tr>
-                                                        </table>
-                                                    </td>
-                                                </tr>
-                                            </table>
-                                        </td>
-                                    </tr>
-                                    <!-- END: Full-Width Image -->
-                                    <!--  START: Heading and Text  -->
-                                    <tr>
-                                        <!-- container for vertical spacing -->
-                                        <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-top: 0px; mso-line-height-rule: exactly;">
-                                            <table class="m-width-100p m-float-center" width="100%" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="width: 100%; margin: 0px auto; float: none;">
-                                                <tr>
-                                                    <!-- container for horizontal spacing and background -->
-                                                    <td class="m-pad-lr-20" width="100%" align="center" border="0" style="width: 100%; padding: 0px 80px; mso-line-height-rule: exactly;">
-
-                                                        <p class="m-text--p" style="padding: 0px 40px; margin: 0px; margin-top: 10px; font-family: 'Raleway', Arial, sans-serif; font-size: 22px; font-weight: 700; color: #041727; mso-line-height-alt: 23px; line-height: 1.4; letter-spacing: normal; text-align: center;">Pre-order now and Get this book series at a special price!
-                                                        </p>
-                                                   
-                                                    </td>
-                                                </tr>
-                                            </table>
-                                        </td>
-                                    </tr>
-                                    <!--  END: Heading and Text  -->
-                                    <!-- START: Button -->
-                                    <tr>
-                                        <!-- container for vertical spacing -->
-                                        <td width="100%" align="center" border="0" style="width: 100%; padding: 50px 0px; mso-line-height-rule: exactly;">
-                                            <table class="m-width-100p m-float-center" width="100%" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="width: 100%; margin: 0px auto; float: none; ">
-                                                <tr>
-                                                    <!-- horizontal spacing/background color/border -->
-                                                    <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; mso-line-height-rule: exactly;">
-                                                        <table class="m-float-center" width="100%" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%; margin: 0px auto; float: none;">
-                                                            <tr>
-                                                                <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; mso-line-height-rule: exactly;">
-                                                                    <!-- horizontal alignment -->
-                                                                    <table class="m-float-center" width="" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="margin: 0px auto; float: none;">
-                                                                        <tr>
-                                                                            <td class="m-text--button" width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-top: 14px; padding-right: 28px; padding-bottom: 14px; padding-left: 28px; mso-line-height-rule: exactly; background: #000000; font-family: 'Roboto', Arial, sans-serif; font-size: 18px; font-weight: 600; color: #FFFFFF; mso-line-height-alt: 14px; line-height: 1.0; letter-spacing: 1.2PX; text-align: center; border: 0px solid transparent; border-radius: 5px;"><a href="#" target="_blank" style="font-family: 'Raleway', Arial, sans-serif; color: #FFFFFF; text-decoration: none;" name="ButtonName_button" alias="ButtonName_button">PRE-ORDER NOW</a>
-                                                                            </td>
-                                                                        </tr>
-                                                                    </table>
-                                                                </td>
-                                                            </tr>
-                                                        </table>
-                                                    </td>
-                                                </tr>
-                                            </table>
-                                        </td>
-                                    </tr>
-                                    <!-- END: Button -->
                                 </table>
                             </td>
                         </tr>
-                        <!--  END: Body Container  -->
+                        <!-- END: 3-Pill Value Highlights -->
 
-                        <!--  START: Footer Container  -->
+                        <!-- START: Book Bundle Showcase Image -->
                         <tr>
-                            <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; mso-line-height-rule: exactly;">
-                                <table class="m-width-100p m-float-center" width="100%" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%; margin: 0px auto; float: none; background-color: #FFFFFF;">
+                            <td width="100%" align="center" style="padding: 28px 0 0 0;">
+                                <a href="#" target="_blank">
+                                    <img class="m-width-100p" src="https://felixzavala.com/img/kidsbooks2.jpg" width="600" alt="Three-book pre-order bundle preview" style="display: block; margin: 0 auto; width: 100%; max-width: 600px; height: auto; border: 0;">
+                                </a>
+                            </td>
+                        </tr>
+                        <!-- END: Book Bundle Showcase Image -->
 
+                        <!-- START: Pre-Order Callout & Bulletproof CTA -->
+                        <tr>
+                            <td class="m-pad-lr-20" align="center" style="padding: 28px 44px 48px 44px;">
+                                <h2 style="font-family: 'Raleway', Arial, sans-serif; font-size: 22px; font-weight: 800; color: #041727; line-height: 1.3; text-align: center;">
+                                    Reserve Your Set at a Special Pre-Order Price
+                                </h2>
+                                <p style="margin-top: 8px; font-family: 'Roboto', Arial, sans-serif; font-size: 14px; font-weight: 400; color: #2D233C; line-height: 1.5; text-align: center;">
+                                    Limited first-edition bundle pricing available before general release.
+                                </p>
 
+                                <!-- Bulletproof Outlook VML + Full-Block CTA Button -->
+                                <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="margin: 24px auto 0 auto;">
                                     <tr>
-                                        <!-- container for vertical spacing -->
-                                        <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; mso-line-height-rule: exactly;">
-                                            <table class="m-width-100p m-float-center" width="100%" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="width: 100%; margin: 0px auto; float: none;">
-                                                <tr>
-                                                    <!-- container for horizontal spacing and background -->
-                                                    <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-top: 30px; padding-right: 30px; padding-left: 30px; mso-line-height-rule: exactly; border-top: 1px solid #CCCCCC;">
-                                                        <table class="m-width-100p m-float-center" width="100%" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="width: 100%; margin: 0px auto; float: none;">
-                                                      
-                                                                                            <!-- text -->
-                                                                                            <tr>
-                                                                                                <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-top: 20px; mso-line-height-rule: exactly;">
-                                                                                                    <p class=" m-textAlign-center" style="padding: 0px; margin: 0px; font-family: 'Raleway', Arial, sans-serif; font-size: 26px; font-weight: 800; color: #041727; mso-line-height-alt: 20px; line-height: 1.4; letter-spacing: normal; text-align: center;">LIL ONE BOOKS</p>
-                                                                                                </td>
-                                                                                            </tr>
-                                                                                        </table>
-                                                                                    </td>
-                                                                                </tr>
-                                                                            </table>
-                                                                        </td>
+                                        <td align="center">
+                                            <!--[if mso]>
+                                            <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="#" style="height:50px;v-text-anchor:middle;width:230px;" arcsize="12%" stroke="f" fillcolor="#041727">
+                                                <w:anchorlock/>
+                                                <center style="color:#FFFFFF;font-family:Arial,sans-serif;font-size:16px;font-weight:bold;letter-spacing:1.2px;">PRE-ORDER NOW</center>
+                                            </v:roundrect>
+                                            <![endif]-->
+                                            <!--[if !mso]><!-->
+                                            <a class="hover-btn" href="#" target="_blank" name="ButtonName_button" alias="ButtonName_button" style="background-color: #041727; border-radius: 6px; color: #FFFFFF; display: inline-block; font-family: 'Raleway', Arial, sans-serif; font-size: 16px; font-weight: 800; letter-spacing: 1.2px; line-height: 50px; text-align: center; text-decoration: none; width: 230px; -webkit-text-size-adjust: none;">
+                                                PRE-ORDER NOW
+                                            </a>
+                                            <!--<![endif]-->
+                                        </td>
                                     </tr>
-
-                                    <tr>
-                                    <!-- container for vertical spacing -->
-                                    <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-top: 30px; mso-line-height-rule: exactly;">
-                                        <table class="m-width-100p m-float-center" width="100%" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="width: 100%; margin: 0px auto; float: none;">
-                                            <tr>
-                                                <!-- container for horizontal spacing and background -->
-                                                <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-left: 30px; padding-right: 30px; mso-line-height-rule: exactly;">
-                                                    <table class="m-float-center" width="" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="margin: 0px auto; float: none;">
-                                                        <tr>
-                                                            <!-- col 1 -->
-                                                            <td width="40" align="center" border="0" style="width: 40px; padding: 0px; mso-line-height-rule: exactly;"><a href="#" target="_blank" style=""><i class="fa-brands fa-facebook fa-3x"></i></a>
-                                                            </td>
-                                                            <!-- spacer -->
-                                                            <td width="40" align="center" border="0" style="width: 40px; padding: 0px 0px 0px; text-align: center; vertical-align: top;">&nbsp;</td>
-                                                            <!-- col 2 -->
-                                                            <td width="40" align="center" border="0" style="width: 40px; padding: 0px; mso-line-height-rule: exactly;"><a href="#" target="_blank" style=""><i class="fa-brands fa-x-twitter fa-3x"></i></a>
-                                                            </td>
-                                                            <!-- spacer -->
-                                                            <td width="40" align="center" border="0" style="width: 40px; padding: 0px 0px 0px; text-align: center; vertical-align: top;">&nbsp;</td>
-                                                            <!-- col 3 -->
-                                                            <td width="40" align="center" border="0" style="width: 40px; padding: 0px; mso-line-height-rule: exactly;"><a href="#" target="_blank" style=""><i class="fa-brands fa-instagram fa-3x"></i></a>
-                                                            </td>
-                                                        </tr>
-                                                    </table>
-                                                </td>
-                                            </tr>
-                                        </table>
-                                    </td>
-                                    </tr>
-
-                                    <tr>
-                                    <!-- container for vertical spacing -->
-                                    <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-top: 30px; mso-line-height-rule: exactly;">
-                                        <table class="m-width-100p m-float-center" width="100%" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="width: 100%; margin: 0px auto; float: none;">
-                                            <tr>
-                                                <!-- container for horizontal spacing and background -->
-                                                <td class="m-pad-lr-20" width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-left: 30px; padding-right: 30px; mso-line-height-rule: exactly; background-color: #FFFFFF;">
-                                                    <table class="m-width-100p m-float-center" width="100%" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="width: 100%; margin: 0px auto; float: none;">
-                                                        <!-- text -->
-                                                        <tr>
-                                                            <td width="100%" align="center" border="0" style="width: 100%; padding: 0px; mso-line-height-rule: exactly;">
-
-                                                                
-                                                                <!-- company info -->
-                                                                <p style="padding: 0px; margin: 0px; font-family: 'Roboto', Arial, sans-serif; font-size: 12px; font-weight: 400; color: #616D77; mso-line-height-alt: 16px; line-height: 1.4; letter-spacing: normal; text-align: center;">2143 East Main Street, Belmont, NC 28012</p>
-                                                    
-                                                            
-                                                                
-                                                        
-                                                                <!-- copyright -->
-                                                                <p style="padding: 0px; margin: 0px; margin-top: 10px; font-family: 'Roboto', Arial, sans-serif; font-size: 11px; font-weight: 400; color: #616D77; mso-line-height-alt: 16px; line-height: 1.4; letter-spacing: normal; text-align: center;">You can <a style="text-decoration: underline;" href="#">unsubscribe</a> from this list here.</p>
-                                                                
-                                                            </td>
-                                                        </tr>
-                                                    </table>
-                                                </td>
-                                            </tr>
-                                        </table>
-                                    </td>
-                                    </tr>
-
                                 </table>
                             </td>
                         </tr>
-                        <!--  END: Footer Container  -->
+                        <!-- END: Pre-Order Callout & Bulletproof CTA -->
+
+                        <!-- START: Footer -->
+                        <tr>
+                            <td class="m-pad-lr-20" align="center" style="padding: 36px 30px 32px 30px; background-color: #FFFFFF; border-top: 1px solid #E2DCEB;">
+                                <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                                    <!-- Brand Wordmark -->
+                                    <tr>
+                                        <td align="center">
+                                            <a href="#" target="_blank" style="font-family: 'Raleway', Arial, sans-serif; font-size: 24px; font-weight: 800; color: #041727; letter-spacing: 1.5px; text-decoration: none;">
+                                                LIL ONE BOOKS
+                                            </a>
+                                        </td>
+                                    </tr>
+                                    <!-- Social Icons (Real Hosted Images — Email-Client Safe) -->
+                                    <tr>
+                                        <td align="center" style="padding-top: 22px;">
+                                            <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="margin: 0 auto;">
+                                                <tr>
+                                                    <td width="34" align="center">
+                                                        <a href="#" target="_blank">
+                                                            <img src="https://felixzavala.com/assets/img/Facebook_Black.png" width="34" alt="Facebook" style="display: block; width: 34px; max-width: 34px; height: auto; border: 0;">
+                                                        </a>
+                                                    </td>
+                                                    <td width="24" style="width: 24px;">&nbsp;</td>
+                                                    <td width="34" align="center">
+                                                        <a href="#" target="_blank">
+                                                            <img src="https://felixzavala.com/assets/img/X_logo.jpg" width="34" alt="X" style="display: block; width: 34px; max-width: 34px; height: auto; border: 0;">
+                                                        </a>
+                                                    </td>
+                                                    <td width="24" style="width: 24px;">&nbsp;</td>
+                                                    <td width="34" align="center">
+                                                        <a href="#" target="_blank">
+                                                            <img src="https://felixzavala.com/assets/img/LinkedIn_Black.png" width="34" alt="LinkedIn" style="display: block; width: 34px; max-width: 34px; height: auto; border: 0;">
+                                                        </a>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </td>
+                                    </tr>
+                                    <!-- Address, Unsubscribe & Copyright -->
+                                    <tr>
+                                        <td align="center" style="padding-top: 22px;">
+                                            <p style="font-family: 'Roboto', Arial, sans-serif; font-size: 12px; font-weight: 400; color: #616D77; line-height: 1.5; text-align: center;">
+                                                2143 East Main Street, Belmont, NC 28012
+                                            </p>
+                                            <p style="margin-top: 8px; font-family: 'Roboto', Arial, sans-serif; font-size: 11px; font-weight: 400; color: #616D77; line-height: 1.5; text-align: center;">
+                                                You can <a class="hover-link" href="#" target="_blank" style="color: #041727; text-decoration: underline;">unsubscribe</a> or <a class="hover-link" href="#" target="_blank" style="color: #041727; text-decoration: underline;">update your preferences</a> anytime.<br>
+                                                &copy; 2026 Lil One Books. All rights reserved.
+                                            </p>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                        <!-- END: Footer -->
 
                     </table>
-                    <!--  END: Email Container -->
+                    <!-- END: Email Container (600px) -->
 
                 </td>
             </tr>
         </table>
-        <!--  END: Email Wrapper  -->
+        <!-- END: Email Wrapper -->
 
     </div>
-    <!--  END: Accessible Email Article  -->
-
+    <!-- END: Accessible Email Article -->
 
 </body>
-
 </html>
