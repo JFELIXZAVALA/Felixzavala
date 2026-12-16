@@ -38,8 +38,9 @@
       font-family: "Orbitron", sans-serif;
     }
 
+    /* Left Hero Image Sidebar (40%) */
     .hero-sidebar {
-      width: 42%;
+      width: 40%;
       height: 100vh;
       position: fixed;
       top: 0;
@@ -59,22 +60,26 @@
         url('https://felixzavala.com/img/CyberPunk-Hero_1280x853-min.jpg');
     }
 
+    /* Main Right Column (60%) with Subtle Cyberpunk Grid */
     .auth-main {
-      margin-left: 42%;
+      margin-left: 40%;
       min-height: 100vh;
       display: flex;
       flex-direction: column;
       justify-content: center;
       align-items: center;
-      padding: 40px 24px;
-      background:
-        radial-gradient(circle at top right, rgba(0, 255, 255, 0.08), transparent 45%),
-        var(--bg-dark);
+      padding: 32px 48px;
+      background-color: var(--bg-dark);
+      background-image:
+        radial-gradient(circle at center, rgba(0, 255, 255, 0.1), transparent 65%),
+        linear-gradient(rgba(0, 255, 255, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 255, 255, 0.04) 1px, transparent 1px);
+      background-size: 100% 100%, 36px 36px, 36px 36px;
     }
 
     .auth-container {
       width: 100%;
-      max-width: 460px;
+      max-width: 520px;
       text-align: center;
     }
 
@@ -102,7 +107,7 @@
     }
 
     .brand-title {
-      font-size: clamp(24px, 3.5vw, 32px);
+      font-size: clamp(24px, 3.5vw, 34px);
       font-weight: 800;
       letter-spacing: 1px;
       margin: 0 0 10px;
@@ -192,10 +197,12 @@
 </head>
 <body>
 
+  <!-- Desktop Left Hero Sidebar (40%) -->
   <aside class="hero-sidebar" aria-hidden="true">
     <div class="bgimg"></div>
   </aside>
 
+  <!-- Main Content (60%) -->
   <main class="auth-main">
     <div class="auth-container">
       <section class="auth-card" aria-label="Account Created Confirmation">
@@ -215,7 +222,7 @@
         </div>
 
         <a href="https://felixzavala.com/" class="primary-btn">Back to Portfolio</a>
-        <a href="https://felixzavala.com/AntiSocialHackerLP.html" class="back-link">&larr; Return to Sign-Up Page</a>
+        <a href="index.html" class="back-link">&larr; Return to Sign-Up Page</a>
       </section>
     </div>
   </main>
