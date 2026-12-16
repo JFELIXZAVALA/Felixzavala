@@ -41,9 +41,9 @@
       font-family: "Orbitron", sans-serif;
     }
 
-    /* Left Hero Image Sidebar */
+    /* Left Hero Image Sidebar (40%) */
     .hero-sidebar {
-      width: 42%;
+      width: 40%;
       height: 100vh;
       position: fixed;
       top: 0;
@@ -63,28 +63,31 @@
         url('https://felixzavala.com/img/CyberPunk-Hero_1280x853-min.jpg');
     }
 
-    /* Main Right Column */
+    /* Main Right Column (60%) with Subtle Cyberpunk Grid */
     .auth-main {
-      margin-left: 42%;
+      margin-left: 40%;
       min-height: 100vh;
       display: flex;
       flex-direction: column;
       justify-content: center;
       align-items: center;
-      padding: 40px 24px;
-      background:
-        radial-gradient(circle at top right, rgba(0, 255, 255, 0.08), transparent 45%),
-        var(--bg-dark);
+      padding: 32px 48px;
+      background-color: var(--bg-dark);
+      background-image:
+        radial-gradient(circle at center, rgba(0, 255, 255, 0.1), transparent 65%),
+        linear-gradient(rgba(0, 255, 255, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 255, 255, 0.04) 1px, transparent 1px);
+      background-size: 100% 100%, 36px 36px, 36px 36px;
     }
 
     .auth-container {
       width: 100%;
-      max-width: 440px;
+      max-width: 520px;
       text-align: center;
     }
 
     .brand-title {
-      font-size: clamp(28px, 4vw, 40px);
+      font-size: clamp(28px, 4vw, 42px);
       font-weight: 800;
       letter-spacing: 1px;
       margin: 0 0 10px;
@@ -101,7 +104,7 @@
       letter-spacing: 2px;
       text-transform: uppercase;
       color: var(--text-muted);
-      margin: 0 0 28px;
+      margin: 0 0 26px;
     }
 
     .mobile-hero {
@@ -119,7 +122,7 @@
       background: var(--card-bg);
       border: 1px solid var(--border-subtle);
       border-radius: 12px;
-      padding: 28px 24px;
+      padding: 32px 28px;
       box-shadow: 0 16px 40px rgba(0, 0, 0, 0.55);
       text-align: left;
     }
@@ -220,8 +223,24 @@
       transform: translateY(-1px);
     }
 
-    .auth-links {
+    .perk-strip {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      flex-wrap: wrap;
       margin-top: 20px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .perk-strip i {
+      color: var(--aqua);
+      margin-right: 5px;
+    }
+
+    .auth-links {
+      margin-top: 18px;
       font-family: system-ui, -apple-system, sans-serif;
       font-size: 14px;
       color: var(--text-muted);
@@ -255,12 +274,12 @@
 </head>
 <body>
 
-  <!-- Desktop Left Hero Sidebar -->
+  <!-- Desktop Left Hero Sidebar (40%) -->
   <aside class="hero-sidebar" aria-hidden="true">
     <div class="bgimg"></div>
   </aside>
 
-  <!-- Main Content -->
+  <!-- Main Content (60%) -->
   <main class="auth-main">
     <div class="auth-container" id="home">
 
@@ -324,6 +343,12 @@
           <button type="submit" class="submit-btn">Create Account</button>
         </form>
       </section>
+
+      <div class="perk-strip">
+        <span><i class="fa fa-check" aria-hidden="true"></i>Free Forever</span>
+        <span><i class="fa fa-check" aria-hidden="true"></i>Zero Meetings</span>
+        <span><i class="fa fa-check" aria-hidden="true"></i>Night-Owl Ready</span>
+      </div>
 
       <footer class="auth-links">
         <div>Having trouble logging in? <a href="#">Reset Access</a></div>
