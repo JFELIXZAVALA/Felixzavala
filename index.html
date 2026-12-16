@@ -10,8 +10,59 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="/css/style.css?v=6">
+  <link rel="stylesheet" href="/css/style.css?v=5">
   <script src="https://kit.fontawesome.com/2ad381089d.js" crossorigin="anonymous" defer></script>
+
+  <style>
+    /* Subtle full-width line under About Me */
+    .section-divider {
+      border: 0;
+      border-top: 1px solid var(--border-subtle, #2a313c);
+      width: 100%;
+      margin: 0 0 22px 0;
+    }
+
+    /* Dark Mode Toggle Button & Badge Enhancements */
+    .dark-mode-toggle-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--bg-pill, #262930);
+      border: 1px solid var(--border-subtle, #3a3f4b);
+      color: var(--text-primary, #f3f4f6);
+      padding: 5px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 500;
+      transition: all 0.2s ease;
+    }
+    .dark-mode-toggle-btn:hover {
+      border-color: #60a5fa;
+    }
+    .dark-mode-toggle-btn.active {
+      background: #1e293b;
+      border-color: #38bdf8;
+      color: #38bdf8;
+    }
+    .dark-mode-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 11px;
+      font-weight: 600;
+      color: #38bdf8;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      padding: 2px 7px;
+      border-radius: 999px;
+      margin-left: 6px;
+    }
+    .preview-modal-stage.dark-stage {
+      background: #0b0d10 !important;
+      transition: background 0.25s ease;
+    }
+  </style>
 </head>
 
 <body class="greyer w3-content" style="max-width:1600px">
@@ -256,7 +307,7 @@
           <a id="previewNewTabLink" href="#" target="_blank" rel="noopener" style="color:var(--accent-link); font-size:13px; font-weight:500;">
             <i class="fa fa-external-link"></i> Open Full Tab
           </a>
-          <button type="button" onclick="closePreview()" class="modal-close-btn">
+          <button type="button" onclick="closePreview()" style="background:var(--bg-pill); border:1px solid var(--border-subtle); color:var(--text-primary); padding:5px 10px; border-radius:6px; cursor:pointer; font-size:13px;">
             <i class="fa fa-times"></i> Close
           </button>
         </div>
