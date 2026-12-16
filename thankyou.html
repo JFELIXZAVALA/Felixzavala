@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Welcome to the Club | Slacker Hacker Club</title>
+  <meta name="description" content="Thanks for joining the Slacker Hacker Club. Procrastinate, Innovate, Dominate.">
+
+  <!-- W3.CSS & Font Awesome -->
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-dark: #06090f;
+      --card-bg: rgba(10, 15, 24, 0.92);
+      --border-subtle: rgba(0, 255, 255, 0.28);
+      --aqua: #00ffff;
+      --aqua-hover: #7df9ff;
+      --text-main: #f1f5f9;
+      --text-muted: #94a3b8;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      height: 100%;
+      margin: 0;
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      font-family: "Orbitron", sans-serif;
+    }
+
+    .hero-sidebar {
+      width: 42%;
+      height: 100vh;
+      position: fixed;
+      top: 0;
+      left: 0;
+      overflow: hidden;
+      border-right: 1px solid var(--border-subtle);
+    }
+
+    .bgimg {
+      width: 100%;
+      height: 100%;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-image:
+        linear-gradient(180deg, rgba(6, 9, 15, 0.15) 0%, rgba(6, 9, 15, 0.65) 100%),
+        url('https://felixzavala.com/img/CyberPunk-Hero_1280x853-min.jpg');
+    }
+
+    .auth-main {
+      margin-left: 42%;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 40px 24px;
+      background:
+        radial-gradient(circle at top right, rgba(0, 255, 255, 0.08), transparent 45%),
+        var(--bg-dark);
+    }
+
+    .auth-container {
+      width: 100%;
+      max-width: 460px;
+      text-align: center;
+    }
+
+    .auth-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 36px 28px;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.55);
+    }
+
+    .status-icon {
+      width: 68px;
+      height: 68px;
+      margin: 0 auto 20px;
+      border-radius: 50%;
+      background: rgba(0, 255, 255, 0.1);
+      border: 2px solid var(--aqua);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--aqua);
+      font-size: 30px;
+      box-shadow: 0 0 20px rgba(0, 255, 255, 0.25);
+    }
+
+    .brand-title {
+      font-size: clamp(24px, 3.5vw, 32px);
+      font-weight: 800;
+      letter-spacing: 1px;
+      margin: 0 0 10px;
+      color: #ffffff;
+    }
+
+    .glow {
+      text-shadow: 0 0 10px rgba(0, 255, 255, 0.65), 0 0 24px rgba(0, 255, 255, 0.25);
+    }
+
+    .welcome-copy {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      color: var(--text-muted);
+      margin: 0 0 24px;
+    }
+
+    .welcome-copy strong {
+      color: var(--aqua);
+      font-weight: 600;
+    }
+
+    .terminal-box {
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      border-radius: 8px;
+      padding: 14px 16px;
+      text-align: left;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13px;
+      color: #cbd5e1;
+      margin-bottom: 26px;
+      line-height: 1.7;
+    }
+
+    .terminal-box span {
+      color: var(--aqua);
+    }
+
+    .primary-btn {
+      display: inline-block;
+      width: 100%;
+      background: var(--aqua);
+      color: #020617;
+      text-decoration: none;
+      border-radius: 8px;
+      padding: 14px 20px;
+      font-family: "Orbitron", sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      transition: background 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+    }
+
+    .primary-btn:hover {
+      background: var(--aqua-hover);
+      box-shadow: 0 0 18px rgba(0, 255, 255, 0.45);
+      transform: translateY(-1px);
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 18px;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 14px;
+      color: var(--text-muted);
+      text-decoration: none;
+    }
+
+    .back-link:hover {
+      color: var(--aqua);
+      text-decoration: underline;
+    }
+
+    @media (max-width: 992px) {
+      .hero-sidebar {
+        display: none;
+      }
+      .auth-main {
+        margin-left: 0;
+        padding: 32px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <aside class="hero-sidebar" aria-hidden="true">
+    <div class="bgimg"></div>
+  </aside>
+
+  <main class="auth-main">
+    <div class="auth-container">
+      <section class="auth-card" aria-label="Account Created Confirmation">
+        <div class="status-icon" aria-hidden="true">
+          <i class="fa fa-check"></i>
+        </div>
+
+        <h1 class="brand-title glow">Access Granted</h1>
+        <p class="welcome-copy">
+          Welcome to the <strong>Slacker Hacker Club</strong>. Your account is officially queued up—we'll send your onboarding packet right after our nap.
+        </p>
+
+        <div class="terminal-box">
+          <div>&gt; STATUS: <span>ACTIVE_DEMO</span></div>
+          <div>&gt; HANDLE: <span id="userEmailDisplay">member@slackerhacker.club</span></div>
+          <div>&gt; CLEARANCE: <span>LEVEL_01_PROCRASTINATOR</span></div>
+        </div>
+
+        <a href="https://felixzavala.com/" class="primary-btn">Back to Portfolio</a>
+        <a href="https://felixzavala.com/AntiSocialHackerLP.html" class="back-link">&larr; Return to Sign-Up Page</a>
+      </section>
+    </div>
+  </main>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const email = params.get("email");
+    if (email) {
+      document.getElementById("userEmailDisplay").textContent = email;
+    }
+  </script>
+
+</body>
+</html>
