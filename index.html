@@ -55,6 +55,34 @@
       transition: background 0.25s ease;
     }
 
+    /* Filter Pills Bar */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+    .filter-pill {
+      background: var(--bg-pill, #262930);
+      border: 1px solid var(--border-subtle, #3a3f4b);
+      color: var(--text-muted, #d1d5db);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .filter-pill:hover {
+      border-color: #60a5fa;
+      color: var(--text-primary, #f3f4f6);
+    }
+    .filter-pill.active {
+      background: var(--accent-primary, #e64a19);
+      border-color: var(--accent-primary, #e64a19);
+      color: #ffffff;
+    }
+
     /* Enhanced Technical Skills Grid */
     .skills-grid {
       display: grid;
@@ -126,12 +154,13 @@
     .stats-strip {
       display: flex;
       flex-wrap: wrap;
-      gap: 24px;
-      margin-top: 24px;
-      padding: 16px 20px;
+      gap: 28px;
+      margin-top: 22px;
+      padding: 16px 22px;
       background: var(--bg-card, #1c1f24);
       border: 1px solid var(--border-subtle, #2f3540);
       border-radius: 10px;
+      max-width: 920px;
     }
     .stat-item {
       display: flex;
@@ -148,6 +177,16 @@
       color: var(--text-muted, #9ca3af);
       margin-top: 2px;
     }
+    .hero-cta-line {
+      margin-top: 14px;
+      font-size: 14px;
+      color: var(--text-muted, #9ca3af);
+    }
+    .hero-cta-line a {
+      color: #ff6e40;
+      font-weight: 600;
+      text-decoration: underline;
+    }
   </style>
 </head>
 
@@ -161,7 +200,7 @@
       </button>
 
       <a href="https://felixzavala.com/">
-        <img src="https://felixzavala.com/img/b9e281d5-6c88-4cfb-b3a9-49b1577e0cb3.webp" alt="Felix Zavala" width="140" height="140" style="width:140px; height:140px; object-fit:cover;" class="avatar-ring">
+        <img src="/img/b9e281d5-6c88-4cfb-b3a9-49b1577e0cb3.webp" alt="Felix Zavala" width="140" height="140" style="width:140px; height:140px; object-fit:cover;" class="avatar-ring">
       </a>
 
       <h1 class="name white" style="margin:16px 0 2px;">Felix Zavala</h1>
@@ -237,7 +276,7 @@
     <div class="w3-hide-large w3-padding-16" style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--border-subtle);">
       <button type="button" class="w3-button w3-xlarge w3-hover-text-grey" onclick="w3_open()" aria-label="Open navigation menu"><i class="fa fa-bars"></i></button>
       <span class="name" style="font-size:20px;">Felix Zavala</span>
-      <img src="img/b9e281d5-6c88-4cfb-b3a9-49b1577e0cb3.webp" alt="Felix Zavala" width="42" height="42" style="width:42px; height:42px; object-fit:cover;" class="avatar-ring">
+      <img src="/img/b9e281d5-6c88-4cfb-b3a9-49b1577e0cb3.webp" alt="Felix Zavala" width="42" height="42" style="width:42px; height:42px; object-fit:cover;" class="avatar-ring">
     </div>
 
     <!-- About Me -->
@@ -247,41 +286,64 @@
       <p class="t18" style="max-width:920px;">
         Hi, I’m Felix. I’m an Email Developer with 5 years of experience building responsive HTML emails and managing CMS platforms like WordPress and Optimizely. I help brands connect and grow online.
       </p>
+
+      <div class="stats-strip" aria-label="Key career highlights">
+        <div class="stat-item">
+          <span class="stat-number">5 Years</span>
+          <span class="stat-label">Email &amp; Web Dev Experience</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">40+</span>
+          <span class="stat-label">Email Clients QA Tested</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">Litmus / EoA</span>
+          <span class="stat-label">Pre-Send Verification</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">CAN-SPAM</span>
+          <span class="stat-label">Compliance &amp; Accessibility</span>
+        </div>
+      </div>
+
+      <p class="hero-cta-line">
+        Currently open to full-time and contract roles &mdash; <a href="mailto:Jfelixzavala10@gmail.com">let&rsquo;s connect</a>.
+      </p>
     </header>
 
     <!-- Technical Skills & Core Stack -->
     <section id="skills" class="w3-container" style="padding-top:36px;">
-    <h2 style="margin-bottom:6px;">Technical Skills &amp; Core Stack</h2>
-    <p style="color:var(--text-muted); font-size:15px; margin:0 0 8px;">
+      <h2 style="margin-bottom:6px;">Technical Skills &amp; Core Stack</h2>
+      <p style="color:var(--text-muted); font-size:15px; margin:0 0 8px;">
         Specialized in cross-client email architecture, ESP deployment, and pre-send QA.
-    </p>
+      </p>
 
-    <div class="skills-grid">
+      <div class="skills-grid">
         <!-- Pillar 1 -->
         <div class="skill-pillar-card">
-        <div class="skill-pillar-header">
+          <div class="skill-pillar-header">
             <div class="skill-icon-box"><i class="fa fa-code"></i></div>
             <h3 class="skill-pillar-title">Code &amp; Architecture</h3>
-        </div>
-        <p class="skill-pillar-desc">Pixel-accurate, responsive layouts engineered to survive Outlook, Gmail, and Apple Mail quirks.</p>
-        <div class="skill-pill-group">
+          </div>
+          <p class="skill-pillar-desc">Pixel-accurate, responsive layouts engineered to survive Outlook, Gmail, and Apple Mail quirks.</p>
+          <div class="skill-pill-group">
             <span class="skill-pill">HTML5 / CSS3</span>
             <span class="skill-pill">Responsive Tables</span>
             <span class="skill-pill">Fluid Hybrid</span>
             <span class="skill-pill">VML Fallbacks</span>
             <span class="skill-pill">Dark Mode CSS</span>
             <span class="skill-pill">Bootstrap</span>
-        </div>
+          </div>
         </div>
 
         <!-- Pillar 2 -->
         <div class="skill-pillar-card">
-        <div class="skill-pillar-header">
+          <div class="skill-pillar-header">
             <div class="skill-icon-box"><i class="fa fa-paper-plane"></i></div>
             <h3 class="skill-pillar-title">ESPs &amp; CMS Platforms</h3>
-        </div>
-        <p class="skill-pillar-desc">Building modular templates, dynamic blocks, and landing pages directly inside enterprise marketing stacks.</p>
-        <div class="skill-pill-group">
+          </div>
+          <p class="skill-pillar-desc">Building modular templates, dynamic blocks, and landing pages directly inside enterprise marketing stacks.</p>
+          <div class="skill-pill-group">
             <span class="skill-pill">Salesforce (SFMC)</span>
             <span class="skill-pill">Mailchimp</span>
             <span class="skill-pill">HubSpot</span>
@@ -289,17 +351,17 @@
             <span class="skill-pill">Optimizely</span>
             <span class="skill-pill">Pardot</span>
             <span class="skill-pill">Act-On</span>
-        </div>
+          </div>
         </div>
 
         <!-- Pillar 3 -->
         <div class="skill-pillar-card">
-        <div class="skill-pillar-header">
+          <div class="skill-pillar-header">
             <div class="skill-icon-box"><i class="fa fa-check-square-o"></i></div>
             <h3 class="skill-pillar-title">QA, Compliance &amp; Design</h3>
-        </div>
-        <p class="skill-pillar-desc">Ensuring accessibility, deliverability compliance, and conversion performance before every send.</p>
-        <div class="skill-pill-group">
+          </div>
+          <p class="skill-pillar-desc">Ensuring accessibility, deliverability compliance, and conversion performance before every send.</p>
+          <div class="skill-pill-group">
             <span class="skill-pill">Litmus</span>
             <span class="skill-pill">Email on Acid</span>
             <span class="skill-pill">CAN-SPAM</span>
@@ -308,18 +370,25 @@
             <span class="skill-pill">Canva</span>
             <span class="skill-pill">Adobe Illustrator</span>
             <span class="skill-pill">SEO</span>
+          </div>
         </div>
-        </div>
-    </div>
+      </div>
     </section>
 
     <!-- Featured HTML Emails (Populated cleanly via JS) -->
     <section id="emails" style="padding-top:40px;">
       <div class="w3-container">
         <h2 style="margin-bottom:6px;">Featured HTML Emails</h2>
-        <p style="color:var(--text-muted); font-size:15px; margin:0 0 24px;">
+        <p style="color:var(--text-muted); font-size:15px; margin:0 0 16px;">
           Responsive, QA-tested campaigns verified in Litmus &amp; Email on Acid with Outlook VML fallbacks and dark-mode safeguards.
         </p>
+
+        <div class="filter-bar" role="group" aria-label="Filter HTML email projects">
+          <button type="button" class="filter-pill active" data-filter="all" onclick="filterEmails('all', this)">All (8)</button>
+          <button type="button" class="filter-pill" data-filter="darkmode" onclick="filterEmails('darkmode', this)">Dark Mode</button>
+          <button type="button" class="filter-pill" data-filter="ecommerce" onclick="filterEmails('ecommerce', this)">Ecommerce</button>
+          <button type="button" class="filter-pill" data-filter="b2b" onclick="filterEmails('b2b', this)">B2B &amp; Nonprofit</button>
+        </div>
       </div>
       <div id="emailGrid" class="w3-row-padding" style="display:flex; flex-wrap:wrap;"></div>
     </section>
@@ -347,7 +416,7 @@
               <span class="tech-tag">Responsive UI</span>
             </div>
             <div class="card-actions">
-              <a href="https://github.com/JFELIXZAVALA/YOUR_REPO_NAME/blob/main/AntiSocialHackerLP.html" target="_blank" rel="noopener" aria-label="View source code for W3.CSS Authentication Portal"><i class="fa fa-code"></i> View Source</a>
+              <a href="https://github.com/JFELIXZAVALA/Felixzavala/blob/main/AntiSocialHackerLP.html" target="_blank" rel="noopener" aria-label="View source code for W3.CSS Authentication Portal"><i class="fa fa-code"></i> View Source</a>
               <a href="https://felixzavala.com/AntiSocialHackerLP.html" target="_blank" rel="noopener" aria-label="Launch W3.CSS Authentication Portal"><i class="fa fa-external-link"></i> Launch Page</a>
             </div>
           </div>
@@ -411,7 +480,7 @@
   </main>
 
   <!-- Interactive Desktop / Mobile / Dark Mode Preview Modal -->
-  <div id="previewModal" class="preview-modal-backdrop" onclick="closePreviewOnBackdrop(event)">
+  <div id="previewModal" class="preview-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="previewModalTitle" onclick="closePreviewOnBackdrop(event)">
     <div class="preview-modal-box">
       <div class="preview-modal-toolbar" style="flex-wrap:wrap; gap:10px;">
         <h4 id="previewModalTitle" class="preview-modal-title">Email Preview</h4>
@@ -437,7 +506,7 @@
           <a id="previewNewTabLink" href="#" target="_blank" rel="noopener" style="color:var(--accent-link); font-size:13px; font-weight:500;">
             <i class="fa fa-external-link"></i> Open Full Tab
           </a>
-          <button type="button" onclick="closePreview()" style="background:var(--bg-pill); border:1px solid var(--border-subtle); color:var(--text-primary); padding:5px 10px; border-radius:6px; cursor:pointer; font-size:13px;">
+          <button type="button" id="btnClosePreview" onclick="closePreview()" style="background:var(--bg-pill); border:1px solid var(--border-subtle); color:var(--text-primary); padding:5px 10px; border-radius:6px; cursor:pointer; font-size:13px;">
             <i class="fa fa-times"></i> Close
           </button>
         </div>
@@ -450,7 +519,7 @@
   </div>
 
   <script>
-    const REPO_BASE = "https://github.com/JFELIXZAVALA/YOUR_REPO_NAME/blob/main/";
+    const REPO_BASE = "https://github.com/JFELIXZAVALA/Felixzavala/blob/main/";
     const PREVIEW_CACHE_BUSTER = "?v=2";
 
     const emailProjects = [
@@ -460,6 +529,7 @@
         file: "emailtemplate6.html",
         thumb: "https://felixzavala.com/assets/img/ZenniCryptoThumb_400x460.jpg",
         tags: ["Animated GIF", "Dark Mode", "VML Outlook"],
+        categories: ["darkmode", "b2b"],
         hasDarkMode: true,
         lazy: false
       },
@@ -469,6 +539,7 @@
         file: "emailtemplate7.html",
         thumb: "https://felixzavala.com/img/AbandonedCart400x460.jpg",
         tags: ["Responsive", "Dynamic Block", "Litmus Tested"],
+        categories: ["ecommerce"],
         hasDarkMode: false,
         lazy: false
       },
@@ -478,6 +549,7 @@
         file: "emailtemplate4.html",
         thumb: "https://felixzavala.com/img/HCO-Preview400x460.jpg",
         tags: ["WCAG Accessible", "Fluid Hybrid", "CAN-SPAM"],
+        categories: ["b2b"],
         hasDarkMode: false,
         lazy: false
       },
@@ -487,6 +559,7 @@
         file: "emailtemplate3.html",
         thumb: "https://felixzavala.com/img/NeoTechEmailPreview400x460.jpg",
         tags: ["Modular Layout", "HubSpot Ready", "Cross-Client QA"],
+        categories: ["darkmode", "b2b"],
         hasDarkMode: true,
         versioned: true,
         lazy: false
@@ -497,6 +570,7 @@
         file: "emailtemplate8.html",
         thumb: "https://felixzavala.com/img/kidsbooks400x460.jpg",
         tags: ["HTML5/CSS3", "Mobile-First", "CTA Optimization"],
+        categories: ["ecommerce"],
         hasDarkMode: false,
         lazy: true
       },
@@ -505,7 +579,8 @@
         subtitle: "Ecommerce Product Grid",
         file: "emailtemplate5.html",
         thumb: "https://felixzavala.com/img/Gamestore_preview400x460.jpg",
-        tags: ["Multi-Column", "Responsive Stack", "Mailchimp Ready"],
+        tags: ["Multi-Column", "Dark UI", "Mailchimp Ready"],
+        categories: ["ecommerce"],
         hasDarkMode: false,
         versioned: true,
         lazy: true
@@ -516,6 +591,7 @@
         file: "emailtemplate9.html",
         thumb: "https://felixzavala.com/img/GWFundraiser400x460.jpg",
         tags: ["High Contrast", "Bulletproof CTA", "Email on Acid"],
+        categories: ["b2b"],
         hasDarkMode: false,
         lazy: true
       },
@@ -525,6 +601,7 @@
         file: "emailtemplate1.html",
         thumb: "https://felixzavala.com/img/modernsimplethumb400x460.jpg",
         tags: ["Dark Mode", "Pardot / HML", "SFMC Ready"],
+        categories: ["darkmode", "b2b"],
         hasDarkMode: true,
         versioned: true,
         lazy: true
@@ -532,39 +609,54 @@
     ];
 
     let isEmailDarkMode = false;
+    let lastTriggerElement = null;
 
-    document.getElementById("emailGrid").innerHTML = emailProjects.map((p) => {
-      const liveUrl = `https://felixzavala.com/${p.file}${p.versioned ? PREVIEW_CACHE_BUSTER : ""}`;
-      const modalTitle = `${p.title} — ${p.subtitle}`;
-      const lazyAttr = p.lazy ? ' loading="lazy"' : '';
-      const tagsHtml = p.tags.map(t => `<span class="tech-tag">${t}</span>`).join("");
-      const darkBadge = p.hasDarkMode
-        ? `<span class="dark-mode-badge" title="Supports Dark Mode Preview"><i class="fa fa-moon-o"></i> Dark Mode</span>`
-        : "";
+    function renderEmailGrid(filter = "all") {
+      const filtered = filter === "all"
+        ? emailProjects
+        : emailProjects.filter(p => p.categories.includes(filter));
 
-      return `
-        <div class="w3-col l3 m6 s12" style="margin-bottom:24px;">
-          <div class="project-card">
-            <div class="project-thumb-link" onclick="openPreview('${modalTitle}', '${liveUrl}', 'desktop', ${p.hasDarkMode})">
-              <img src="${p.thumb}" alt="${p.title} ${p.subtitle}" width="400" height="460"${lazyAttr}>
-            </div>
-            <div class="card-header-row">
-              <p class="imgTitle">${p.title}${darkBadge}</p>
-              <div class="device-icons">
-                <button type="button" class="device-btn" title="Desktop Preview" aria-label="Desktop preview for ${p.title}" onclick="openPreview('${modalTitle}', '${liveUrl}', 'desktop', ${p.hasDarkMode})"><i class="fa fa-desktop"></i></button>
-                <button type="button" class="device-btn" title="Mobile Preview" aria-label="Mobile preview for ${p.title}" onclick="openPreview('${modalTitle}', '${liveUrl}', 'mobile', ${p.hasDarkMode})"><i class="fa fa-mobile"></i></button>
+      document.getElementById("emailGrid").innerHTML = filtered.map((p) => {
+        const liveUrl = `https://felixzavala.com/${p.file}${p.versioned ? PREVIEW_CACHE_BUSTER : ""}`;
+        const modalTitle = `${p.title} — ${p.subtitle}`;
+        const lazyAttr = p.lazy ? ' loading="lazy"' : '';
+        const tagsHtml = p.tags.map(t => `<span class="tech-tag">${t}</span>`).join("");
+        const darkBadge = p.hasDarkMode
+          ? `<span class="dark-mode-badge" title="Supports Dark Mode Preview"><i class="fa fa-moon-o"></i> Dark Mode</span>`
+          : "";
+
+        return `
+          <div class="w3-col l3 m6 s12" style="margin-bottom:24px;">
+            <div class="project-card">
+              <div class="project-thumb-link" onclick="openPreview('${modalTitle}', '${liveUrl}', 'desktop', ${p.hasDarkMode}, this)">
+                <img src="${p.thumb}" alt="${p.title} ${p.subtitle}" width="400" height="460"${lazyAttr}>
+              </div>
+              <div class="card-header-row">
+                <p class="imgTitle">${p.title}${darkBadge}</p>
+                <div class="device-icons">
+                  <button type="button" class="device-btn" title="Desktop Preview" aria-label="Desktop preview for ${p.title}" onclick="openPreview('${modalTitle}', '${liveUrl}', 'desktop', ${p.hasDarkMode}, this)"><i class="fa fa-desktop"></i></button>
+                  <button type="button" class="device-btn" title="Mobile Preview" aria-label="Mobile preview for ${p.title}" onclick="openPreview('${modalTitle}', '${liveUrl}', 'mobile', ${p.hasDarkMode}, this)"><i class="fa fa-mobile"></i></button>
+                </div>
+              </div>
+              <p class="project-subtitle">${p.subtitle}</p>
+              <div class="tag-group">${tagsHtml}</div>
+              <div class="card-actions">
+                <a href="${REPO_BASE}${p.file}" target="_blank" rel="noopener" aria-label="View source code for ${p.title}"><i class="fa fa-code"></i> View Source</a>
+                <button type="button" aria-label="Open live preview for ${p.title}" onclick="openPreview('${modalTitle}', '${liveUrl}', 'desktop', ${p.hasDarkMode}, this)"><i class="fa fa-eye"></i> Preview</button>
               </div>
             </div>
-            <p class="project-subtitle">${p.subtitle}</p>
-            <div class="tag-group">${tagsHtml}</div>
-            <div class="card-actions">
-              <a href="${REPO_BASE}${p.file}" target="_blank" rel="noopener" aria-label="View source code for ${p.title}"><i class="fa fa-code"></i> View Source</a>
-              <button type="button" aria-label="Open live preview for ${p.title}" onclick="openPreview('${modalTitle}', '${liveUrl}', 'desktop', ${p.hasDarkMode})"><i class="fa fa-eye"></i> Preview</button>
-            </div>
           </div>
-        </div>
-      `;
-    }).join("");
+        `;
+      }).join("");
+    }
+
+    function filterEmails(category, btnEl) {
+      document.querySelectorAll(".filter-pill").forEach(btn => btn.classList.remove("active"));
+      btnEl.classList.add("active");
+      renderEmailGrid(category);
+    }
+
+    renderEmailGrid("all");
 
     function w3_open() {
       document.getElementById("mySidebar").style.display = "block";
@@ -576,9 +668,11 @@
       document.getElementById("myOverlay").style.display = "none";
     }
 
-    function openPreview(title, url, mode, hasDarkMode = false) {
+    function openPreview(title, url, mode, hasDarkMode = false, triggerEl = null) {
       const iframe = document.getElementById("previewIframe");
       const toggleBtn = document.getElementById("btnDarkModeToggle");
+
+      lastTriggerElement = triggerEl || document.activeElement;
 
       document.getElementById("previewModalTitle").textContent = title;
       document.getElementById("previewNewTabLink").href = url;
@@ -595,6 +689,7 @@
       setViewport(mode || "desktop");
       document.getElementById("previewModal").classList.add("active");
       document.body.style.overflow = "hidden";
+      document.getElementById("btnClosePreview").focus();
     }
 
     function toggleEmailDarkMode() {
@@ -683,11 +778,18 @@
     }
 
     function closePreview() {
+      const iframe = document.getElementById("previewIframe");
       document.getElementById("previewModal").classList.remove("active");
-      document.getElementById("previewIframe").src = "";
+      iframe.src = "";
+      iframe.style.filter = "none";
       document.getElementById("previewModalStage").classList.remove("dark-stage");
       isEmailDarkMode = false;
       document.body.style.overflow = "";
+
+      if (lastTriggerElement && typeof lastTriggerElement.focus === "function") {
+        lastTriggerElement.focus();
+        lastTriggerElement = null;
+      }
     }
 
     function closePreviewOnBackdrop(event) {
