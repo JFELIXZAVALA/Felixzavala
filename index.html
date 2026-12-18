@@ -669,87 +669,60 @@
         const existingStyle = doc.getElementById("portfolio-dark-mode-sim");
         if (existingStyle) existingStyle.remove();
 
-        // Restore any modified inline backgrounds or bgcolor attributes
-        doc.querySelectorAll("[data-dm-orig-bg]").forEach(el => {
-          const origBg = el.getAttribute("data-dm-orig-bg");
-          if (origBg) {
-            el.style.backgroundColor = origBg;
-          } else {
-            el.style.removeProperty("background-color");
-          }
-          el.removeAttribute("data-dm-orig-bg");
-        });
+        doc.documentElement.style.colorScheme = enable ? "dark" : "light";
 
-        doc.querySelectorAll("[data-dm-orig-bgcolor]").forEach(el => {
-          el.setAttribute("bgcolor", el.getAttribute("data-dm-orig-bgcolor"));
-          el.removeAttribute("data-dm-orig-bgcolor");
-        });
-
-        // Update meta color-scheme tag so Chrome honors the toggle strictly
-        let metaScheme = doc.querySelector('meta[name="color-scheme"]');
-        if (!metaScheme) {
-          metaScheme = doc.createElement("meta");
-          metaScheme.name = "color-scheme";
-          doc.head.appendChild(metaScheme);
-        }
+        const styleTag = doc.createElement("style");
+        styleTag.id = "portfolio-dark-mode-sim";
 
         if (enable) {
-          metaScheme.content = "dark";
-          doc.documentElement.style.colorScheme = "dark";
-
-          const lightBgMap = {
-            "rgb(255, 255, 255)": "#1A1A1A",
-            "rgb(223, 223, 223)": "#121212",
-            "rgb(247, 247, 247)": "#141619",
-            "rgb(242, 244, 247)": "#121417",
-            "rgb(244, 244, 244)": "#141619",
-            "rgb(245, 245, 245)": "#141619"
-          };
-
-          const targets = [doc.documentElement, doc.body, ...doc.querySelectorAll("table, td, th, div")];
-          targets.forEach(el => {
-            const computed = doc.defaultView.getComputedStyle(el).backgroundColor.replace(/\s+/g, "");
-            const normalized = computed.replace(/,/g, ", ");
-            if (lightBgMap[normalized]) {
-              el.setAttribute("data-dm-orig-bg", el.style.backgroundColor || "");
-              if (el.hasAttribute("bgcolor")) {
-                el.setAttribute("data-dm-orig-bgcolor", el.getAttribute("bgcolor"));
-                el.setAttribute("bgcolor", lightBgMap[normalized]);
-              }
-              el.style.setProperty("background-color", lightBgMap[normalized], "important");
-            }
-          });
-
-          const styleTag = doc.createElement("style");
-          styleTag.id = "portfolio-dark-mode-sim";
           styleTag.textContent = `
-            :root, html, body { color-scheme: dark !important; background-color: #121212 !important; color: #F2F2F2 !important; }
-            .dm-wrapper { background-color: #121212 !important; }
-            .dm-bg-white { background-color: #1A1A1A !important; }
-            .dm-bg-surface { background-color: #141619 !important; }
-            .dm-bg-card { background-color: #1F2329 !important; border-color: #2F3540 !important; border-left-color: #F2F2F2 !important; }
-            .dm-border-sub { border-color: #333333 !important; }
+            /* Force dark canvas & containers */
+            :root, html, body {
+              color-scheme: dark !important;
+              background-color: #121212 !important;
+              color: #F2F2F2 !important;
+            }
+            .dm-wrapper, [bgcolor="#dfdfdf"], [bgcolor="#f2f4f7"], [bgcolor="#F2F4F7"],
+            [style*="background-color: #dfdfdf"], [style*="background-color:#dfdfdf"],
+            [style*="background-color: #F2F4F7"], [style*="background-color:#F2F4F7"] {
+              background-color: #121212 !important;
+            }
+            .dm-bg-white, [bgcolor="#ffffff"], [bgcolor="#FFFFFF"],
+            [style*="background-color: #ffffff"], [style*="background-color:#ffffff"],
+            [style*="background-color: #FFFFFF"], [style*="background-color:#FFFFFF"] {
+              background-color: #1A1A1A !important;
+            }
+            .dm-bg-surface, [bgcolor="#f7f7f7"], [bgcolor="#F7F7F7"],
+            [style*="background-color: #f7f7f7"], [style*="background-color:#f7f7f7"],
+            [style*="background-color: #F7F7F7"], [style*="background-color:#F7F7F7"] {
+              background-color: #141619 !important;
+            }
+            .dm-bg-card {
+              background-color: #1F2329 !important;
+              border-color: #2F3540 !important;
+              border-left-color: #F2F2F2 !important;
+            }
+            .dm-border-sub {
+              border-color: #333333 !important;
+            }
+            /* Text & links */
             .dm-text-dark, h1, h2, h3, h4 { color: #F2F2F2 !important; }
             .dm-text-body, p, li, span { color: #D1D5DB !important; }
             .dm-text-muted { color: #9CA3AF !important; }
+            a { color: #38bdf8 !important; }
+            /* Buttons */
             .dm-btn-dark { background-color: #F3F4F6 !important; color: #111827 !important; }
             .dm-btn-outline { background-color: transparent !important; border-color: #F2F2F2 !important; color: #F2F2F2 !important; }
-            a { color: #38bdf8 !important; }
           `;
-          doc.head.appendChild(styleTag);
         } else {
-          metaScheme.content = "light";
-          doc.documentElement.style.colorScheme = "light";
-
-          const lightTag = doc.createElement("style");
-          lightTag.id = "portfolio-dark-mode-sim";
-          lightTag.textContent = `
+          styleTag.textContent = `
             :root, html, body { color-scheme: light !important; }
           `;
-          doc.head.appendChild(lightTag);
         }
+
+        doc.head.appendChild(styleTag);
       } catch (err) {
-        console.warn("Dark mode preview blocked (likely file:// or cross-origin). Serve via Live Server or GitHub Pages.", err);
+        console.warn("Dark mode preview blocked (likely file:// or cross-origin).", err);
       }
     }
 
