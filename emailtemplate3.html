@@ -2,536 +2,367 @@
 <html lang="en" dir="ltr" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
 
 <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=yes">
+    <meta name="format-detection" content="telephone=no, date=no, address=no, email=no, url=no">
+    <meta name="x-apple-disable-message-reformatting">
+    <meta name="color-scheme" content="light dark">
+    <meta name="supported-color-schemes" content="light dark">
 
+    <title>NeoTech — Next-Gen Cybersecurity</title>
 
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=yes">
-  <meta name="format-detection" content="telephone=no, date=no, address=no, email=no, url=no">
-  <meta name="x-apple-disable-message-reformatting">
-  <meta name="color-scheme" content="light dark">
-  <meta name="supported-color-schemes" content="light dark">
-    
+    <!-- Fonts -->
     <!--[if !mso]><!-->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@700;800;900&display=swap" rel="stylesheet">
     <!--<![endif]-->
 
-
-    <!-- Browser Tab -->
-	<title>NeoTech</title>
-    
-	<!-- Fonts -->
-    <!--[if !mso]><!-->
-	<style data-embed="" type="text/css">
-            /* Figtree */
-            @import url("https://fonts.googleapis.com/css2?family=Figtree:wght@900&display=swap");
-	</style>
-	<!--<![endif]-->
-
+    <!-- Base & Dark Mode Styles -->
     <style>
-        :root {
-          color-scheme: light dark;
-          supported-color-schemes: light dark;
+        :root { color-scheme: light dark; supported-color-schemes: light dark; }
+        html * { box-sizing: border-box; }
+        *, *::before, *::after { box-sizing: inherit; }
+        body { margin: 0 auto !important; padding: 0 !important; width: 100% !important; background-color: #dfdfdf; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; font-family: Arial, Helvetica, sans-serif; }
+        table, td, th { mso-table-lspace: 0pt; mso-table-rspace: 0pt; border-collapse: collapse; }
+        img { border: 0; height: auto; line-height: 100%; outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; }
+        p, h1, h2, h3 { margin: 0; padding: 0; }
+        a { text-decoration: none; }
+        .hover-btn-white:hover { background-color: #ffffff !important; color: #000000 !important; }
+        .hover-btn-black:hover { background-color: #000000 !important; color: #ffffff !important; }
+        .hover-link:hover { text-decoration: underline !important; }
+
+        @media (prefers-color-scheme: dark) {
+            body, .dm-wrapper { background-color: #121212 !important; }
+            .dm-bg-white { background-color: #1A1A1A !important; }
+            .dm-border-sub { border-color: #333333 !important; }
+            .dm-text-dark { color: #F2F2F2 !important; }
+            .dm-text-body { color: #CCCCCC !important; }
+            .dm-btn-outline { background-color: #1A1A1A !important; border-color: #F2F2F2 !important; color: #F2F2F2 !important; }
         }
-      </style>
+    </style>
 
-	<style type="text/css">
- 
+    <!-- Outlook Specific -->
+    <!--[if mso]>
+        <style type="text/css">
+            body, html, table, td, th, h1, h2, h3, p, a, span { font-family: Arial, sans-serif !important; letter-spacing: normal !important; }
+        </style>
+    <![endif]-->
+    <!--[if gte mso 9]>
+        <xml>
+            <o:OfficeDocumentSettings>
+                <o:AllowPNG/>
+                <o:PixelsPerInch>96</o:PixelsPerInch>
+            </o:OfficeDocumentSettings>
+        </xml>
+    <![endif]-->
 
-        /* Media Queries */
-
-        @media only screen and (max-width:640px) {
-
-        .mobile {width: 100% !important;max-width: 100% !important;min-width: 0px !important;}   
-        .m-float-center {float: inherit !important;}
-        .m-text-center {text-align: center !important;}
-        .m-hide {display: none !important;}
-        .m-stack {width: 100% !important;display: block !important;max-width: 100% !important;}
-        .applelinks {font-size: 16px !important;}
-        .m-pad-lr-0 {padding-left: 0px !important; padding-right: 0px !important;}
-        .m-pad-lr-15 {padding-left: 15px !important;padding-right: 15px !important; }
-        .m-pad-lr-20 {padding-left: 20px !important;padding-right: 20px !important; }
-        .m-pad-lr-60 {padding-left: 60px !important;padding-right: 60px !important; }
-        .m-pad-t-10 {padding-top: 10px !important;}
-        .m-pad-t-15 {padding-top: 15px !important;}
-        .m-pad-t-35 {padding-top: 35px !important;}
-        .m-pad-t-40 {padding-top: 40px !important;}
-        .m-pad-b-20 {padding-bottom: 20px !important;}
-        .m-width-100px {width: 100% !important;min-width: 0px !important;max-width: 100% !important;}
-        .footerLogo {display: block !important;width: 100% !important;}
-        .footerLogo img {margin: 0 auto !important; }
-        .footerNav {display: block !important;width: 100% !important; margin: 0 auto !important;padding: 20px 0 0 0 !important;}
-        .footerSocialIcon {width: 25% !important;}
-        .footerSocialIcon a img {margin: 0 auto !important;}
-        .footerCompany {text-align: center !important;}
+    <!-- Mobile Responsive Styles (600px) -->
+    <style type="text/css">
+        @media only screen and (max-width: 600px) {
+            .mobile { width: 100% !important; max-width: 100% !important; min-width: 0px !important; }
+            .m-float-center { float: none !important; margin: 0 auto !important; }
+            .m-text-center { text-align: center !important; }
+            .m-hide { display: none !important; line-height: 0 !important; }
+            .m-stack { width: 100% !important; display: block !important; max-width: 100% !important; }
+            .m-width-100p { width: 100% !important; min-width: 0px !important; max-width: 100% !important; }
+            .m-pad-lr-0 { padding-left: 0px !important; padding-right: 0px !important; }
+            .m-pad-l-0 { padding-left: 0px !important; }
+            .m-pad-r-0 { padding-right: 0px !important; }
+            .m-pad-lr-20 { padding-left: 20px !important; padding-right: 20px !important; }
+            .m-pad-t-15 { padding-top: 15px !important; }
+            .m-pad-t-20 { padding-top: 20px !important; }
+            .m-pad-b-20 { padding-bottom: 20px !important; }
+            .m-pad-b-32 { padding-bottom: 32px !important; }
+            .m-h1 { font-size: 28px !important; line-height: 1.15 !important; }
+            .footerLogo { display: block !important; width: 100% !important; text-align: center !important; }
+            .footerLogo img { margin: 0 auto !important; }
+            .footerNav { display: block !important; width: 100% !important; margin: 0 auto !important; padding: 22px 0 0 0 !important; }
+            .footerCompany { text-align: center !important; }
         }
-	</style>
-	<!--[if mso]>
-			<style type="text/css">
-				body, html, th, a, span {font-family:Arial, sans-serif !important; letter-spacing:normal !important;}
-				.outlookBGlight {background-color:#ffffff !important;}
-				.outlookBGdark {background-color:#0a0a0a !important;}
-				.outlookBGblue {
-				background-color:#457EC6 !important;}
-				.outlookBGorange {background-color:#E48D45 !important;}
-			</style>
-		<![endif]--><!--[if gte mso 9]>
-			<xml>
-				<o:OfficeDocumentSettings>
-				<o:AllowPNG/>
-				<o:PixelsPerInch>96</o:PixelsPerInch>
-				</o:OfficeDocumentSettings>
-			</xml>
-		<![endif]-->
+    </style>
 </head>
 
- <!-- Email content STARTS here -->
-<body id="body" style="width:100%;">
+<body id="body" style="width: 100%; margin: 0 auto; padding: 0; background-color: #dfdfdf;">
 
-<!-- START: Div Wrapper -->
-<div role="article" aria-roledescription="email" aria-label="NeoTech" lang="en" style="font-size: 1rem;">
+    <!-- START: Preheader -->
+    <div style="display: none; max-height: 0px; overflow: hidden;" aria-hidden="true">AI-powered cloud security and behavioral threat defense engineered for modern enterprises.</div>
+    <!--[if !mso]><!-->
+    <div style="display: none; max-height: 0px; overflow: hidden;" aria-hidden="true">
+    &nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;<wbr>&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;<wbr>&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;<wbr>&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;<wbr>&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;<wbr>&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;</div>
+    <!--<![endif]-->
+    <!-- END: Preheader -->
 
-    <!-- START: Table Email Wrapper -->
-    <table align="center"  cellpadding="0" cellspacing="0" role="presentation" style="width:100%;" width="100%">
-	
-	    <tr>
-            <!-- START: Email Background -->
-			<td align="center" bgcolor="#dfdfdf" style="background:#dfdfdf;">
-                
-            <!-- START: Email Container -->
-			<table align="center"  cellpadding="0" cellspacing="0" class="mobile" style="width:640px; max-width:640px;" width="640">
+    <!-- START: Div Wrapper -->
+    <div role="article" aria-roledescription="email" aria-label="NeoTech Next-Gen Cybersecurity" lang="en" style="font-size: 1rem;">
 
-                <!-- START: Header Container -->
-				
-					<tr>
-						<td align="center" style="width:100%; background-color:#ffffff;" width="100%">
-						<table align="center" cellpadding="0" cellspacing="0" style="border:none; mso-table-lspace:0pt; mso-table-rspace:0pt; border-collapse:collapse; width:100%;" width="100%">
+        <!-- START: Table Email Wrapper -->
+        <table class="dm-wrapper" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%; background-color: #dfdfdf;" width="100%">
+            <tr>
+                <td align="center" bgcolor="#dfdfdf" class="dm-wrapper" style="background-color: #dfdfdf; padding: 20px 10px;">
 
-                                <!-- START: Header Module -->
-                                <tr>
-                                    <!-- vertical space -->
-                                    <td align="center" width="100%" style="width: 100%; mso-line-height-rule: exactly;">
-                                        <table class="m-width-100px m-float-center" width="100%" align="center" role="presentation" cellpadding="0" cellspacing="0" style="width: 100%; ">
-                                            <tr>
-                                                <!-- horizontal space -->
-                                                <td align="center" width="100%" style="width: 100%; padding-bottom: 10px; padding-left: 40px; padding-right: 20px; border-bottom: 1px solid #CCCCCC; background-color:#ffffff; mso-line-height-rule: exactly;">
-                                                    <table class="m-width-100px m-float-center" width="100%" align="center" role="presentation" cellpadding="0" cellspacing="0" style="width: 100%;">
-                                                    
-                                                        <!-- logo/nav -->
-                                                        <tr>
-                                                            <td align="center" width="100%" style="width: 100%; padding-top: 20px; mso-line-height-rule: exactly;">
-                                                                <table class="m-width-100px m-float-center" width="100%" align="center" role="presentation" cellpadding="0" cellspacing="0" style="width: 100%;">
-                                                                    <tr>
-                                                                        <!-- column 1 (logo) -->
-                                                                        <td class="m-stack" width="40%" align="center" style="width: 40%; mso-line-height-rule: exactly; vertical-align: middle">
-                                                                            <table class="m-width-100px m-float-center" width="100%" align="center" role="presentation" cellpadding="0" cellspacing="0" style="width: 100%;">
-                                                                                <tr>
-                                                                                    <td align="center" width="100%" style="width: 100%; mso-line-height-rule: exactly;">
-                                                                                        <!-- horizontal alignment -->
-                                                                                        <table class="m-width-100px m-float-center" align="left" role="presentation" cellpadding="0" cellspacing="0">
-                                                                                            <tr>
-                                                                                                <td align="center" width="100%" style="width: 100%; mso-line-height-rule: exactly;">
-                                                                                                    <a href="#" target="_blank" name="Header_Logo_image"><img class="m-width-100px" src="https://felixzavala.com/img/NeoTech-Logo.png"  style="display: block;  max-width: 160px !important;" width="160" alt="NeoTech Logo"></a>
-                                                                                                </td>
-                                                                                            </tr>
-                                                                                        </table>
-                                                                                    </td>
-                                                                                </tr>
-                                                                            </table>
-                                                                        </td>
-                                                                        <!-- column 2 (nav) -->
-                                                                        <td class="m-stack m-pad-t-15" width="60%" align="center" style="width: 60%; mso-line-height-rule: exactly; vertical-align: middle;">
-                                                                            <table class="m-width-100px m-float-center" align="center" width="100%" role="presentation" cellpadding="0" cellspacing="0" style="width: 100%; ">
-                                                                                <tr>
-                                                                                    <td align="center" width="100%"  style="width: 100%; mso-line-height-rule: exactly;">
-                                                                                        <!-- horizontal alignment -->
-                                                                                        <table class="m-width-100px m-float-center" align="right" role="presentation" cellpadding="0" cellspacing="0" style="margin: 0px;">
-                                                                                            <tr>
-                                                                                                <td align="center" width="100%"  style="width: 100%; mso-line-height-rule: exactly;">
-                                                                                                    <p class="m-text-center" style="color: #000000; font-family: Arial, sans-serif; font-size: 14px; font-weight: 400; letter-spacing: 0px; line-height: 1.0;  text-align: left; mso-line-height-alt: 12px;"><a href="#" target="_blank" style="font-family: Arial, sans-serif; color: #000000; text-decoration: none;">Products</a>&nbsp;&nbsp;<span style="color: #8E969E;">|</span>&nbsp;&nbsp;<a href="#" target="_blank" style="font-family: Arial, sans-serif; color: #000000; text-decoration: none;">Resources</a>&nbsp;&nbsp;<span style="color: #8E969E;">|</span>&nbsp;&nbsp;<a href="#" target="_blank" style="font-family: Arial, sans-serif; color: #000000; text-decoration: none;">Features</a>&nbsp;&nbsp;<span style="color: #8E969E;">|</span>&nbsp;&nbsp;<a href="#" target="_blank" style="font-family: Arial, sans-serif; color: #000000; text-decoration: none;">Support</a></p>
-                                                                                                </td>
-                                                                                            </tr>
-                                                                                        </table>
-                                                                                    </td>
-                                                                                </tr>
-                                                                            </table>
-                                                                        </td>
-                                                                    </tr>
-                                                                </table>
-                                                            </td>
-                                                        </tr>
-                                                    </table>
-                                                </td>
-                                            </tr>
-                                        </table>
-                                    </td>
-                                </tr>
+                    <!-- START: Email Container (640px) -->
+                    <table align="center" border="0" cellpadding="0" cellspacing="0" class="mobile dm-bg-white" role="presentation" style="width: 640px; max-width: 640px; background-color: #ffffff;" width="640">
 
-                    </tr>
-
-                <!--- END: Header -->
-
-                <!-- START: Body -->
-                            
-                                
+                        <!-- START: Header -->
                         <tr>
-                            <td align="center" width="100%" border="0" style="width: 100%; padding-bottom: 60px; background-color: #ffffff; mso-line-height-rule: exactly;">
-                                <table class="m-width--100p m-float-center" width="100%" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%;  float: none;">
-                                  <!--  Full-Width Image  -->
-                                  <tr>
-                                    <!-- vertical space -->
-                                    <td align="center" width="100%" style="width: 100%; mso-line-height-rule: exactly;">
-                                        <table class="m-width-100px m-float-center" width="100%" align="center" role="presentation" cellpadding="0" cellspacing="0" style="width: 100%; ">
-                                            <tr>
-                                                <!-- horizontal spacing/background color  -->
-                                                <td align="center" width="100%" style="width: 100%; mso-line-height-rule: exactly; background-color:#0a0a0a;">
-                                                    <table class="m-width-100px m-float-center" width="100%" align="center" role="presentation" cellpadding="0" cellspacing="0" style="width: 100%;">
-                                                        <tr>
-                                                            <!-- image -->
-                                                            <td align="center" width="100%" style="width: 100%; mso-line-height-rule: exactly;"><a href="#" target="_blank"  name="Hero_image"><img class="m-width-100px" src="https://felixzavala.com/img/Cyberhero1280px.jpg" style="display:block; margin:0px; max-width:640px !important;" width="640" alt="Insert Alt Text Here"></a>
-                                                            </td>
-                                                        </tr>
-                                                    </table>
-                                                </td>
-                                            </tr>
-                                        </table>
-                                    </td>
-                                  </tr>
-                      
-                                  <!-- START: H1/Intro Paragraph -->
-                                  <tr>
-                                    <!-- vertical space -->
-                                    <td align="center" width="100%" style="width: 100%; padding-top: 20px; mso-line-height-rule: exactly; background-color:#000000;">
-                                        <table class="m-width-100px m-float-center" width="100%" align="center" role="presentation" cellpadding="0" cellspacing="0" style="width: 100%; ">
-                                            <tr>
-                                                <!-- horizontal space/background color -->
-                                                <td class="m-pad-lr-20" width="100%" align="center" style="width: 100%; padding: 0px 40px; mso-line-height-rule: exactly; background-color:#000000;">
-                                                    <!-- h1/paragraph/h3 -->
-                                                    <h1  style="font-family:'FigTree', Arial, sans-serif; font-size: 36px; font-weight: 700; font-weight: bold; color: #ffffff; mso-line-height-alt: 32px; line-height: 1.0; text-align: center;">NEXT-GEN CYBERSECURITY</h1>
-                                                    <p style="padding: 0px 20px; margin-top: 10px; font-family: Arial, sans-serif; font-size: 16px; font-weight: 400; color: #f1f1f1; mso-line-height-alt: 23px; line-height: 1.6; text-align: center;">Digital threats evolve at an unprecedented pace, staying one step ahead is a necessity. We're excited to introduce our Next-Gen Cyber Solutions.</p>
-                                             
-                                                </td>
-                                            </tr>
-                                        </table>
-                                    </td>
-                                  </tr>
-
-
-                                  <!-- START: MODULE - Text List (unordered/ordered) -->
-                                  <tr>
-                                    <!-- vertical spacing from prior module -->
-                                    <td class="" width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-top: 15px; mso-line-height-rule: exactly; background-color: #000000;">
-                                        <table class="m-width--100p m-float--center" width="100%" align="center" role="presentation" border="0" cellpadding="0" cellspacing="0" style="width: 100%; margin: 0px auto; float: none;">
-                                            <tr>
-                                                <!-- horizontal spacing/background color -->
-                                                <td class="" width="100%" align="center" border="0" style="width: 100%; padding: 0px; padding-left: 40px; padding-right: 40px; mso-line-height-rule: exactly; background-color: #000000;">
-                                                    <!-- bullet list (unordered) -->
-                                                    <ul align="left" type="disc" style="padding: 0px; margin: 0px; margin-left: 40px; font-family: 'Roboto', Arial, sans-serif;">
-                                                        <!-- list item 1 -->
-                                                        <li style="list-style-type: disc; padding: 0px; padding-left: 10px; margin: 0px; font-size: 14px; font-weight: 400; color: #ffffff; mso-line-height-alt: 20px; line-height: 1.4; letter-spacing: normal; text-align: left;">
-                                                            <span style="color: #ffffff; font-size: 14px; font-weight: 400; mso-line-height-alt: 20px; line-height: 1.4;"><strong>Advanced Threat Detection and Prevention:</strong> Leverage cutting-edge AI and machine learning to identify and neutralize cyber threats in real time, ensuring maximum protection for your systems.</span>
-                                                        </li>
-                                                        <!-- list item 2 -->
-                                                        <li style="list-style-type: disc; padding: 0px; padding-left: 10px; margin: 0px; margin-top: 10px; font-size: 14px; font-weight: 400; color: #ffffff; mso-line-height-alt: 20px; line-height: 1.4; letter-spacing: normal; text-align: left;">
-                                                            <span style="color: #ffffff; font-size: 14px; font-weight: 400; mso-line-height-alt: 20px; line-height: 1.4;"><strong>Seamless Scalability:</strong> Designed to grow with your business, our solutions provide robust performance for organizations of any size, from startups to global enterprises.</span>
-                                                        </li>
-                                                        <!-- list item 3 -->
-                                                        <li style="list-style-type: disc; padding: 0px; padding-left: 10px; margin: 0px; margin-top: 10px; font-size: 14px; font-weight: 400; color: #ffffff; mso-line-height-alt: 20px; line-height: 1.4; letter-spacing: normal; text-align: left;">
-                                                            <span style="color: #ffffff; font-size: 14px; font-weight: 400; mso-line-height-alt: 20px; line-height: 1.4;"><strong>Comprehensive Data Security:</strong> Safeguard sensitive information with end-to-end encryption, advanced access controls, and compliance with industry-leading security standards.</span>
-                                                        </li>
-                                                    </ul>
-                                                  
-                                                </td>
-                                            </tr>
-                                        </table>
-                                    </td>
-                                  </tr>
-                                  <!-- END: MODULE - Text List (unordered/ordered) -->
-
-                                    <!-- START: Paragraph -->
-                                  <tr>
-                                    <!-- vertical space -->
-                                    <td align="center" width="100%" style="width: 100%; padding-top: 20px; mso-line-height-rule: exactly; background-color:#000000;">
-                                        <table class="m-width-100px m-float-center" width="100%" align="center" role="presentation" cellpadding="0" cellspacing="0" style="width: 100%; ">
-                                            <tr>
-                                                <!-- horizontal space/background color -->
-                                                <td class="m-pad-lr-20" width="100%" align="center" style="width: 100%; padding: 0px 40px; mso-line-height-rule: exactly; background-color:#000000;">
-                                                    <!-- paragraph -->
-                                                 
-                                                    <p style="padding: 0px 20px; margin-top: 10px; font-family: Arial, sans-serif; font-size: 16px; font-weight: 400; color: #f1f1f1; mso-line-height-alt: 23px; line-height: 1.6; text-align: left;">Built on cutting-edge technology and expertise, our solutions protect your digital assets and ensure resilience in a changing cyber landscape. With Next-Gen Cyber Solutions, you stay ahead of the future.</p>
-                                             
-                                                </td>
-                                            </tr>
-                                        </table>
-                                    </td>
-                                  </tr>
-                       
-                                  <!-- START: Button  -->
-                                  <tr>
-                                    <!-- vertical space/background color -->
-                                    <td align="center" width="100%" style="width: 100%; padding-bottom: 40px; padding-top: 20px; mso-line-height-rule: exactly; background-color:#000000;">
-                                        <table class="m-width-100px m-float-center" width="100%" align="center" role="presentation"  cellpadding="0" cellspacing="0" style="width: 100%; ">
-                                            <tr>
-                                                <!-- horizontal space/background color -->
-                                                <td align="center" width="100%"  style="background-color:#000000; width: 100%; mso-line-height-rule: exactly;">
-                                                    <table class="m-float-center" width="100%" align="center" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%; ">
-                                                        <tr>
-                                                            <td align="center" width="100%" style="width: 100%; mso-line-height-rule: exactly;">
-                                                                <!-- horizontal alignment -->
-                                                                <table class="m-float-center" align="center" cellpadding="0" cellspacing="0" role="presentation" >
-                                                                    <tr>
-                                                                        <td align="center" width="100%" style="width: 100%; padding: 12px 28px; mso-line-height-rule: exactly; background: #000000; font-family: Arial, sans-serif; font-size: 16px; font-weight: 600; color: #ffffff; mso-line-height-alt: 14px; line-height: 1.0; text-align: center; border: 2px solid #ffffff; border-radius: 5px;"><a href="#" target="_blank" style="font-family: Arial, sans-serif; color: #ffffff; text-decoration: none;" name="ButtonName_button">Learn More</a>
-                                                                        </td>
-                                                                    </tr>
-                                                                </table>
-                                                            </td>
-                                                        </tr>
-                                                    </table>
-                                                </td>
-                                            </tr>
-                                        </table>
-                                    </td>
-                                  </tr>
-                               
-                                <!-- END: Button  -->
-                            
-                              
-                        <!-- START: Scurve -->
-								<tr>
-                                    <!-- vertical space -->
-									<td align="center" style="width: 100%; padding-top: 20px; padding-bottom: 40px; background-color: #ffffff; mso-line-height-rule: exactly;" width="100%">
-									<table align="center" cellpadding="0" cellspacing="0" class="m-width-100px m-float-center" role="presentation" style="width: 100%;" width="100%">
-										
-											<tr><!-- horizontal space / background color -->
-												<td align="center" style="width: 100%; background-color:#ffffff; mso-line-height-rule: exactly; padding: 0 40px;" width="100%">
-												<table align="center" cellpadding="0" cellspacing="0" class="m-width-100px m-float-center" role="presentation" style="width: 100%; " width="100%">
-                                                    <!-- START: First Row (Text/Image) -->
-													
-														<tr>
-															<td align="center" class="m-pad-b-20" style="width: 100%; padding-top: 20px; padding-bottom: 40px; mso-line-height-rule: exactly; direction: rtl;" width="100%">
-															<table align="center" cellpadding="0" cellspacing="0" class="m-width-100px m-float-center" role="presentation" style="width: 100%;" width="100%">
-																
-																	<tr><!-- column 1 (Text)-->
-																		<td align="center" class="m-stack" style="width: 200px; mso-line-height-rule: exactly; vertical-align: middle;" width="200">
-																		<table align="center" cellpadding="0" cellspacing="0" class="m-width-100px m-float-center" role="presentation" style="width: 100%;" width="100%">
-                                                                            <!-- image -->
-																			
-																				<tr>
-																					<td align="center" class="m-pad-lr-0 m-float-center" style="width: 100%; padding: 0px 12px 0px 0px; mso-line-height-rule: exactly;" width="100%"><a href="#" target="_blank" ><img alt="Insert Alt Text Here"  class="m-width-100px" name="" src="https://felixzavala.com/img/Cyberscurve1.jpg" style="display: block;  max-width: 400px !important;" width="200" /></a></td>
-																				</tr>
-																			
-																		</table>
-																		</td>
-																		<!-- spacer -->
-																		<td align="center" class="m-hide" style="width:20px; padding:0px; text-align:center; vertical-align: middle;" width="20">&nbsp;</td>
-																		<!-- column 2 -->
-																		<td align="center" class="m-stack m-pad-t-20" style="width: 380px; padding: 0px 0px 0px 20px; mso-line-height-rule: exactly; vertical-align: middle; direction: ltr;" width="380">
-																		<table align="center" cellpadding="0" cellspacing="0" class="m-width-100px m-float-center" role="presentation" style="width: 100%; " width="100%">
-                                                                            <!-- text -->
-																			
-																				<tr>
-																					<td align="center" class="m-pad-lr-20" style="width: 100%; mso-line-height-rule: exactly;" width="100%">
-                                                                                    <!-- h3/paragraph -->
-																					<h3 class="m-pad-t-10 m-pad-lr-0 m-text-center" style="margin-top: 5px; font-family: 'FigTree', Arial, sans-serif; font-weight:700; font-size:20px; color:#000000; line-height:1.2; mso-line-height-alt: 23px; line-height: 1.2; text-align: left;">CLOUD MIGRATION SECURITY</h3>
-
-																					<p class="m-pad-lr-15 m-text-center" style="margin-top: 10px; font-family: Arial, sans-serif; font-size: 14px; font-weight: 400; color: #1a1a1a; mso-line-height-alt: 20px; line-height: 1.4; text-align: left;">Our advanced solutions leverage the latest technologies, including artificial intelligence, machine learning, and behavioral analytics. Stay ahead of cyber threats with real-time, proactive defense that adapt to evolving risks.</p>
-																					</td>
-																				</tr>
-                                                                                 <!--  START: Button -->
-                                                                                        <tr>
-                                                                                            <!-- vertical space -->
-                                                                                            <td align="center" width="100%" style="width: 100%; padding-bottom: 40px; padding-top: 28px; mso-line-height-rule: exactly;">
-                                                                                                <table class="m-width-100px m-float-center" width="100%" align="center" role="presentation"  cellpadding="0" cellspacing="0" style="width: 100%; ">
-                                                                                                    <tr>
-                                                                                                        <!-- horizontal space/background color -->
-                                                                                                        <td align="center" width="100%" style="width: 100%; mso-line-height-rule: exactly;">
-                                                                                                            <table class="m-float-center" width="100%" align="center" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%; ">
-                                                                                                                <tr>
-                                                                                                                    <td align="center" width="100%" style="width: 100%; mso-line-height-rule: exactly;">
-                                                                                                                        <!-- horizontal alignment -->
-                                                                                                                        <table class="m-float-center" align="left" cellpadding="0" cellspacing="0" role="presentation" >
-                                                                                                                            <tr>
-                                                                                                                                <td align="center" width="100%" style="width: 100%;  padding: 12px 28px; mso-line-height-rule: exactly; background: #ffffff; font-family: Arial, sans-serif; font-size: 16px; font-weight: 600; color: #ffffff; mso-line-height-alt: 14px; line-height: 1.0; text-align: center; border: 3px solid #000000; border-radius: 5px;"><a href="#" target="_blank" style="font-family: Arial, sans-serif; color: #000000; text-decoration: none;" name="SeeHow_button">See How</a>
-                                                                                                                                </td>
-                                                                                                                            </tr>
-                                                                                                                        </table>
-                                                                                                                    </td>
-                                                                                                                </tr>
-                                                                                                            </table>
-                                                                                                        </td>
-                                                                                                    </tr>
-                                                                                                </table>
-                                                                                            </td>
-                                                                                        </tr>
-                                                                                        <!-- END: Button -->
-																						
-																					</table>
-																					</td>
-																				</tr>
-																			
-																		</table>
-																		</td>
-														</tr>
-                                                     <!-- END: First Row (Text/Image) -->
-                                                  
-                                                     <!-- START: Second Row (Image/Text) -->
-														<tr>
-															<td align="center" style="width: 100%; mso-line-height-rule: exactly; direction: ltr;" width="100%">
-															<table align="center" cellpadding="0" cellspacing="0" class="m-width-100px m-float-center" role="presentation" style="width: 100%; " width="100%">
-																
-																	<tr>
-                                                                        <!-- column 1 -->
-																		<td align="center" class="m-stack m-pad-t-35" style="width: 200px; mso-line-height-rule: exactly; vertical-align: middle;" width="200">
-																		<table align="center" cellpadding="0" cellspacing="0" class="m-width-100px m-float-center" role="presentation" style="width: 100%;" width="100%">
-                                                                            
-                                                                            <!-- image -->
-																				<tr>
-																					<td align="center" class="m-pad-lr-0 m-float-center" style="width: 100%; padding-left: 12px; mso-line-height-rule: exactly;" width="100%"><a href="#" target="_blank" ><img alt="Insert Alt Text Here"  class="m-width-100px" name="Scurve_Image" src="https://felixzavala.com/img/aiscurve.jpg" style="display: block; max-width: 400px !important;" width="200" /></a></td>
-																				</tr>
-																			
-																		</table>
-																		</td>
-																		<!-- spacer -->
-																		<td align="center" class="m-hide" style="width:20px; padding:0px; text-align:center; vertical-align: middle;" width="20">&nbsp;</td>
-																		<!-- column 2 -->
-																		<td align="center" class="m-stack m-pad-t-20" style="width: 380px; padding: 0px 20px 0 0; mso-line-height-rule: exactly; vertical-align: middle; direction: ltr;" width="380">
-																		<table align="center" cellpadding="0" cellspacing="0" class="m-width-100px m-float-center" role="presentation" style="width: 100%;" width="100%">
-
-                                                                            <!-- text -->
-																				<tr>
-																					<td align="center" class="m-pad-lr-20" style="width: 100%; mso-line-height-rule: exactly;" width="100%">
-                                                                                        
-                                                                                        <!-- h3/paragraph -->
-																					<h3 class="m-pad-t-10 m-text-center" style="margin-top: 5px; font-family:'FigTree', Arial, sans-serif; font-weight:700; font-size:20px; color:#000000; mso-line-height-alt: 23px; line-height: 1.4; text-align: left;">A.I. POWERED SOLUTIONS</h3>
-
-																					<p class="m-pad-lr-15 m-text-center" style=" margin-top: 10px; font-family: Arial, sans-serif; font-size: 14px; font-weight: 400; color: #1a1a1a; mso-line-height-alt: 20px; line-height: 1.4; text-align: left;">The cyber landscape is dynamic, and so are our solutions. Benefit from continuous updates and enhancements, ensuring that you are always equipped with the latest tools and technologies to combat emerging threats.</p>
-																					</td>
-																				</tr>
-
-																				<!-- button -->
-																				<tr>
-																					<td align="center" style="width: 100%; padding-top: 30px; mso-line-height-rule: exactly;" width="100%">
-                                                                                        
-                                                                                        <!-- horizontal alignment -->
-																					<table align="left" cellpadding="0" cellspacing="0" class="m-float-center" role="presentation"  >
-																						
-																							<tr>
-                                                                                                <td align="center" style="width: 100%; padding: 12px 24px; mso-line-height-rule: exactly; background: #ffffff; border: 3px solid #000000; border-radius: 5px; font-family: Arial, sans-serif; font-size: 16px; font-weight: 700; color: #ffffff; mso-line-height-alt: 14px; line-height: 1.0; text-align: center;" width="100%"><a href="#" name="LearnHow_button" style="text-decoration:none; color:#000000;" target="_blank" >Learn How</a>
-                                                                                                </td>
-																							</tr>
-																						
-																					</table>
-																					</td>
-																				</tr>
-																			
-																		</table>
-																		</td>
-																	</tr>
-																
-															</table>
-															</td>
-														</tr>
-                                                    <!-- END: Second Row (Image/Text) -->
-													
-																
-															</table>
-															</td>
-														</tr>
-												
-													
-												</table>
-												</td>
-											</tr>
-										
-									        </table>
-							</td>
-								
-								<!-- END: Scurve -->
-           
-                                           
-                                <!-- START: Footer -->
-								<tr>
-									<td align="center" class="m-pad-lr-60" bgcolor="#0a0a0a" style="width:100%; padding:35px; background:#000000;" width="100%">
-									<table align="center" cellpadding="0" cellspacing="0" style="border:none; mso-table-lspace:0pt; mso-table-rspace:0pt; border-collapse:collapse; width:100%;" width="100%">
-                                        
-                                        <!-- logo/social nav -->
-											<tr>
-												<td align="center" style="width:100%;" width="100%">
-												<table align="center"  cellpadding="0" cellspacing="0" style="border:none; mso-table-lspace:0pt; mso-table-rspace:0pt; border-collapse:collapse; width:100%;" width="100%">
-													
-														<tr>
-                                                            <!-- logo -->
-															<td align="left" class="footerLogo" style="font-family: Arial, sans-serif; width:120px; text-align:left; font-weight:400; font-size:10px; color:#ffffff; line-height:1.5; vertical-align:middle;" width="120"><a href="" name="FooterLogoArasaka_image" target="_blank" ><img alt="Arasaka" name="" src="https://felixzavala.com/img/NeoTech-White-Logo.png" style="display:block;" width="120" /></a></td>
-															<!-- 195px spacer -->
-															<td align="left" class="m-hide" style=" width:195px; vertical-align:middle;" width="195">&nbsp;</td>
-															<!-- social icons -->
-															<td align="center" class="footerNav" style="width:100%; width: 255px;" width="255" >
-															<table align="center" cellpadding="0" cellspacing="0" style="border:none; mso-table-lspace:0pt; mso-table-rspace:0pt; border-collapse:collapse; width:100%;" width="100%">
-																
-																	<tr>	
-                                                                        <!-- facebook -->
-																		<td align="left" class="footerSocialIcon" style="width:22px; color:#ffffff; line-height:1.5; vertical-align:middle;" width="22"><a href="#" name="FooterFacebook_image" target="_blank" ><img alt="Facebook" name="Footer_Facebook_icon" src="https://felixzavala.com/img/white-facebook256x256.png" style="display:block;" width="32" /></a></td>
-																		<!-- 12px spacer -->
-                                                                          <td align="left" class="m-hide" style="width:12px; vertical-align:middle; padding:12px 0;" width="12">&nbsp;</td>
-																		<!-- twitter -->
-																		<td align="left" class="footerSocialIcon" style="width:22px; vertical-align:middle;" width="22"><a href="#" name="FooterTwitter_image" target="_blank" > <img alt="Twitter" name="Footer_Twitter_icon" src="https://felixzavala.com/img/white-instagram256x256.png" style="display:block;" width="32" /></a></td>
-																		<!-- 12px spacer -->
-                                                                          <td align="left" class="m-hide" style="width:12px; vertical-align:middle; padding:12px 0;" width="12">&nbsp;</td>
-																		<!-- linkedin -->
-																		<td align="left" class="footerSocialIcon" style="width:22px; vertical-align:middle;" width="22"><a href="#" name="FooterLinkedIn_image" target="_blank" ><img alt="LinkedIn" name="Footer_Facebook_icon" src="https://felixzavala.com/img/white-linkedin256x256.png" style="display:block;" width="34" /></a></td>
-                                                                        <!-- 12px spacer -->
-																		<td align="left" class="m-hide" style="width:12px; vertical-align:middle; padding:12px 0;" width="12">&nbsp;</td>
-                                                                        <!-- x -->
-																		<td align="left" class="footerSocialIcon" style="width:22px; text-align:left; vertical-align:middle;" width="22"><a href="#" name="FooterX_image" target="_blank" ><img alt="X" name="Footer_X_icon" src="https://felixzavala.com/img/white-twitter256x256.png" style="display:block;" width="30" /></a></td>
-                                                                    
-                                                                        
-                                                                        
-																	
-																	</tr>
-																
-															</table>
-															</td>
-														</tr>
-													
-												</table>
-												</td>
-											</tr>
-											<!-- 20px spacer -->
-											<tr>
-												<td height="20" style="height:20px; line-height:20px; font-size:20px;">&nbsp;</td>
-											</tr>
-											<!--contact info -->
-											<tr>
-												<td align="left" class="footerCompany" style="font-family: Arial, sans-serif; width:100%; text-align:left; font-weight:400; font-size:10px; color:#ffffff; line-height:1.5; vertical-align:middle;" width="100%">NeoTech Corporation<br />
-												6241 Corpo Blvd, Night City, MetroState 60214<br>© 2025</td>
-											</tr>
-										
-									</table>
-									</td>
-								</tr>
-								<!-- END: FOOTER -->
-                                <!-- PREFERENCES -->
-								<tr>
-									<td align="center" bgcolor="#dfdfdf" style="width:100%; padding:15px; background:#dfdfdf;" width="100%">
-									<table align="center" cellpadding="0" cellspacing="0" style="border:none; mso-table-lspace:0pt; mso-table-rspace:0pt; border-collapse:collapse; width:100%;" width="100%">
-										
-											<tr>
-												<td align="center" style="font-family: Arial, sans-serif; width:100%; text-align:center; font-weight:400; font-size:10px; color:#0a0a0a; line-height:1.5; vertical-align:middle;" width="100%"><a href="" name="FooterUnsubscribe_link" style="text-decoration:none; color:#0a0a0a;" target="_blank" >Unsubscribe</a>&nbsp;&nbsp;|&nbsp;&nbsp;<a href="#" name="FooterEditPreferences_link" style="text-decoration:none; color:#0a0a0a;" target="_blank">Edit Preferences</a>&nbsp;&nbsp;|&nbsp;&nbsp;<a href="" name="FooterEditPreferences_link" style="text-decoration:none; color:#0a0a0a;" target="_blank">View in Browser</a></td>
-											</tr>
-										
-										
-									</table>
-									</td>
-								</tr>
-								
-
+                            <td align="center" class="m-pad-lr-20 dm-bg-white dm-border-sub" style="width: 100%; padding: 18px 30px; border-bottom: 1px solid #CCCCCC; background-color: #ffffff;" width="100%">
+                                <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%;" width="100%">
+                                    <tr>
+                                        <!-- Column 1: Logo -->
+                                        <td class="m-stack m-text-center" width="40%" align="left" valign="middle" style="width: 40%;">
+                                            <a href="#" target="_blank" name="Header_Logo_image">
+                                                <img src="https://felixzavala.com/img/NeoTech-Logo.png" width="160" alt="NeoTech" style="display: block; width: 160px; max-width: 160px; height: auto; border: 0;" class="m-float-center">
+                                            </a>
+                                        </td>
+                                        <!-- Column 2: Navigation -->
+                                        <td class="m-stack m-pad-t-15 m-text-center" width="60%" align="right" valign="middle" style="width: 60%;">
+                                            <p class="m-text-center dm-text-dark" style="color: #000000; font-family: Arial, sans-serif; font-size: 14px; font-weight: 400; line-height: 1.4; text-align: right;">
+                                                <a class="hover-link dm-text-dark" href="#" target="_blank" style="color: #000000; text-decoration: none;">Products</a>
+                                                &nbsp;&nbsp;<span style="color: #8E969E;">|</span>&nbsp;&nbsp;
+                                                <a class="hover-link dm-text-dark" href="#" target="_blank" style="color: #000000; text-decoration: none;">Resources</a>
+                                                &nbsp;&nbsp;<span style="color: #8E969E;">|</span>&nbsp;&nbsp;
+                                                <a class="hover-link dm-text-dark" href="#" target="_blank" style="color: #000000; text-decoration: none;">Features</a>
+                                                &nbsp;&nbsp;<span style="color: #8E969E;">|</span>&nbsp;&nbsp;
+                                                <a class="hover-link dm-text-dark" href="#" target="_blank" style="color: #000000; text-decoration: none;">Support</a>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
                         </tr>
-            </table>
-            </td>
-        </tr>
-    </table>
-            
-        
-</div>
+                        <!-- END: Header -->
+
+                        <!-- START: Hero Image -->
+                        <tr>
+                            <td align="center" width="100%" style="width: 100%; background-color: #000000;">
+                                <a href="#" target="_blank" name="Hero_image">
+                                    <img class="m-width-100p" src="https://felixzavala.com/img/Cyberhero1280px.jpg" width="640" alt="NeoTech Next-Gen Cybersecurity Platform" style="display: block; margin: 0 auto; width: 100%; max-width: 640px; height: auto; border: 0;">
+                                </a>
+                            </td>
+                        </tr>
+                        <!-- END: Hero Image -->
+
+                        <!-- START: Hero Headline, Lead Copy & Bulletproof CTA -->
+                        <tr>
+                            <td align="center" class="m-pad-lr-20" width="100%" style="width: 100%; padding: 28px 40px 44px 40px; background-color: #000000;">
+                                <p style="font-family: Arial, sans-serif; font-size: 11px; font-weight: 700; color: #8E969E; letter-spacing: 2px; text-transform: uppercase; text-align: center; margin-bottom: 10px;">
+                                    ENTERPRISE THREAT DEFENSE
+                                </p>
+                                <h1 class="m-h1" style="font-family: 'Figtree', Arial, sans-serif; font-size: 36px; font-weight: 900; color: #ffffff; line-height: 1.15; letter-spacing: 0.5px; text-align: center;">
+                                    NEXT-GEN CYBERSECURITY
+                                </h1>
+                                <p style="margin: 14px auto 0 auto; max-width: 500px; font-family: Arial, sans-serif; font-size: 16px; font-weight: 400; color: #e2e2e2; line-height: 1.6; text-align: center;">
+                                    Digital threats evolve at machine speed—reactive security is no longer enough. Meet NeoTech's autonomous defense suite built to detect and neutralize zero-day attacks before impact.
+                                </p>
+                                <!-- Bulletproof Outline CTA Button -->
+                                <table align="center" cellpadding="0" cellspacing="0" role="presentation" style="margin: 26px auto 0 auto;">
+                                    <tr>
+                                        <td align="center">
+                                            <!--[if mso]>
+                                            <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="#" style="height:46px;v-text-anchor:middle;width:190px;" arcsize="11%" strokecolor="#ffffff" strokeweight="2pt" fillcolor="#000000">
+                                                <w:anchorlock/>
+                                                <center style="color:#ffffff;font-family:Arial,sans-serif;font-size:16px;font-weight:bold;">Explore Solutions</center>
+                                            </v:roundrect>
+                                            <![endif]-->
+                                            <!--[if !mso]><!-->
+                                            <a class="hover-btn-white" href="#" target="_blank" name="ButtonName_button" style="background-color: #000000; border: 2px solid #ffffff; border-radius: 5px; color: #ffffff; display: inline-block; font-family: Arial, sans-serif; font-size: 16px; font-weight: 700; line-height: 42px; text-align: center; text-decoration: none; width: 190px; -webkit-text-size-adjust: none;">
+                                                Explore Solutions
+                                            </a>
+                                            <!--<![endif]-->
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                        <!-- END: Hero Headline, Lead Copy & Bulletproof CTA -->
+
+                        <!-- START: Alternating S-Curve Feature Rows -->
+                        <tr>
+                            <td align="center" class="dm-bg-white m-pad-lr-20" style="width: 100%; padding: 48px 36px; background-color: #ffffff;" width="100%">
+                                <table align="center" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%;" width="100%">
+
+                                    <!-- Row 1: Text Left / Image Right on Desktop (dir="rtl"), Image Top on Mobile -->
+                                    <tr>
+                                        <td align="center" class="m-pad-b-32" style="width: 100%; padding-bottom: 44px; direction: rtl;" width="100%">
+                                            <table align="center" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%;" width="100%">
+                                                <tr>
+                                                    <!-- Image Column (Rendered first in DOM so it stacks on top on mobile) -->
+                                                    <td align="center" class="m-stack" dir="ltr" style="width: 210px; vertical-align: middle; direction: ltr;" width="210">
+                                                        <a href="#" target="_blank">
+                                                            <img alt="Cloud infrastructure security visualization" class="m-width-100p" src="https://felixzavala.com/img/Cyberscurve1.jpg" style="display: block; width: 210px; max-width: 100%; height: auto; border-radius: 6px; border: 0;" width="210">
+                                                        </a>
+                                                    </td>
+                                                    <!-- Text Column (Outlook-safe right padding replaces m-hide spacer) -->
+                                                    <td align="left" class="m-stack m-pad-t-20 m-pad-r-0 m-text-center" dir="ltr" style="width: 358px; vertical-align: middle; direction: ltr; padding-right: 28px;" width="358">
+                                                        <h3 class="m-text-center dm-text-dark" style="font-family: 'Figtree', Arial, sans-serif; font-weight: 800; font-size: 20px; color: #000000; line-height: 1.25; text-align: left;">
+                                                            CLOUD MIGRATION SECURITY
+                                                        </h3>
+                                                        <p class="m-text-center dm-text-body" style="margin-top: 10px; font-family: Arial, sans-serif; font-size: 14px; font-weight: 400; color: #1a1a1a; line-height: 1.5; text-align: left;">
+                                                            Protect multi-cloud workloads from day one with behavioral analytics and real-time anomaly detection that adapt automatically as your infrastructure scales.
+                                                        </p>
+                                                        <!-- Bulletproof Button -->
+                                                        <table align="left" cellpadding="0" cellspacing="0" class="m-float-center" role="presentation" style="margin-top: 20px;">
+                                                            <tr>
+                                                                <td align="center">
+                                                                    <!--[if mso]>
+                                                                    <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="#" style="height:44px;v-text-anchor:middle;width:155px;" arcsize="11%" strokecolor="#000000" strokeweight="2pt" fillcolor="#ffffff">
+                                                                        <w:anchorlock/>
+                                                                        <center style="color:#000000;font-family:Arial,sans-serif;font-size:15px;font-weight:bold;">See How</center>
+                                                                    </v:roundrect>
+                                                                    <![endif]-->
+                                                                    <!--[if !mso]><!-->
+                                                                    <a class="hover-btn-black dm-btn-outline" href="#" target="_blank" name="SeeHow_button" style="background-color: #ffffff; border: 2px solid #000000; border-radius: 5px; color: #000000; display: inline-block; font-family: Arial, sans-serif; font-size: 15px; font-weight: 700; line-height: 40px; text-align: center; text-decoration: none; width: 155px; -webkit-text-size-adjust: none;">
+                                                                        See How
+                                                                    </a>
+                                                                    <!--<![endif]-->
+                                                                </td>
+                                                            </tr>
+                                                        </table>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </td>
+                                    </tr>
+
+                                    <!-- Row 2: Image Left / Text Right -->
+                                    <tr>
+                                        <td align="center" style="width: 100%; direction: ltr;" width="100%">
+                                            <table align="center" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%;" width="100%">
+                                                <tr>
+                                                    <!-- Image Column -->
+                                                    <td align="center" class="m-stack" style="width: 210px; vertical-align: middle;" width="210">
+                                                        <a href="#" target="_blank">
+                                                            <img alt="AI-powered autonomous threat defense" class="m-width-100p" name="Scurve_Image" src="https://felixzavala.com/img/aiscurve.jpg" style="display: block; width: 210px; max-width: 100%; height: auto; border-radius: 6px; border: 0;" width="210">
+                                                        </a>
+                                                    </td>
+                                                    <!-- Text Column (Outlook-safe left padding replaces m-hide spacer) -->
+                                                    <td align="left" class="m-stack m-pad-t-20 m-pad-l-0 m-text-center" style="width: 358px; vertical-align: middle; padding-left: 28px;" width="358">
+                                                        <h3 class="m-text-center dm-text-dark" style="font-family: 'Figtree', Arial, sans-serif; font-weight: 800; font-size: 20px; color: #000000; line-height: 1.25; text-align: left;">
+                                                            A.I.-POWERED SOLUTIONS
+                                                        </h3>
+                                                        <p class="m-text-center dm-text-body" style="margin-top: 10px; font-family: Arial, sans-serif; font-size: 14px; font-weight: 400; color: #1a1a1a; line-height: 1.5; text-align: left;">
+                                                            The threat landscape shifts every hour. Continuous model updates and automated incident containment keep your endpoints and APIs shielded against emerging exploits.
+                                                        </p>
+                                                        <!-- Bulletproof Button -->
+                                                        <table align="left" cellpadding="0" cellspacing="0" class="m-float-center" role="presentation" style="margin-top: 20px;">
+                                                            <tr>
+                                                                <td align="center">
+                                                                    <!--[if mso]>
+                                                                    <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="#" style="height:44px;v-text-anchor:middle;width:155px;" arcsize="11%" strokecolor="#000000" strokeweight="2pt" fillcolor="#ffffff">
+                                                                        <w:anchorlock/>
+                                                                        <center style="color:#000000;font-family:Arial,sans-serif;font-size:15px;font-weight:bold;">Learn How</center>
+                                                                    </v:roundrect>
+                                                                    <![endif]-->
+                                                                    <!--[if !mso]><!-->
+                                                                    <a class="hover-btn-black dm-btn-outline" href="#" target="_blank" name="LearnHow_button" style="background-color: #ffffff; border: 2px solid #000000; border-radius: 5px; color: #000000; display: inline-block; font-family: Arial, sans-serif; font-size: 15px; font-weight: 700; line-height: 40px; text-align: center; text-decoration: none; width: 155px; -webkit-text-size-adjust: none;">
+                                                                        Learn How
+                                                                    </a>
+                                                                    <!--<![endif]-->
+                                                                </td>
+                                                            </tr>
+                                                        </table>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </td>
+                                    </tr>
+
+                                </table>
+                            </td>
+                        </tr>
+                        <!-- END: Alternating S-Curve Feature Rows -->
+
+                        <!-- START: Dark Footer -->
+                        <tr>
+                            <td align="center" class="m-pad-lr-20" bgcolor="#000000" style="width: 100%; padding: 36px 35px; background-color: #000000;" width="100%">
+                                <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%;" width="100%">
+                                    <!-- Logo & Social Icons Row -->
+                                    <tr>
+                                        <td align="center" style="width: 100%;" width="100%">
+                                            <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%;" width="100%">
+                                                <tr>
+                                                    <!-- Footer White Logo -->
+                                                    <td align="left" class="footerLogo" style="width: 50%; vertical-align: middle;" width="50%">
+                                                        <a href="#" name="FooterLogoNeoTech_image" target="_blank">
+                                                            <img alt="NeoTech" src="https://felixzavala.com/img/NeoTech-White-Logo.png" style="display: block; width: 130px; max-width: 130px; height: auto; border: 0;" width="130">
+                                                        </a>
+                                                    </td>
+                                                    <!-- Social Icons -->
+                                                    <td align="right" class="footerNav" style="width: 50%; vertical-align: middle;" width="50%">
+                                                        <table align="right" border="0" cellpadding="0" cellspacing="0" class="m-float-center" role="presentation">
+                                                            <tr>
+                                                                <td align="center" style="padding: 0 7px;">
+                                                                    <a href="#" name="FooterFacebook_image" target="_blank">
+                                                                        <img alt="Facebook" src="https://felixzavala.com/img/white-facebook256x256.png" style="display: block; width: 28px; max-width: 28px; height: auto; border: 0;" width="28">
+                                                                    </a>
+                                                                </td>
+                                                                <td align="center" style="padding: 0 7px;">
+                                                                    <a href="#" name="FooterInstagram_image" target="_blank">
+                                                                        <img alt="Instagram" src="https://felixzavala.com/img/white-instagram256x256.png" style="display: block; width: 28px; max-width: 28px; height: auto; border: 0;" width="28">
+                                                                    </a>
+                                                                </td>
+                                                                <td align="center" style="padding: 0 7px;">
+                                                                    <a href="#" name="FooterLinkedIn_image" target="_blank">
+                                                                        <img alt="LinkedIn" src="https://felixzavala.com/img/white-linkedin256x256.png" style="display: block; width: 28px; max-width: 28px; height: auto; border: 0;" width="28">
+                                                                    </a>
+                                                                </td>
+                                                                <td align="center" style="padding: 0 0 0 7px;">
+                                                                    <a href="#" name="FooterX_image" target="_blank">
+                                                                        <img alt="X" src="https://felixzavala.com/img/white-twitter256x256.png" style="display: block; width: 28px; max-width: 28px; height: auto; border: 0;" width="28">
+                                                                    </a>
+                                                                </td>
+                                                            </tr>
+                                                        </table>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </td>
+                                    </tr>
+
+                                    <!-- Spacer -->
+                                    <tr>
+                                        <td height="22" style="height: 22px; line-height: 22px; font-size: 0;">&nbsp;</td>
+                                    </tr>
+
+                                    <!-- Company Info & Copyright -->
+                                    <tr>
+                                        <td align="left" class="footerCompany" style="font-family: Arial, sans-serif; width: 100%; text-align: left; font-weight: 400; font-size: 11px; color: #CCCCCC; line-height: 1.6;" width="100%">
+                                            NeoTech Corporation<br>
+                                            6241 Corpo Blvd, Night City, MetroState 60214<br>
+                                            &copy; 2077 NeoTech Corporation. All rights reserved.
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                        <!-- END: Dark Footer -->
+
+                        <!-- START: Preferences / Legal Bar -->
+                        <tr>
+                            <td align="center" bgcolor="#dfdfdf" class="dm-wrapper" style="width: 100%; padding: 16px 10px; background-color: #dfdfdf;" width="100%">
+                                <p class="dm-text-body" style="font-family: Arial, sans-serif; width: 100%; text-align: center; font-weight: 400; font-size: 11px; color: #222222; line-height: 1.5;">
+                                    <a class="hover-link dm-text-body" href="#" name="FooterUnsubscribe_link" style="text-decoration: underline; color: #222222;" target="_blank">Unsubscribe</a>
+                                    &nbsp;&nbsp;|&nbsp;&nbsp;
+                                    <a class="hover-link dm-text-body" href="#" name="FooterEditPreferences_link" style="text-decoration: underline; color: #222222;" target="_blank">Edit Preferences</a>
+                                    &nbsp;&nbsp;|&nbsp;&nbsp;
+                                    <a class="hover-link dm-text-body" href="#" name="FooterViewInBrowser_link" style="text-decoration: underline; color: #222222;" target="_blank">View in Browser</a>
+                                </p>
+                            </td>
+                        </tr>
+                        <!-- END: Preferences / Legal Bar -->
+
+                    </table>
+                    <!-- END: Email Container (640px) -->
+
+                </td>
+            </tr>
+        </table>
+        <!-- END: Table Email Wrapper -->
+
+    </div>
+    <!-- END: Div Wrapper -->
+
 </body>
- <!-- Email content ENDS here -->
 </html>
