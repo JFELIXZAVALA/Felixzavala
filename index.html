@@ -666,22 +666,32 @@
         const doc = iframe.contentDocument || iframe.contentWindow.document;
         if (!doc || !doc.head || !doc.body) return;
 
-        // 1. Neutralize any @media (prefers-color-scheme: dark) blocks so Chrome's OS theme can't hijack the preview
-        Array.from(doc.styleSheets).forEach(sheet => {
-          try {
-            const rules = sheet.cssRules || [];
-            for (let i = rules.length - 1; i >= 0; i--) {
-              const rule = rules[i];
-              if (rule.media && rule.media.mediaText && rule.media.mediaText.includes("prefers-color-scheme: dark")) {
-                rule.media.mediaText = "not all";
+        // 1. Extract dark-mode rules once & neutralize @media (prefers-color-scheme: dark)
+        // so Chrome's OS theme can't force dark mode when the toggle is Off.
+        if (!doc.documentElement.dataset.dmExtracted) {
+          let extracted = "";
+          Array.from(doc.styleSheets).forEach(sheet => {
+            try {
+              const rules = sheet.cssRules || [];
+              for (let i = rules.length - 1; i >= 0; i--) {
+                const rule = rules[i];
+                if (rule.media && rule.media.mediaText && rule.media.mediaText.includes("prefers-color-scheme: dark")) {
+                  Array.from(rule.cssRules || []).forEach(innerRule => {
+                    extracted += innerRule.cssText + "\n";
+                  });
+                  rule.media.mediaText = "not all";
+                }
               }
-            }
-          } catch (e) {
-            // Ignore cross-origin stylesheets like Google Fonts
-          }
-        });
+            } catch (e) { /* Ignore cross-origin stylesheets */ }
+          });
+          doc.documentElement.dataset.dmExtracted = extracted;
+        }
 
-        // 2. Toggle the meta color-scheme tag & body.force-dark class
+        // 2. Remove any previous injected dark-mode style tag
+        const existingStyle = doc.getElementById("portfolio-dark-mode-sim");
+        if (existingStyle) existingStyle.remove();
+
+        // 3. Toggle color-scheme, body.force-dark, and the extracted dark CSS
         let metaScheme = doc.querySelector('meta[name="color-scheme"]');
         if (!metaScheme) {
           metaScheme = doc.createElement("meta");
@@ -693,6 +703,20 @@
           metaScheme.content = "dark";
           doc.documentElement.style.colorScheme = "dark";
           doc.body.classList.add("force-dark");
+
+          const styleTag = doc.createElement("style");
+          styleTag.id = "portfolio-dark-mode-sim";
+          styleTag.textContent = doc.documentElement.dataset.dmExtracted || `
+            body, .dm-wrapper { background-color: #121212 !important; }
+            .dm-bg-white { background-color: #1A1A1A !important; }
+            .dm-border-sub { border-color: #333333 !important; }
+            .dm-text-dark { color: #F2F2F2 !important; }
+            .dm-text-body { color: #CCCCCC !important; }
+            .dm-btn-outline { background-color: #1A1A1A !important; border-color: #F2F2F2 !important; color: #F2F2F2 !important; }
+            .dm-logo-light { display: none !important; }
+            .dm-logo-dark { display: block !important; }
+          `;
+          doc.head.appendChild(styleTag);
         } else {
           metaScheme.content = "light";
           doc.documentElement.style.colorScheme = "light";
