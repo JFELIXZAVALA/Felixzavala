@@ -617,7 +617,7 @@
         : emailProjects.filter(p => p.categories.includes(filter));
 
       document.getElementById("emailGrid").innerHTML = filtered.map((p) => {
-        const liveUrl = `https://felixzavala.com/${p.file}${p.versioned ? PREVIEW_CACHE_BUSTER : ""}`;
+        const liveUrl = `/${p.file}${p.versioned ? PREVIEW_CACHE_BUSTER : ""}`;
         const modalTitle = `${p.title} — ${p.subtitle}`;
         const lazyAttr = p.lazy ? ' loading="lazy"' : '';
         const tagsHtml = p.tags.map(t => `<span class="tech-tag">${t}</span>`).join("");
@@ -721,6 +721,8 @@
 
     function applyDarkModeToIframe(enable) {
       const iframe = document.getElementById("previewIframe");
+      iframe.style.filter = "none";
+
       try {
         const doc = iframe.contentDocument || iframe.contentWindow.document;
         if (!doc || !doc.head) return;
@@ -746,18 +748,13 @@
 
           const styleTag = doc.createElement("style");
           styleTag.id = "portfolio-dark-mode-sim";
-          styleTag.textContent = extractedDarkRules || `
-            html, body { background-color: #121417 !important; color: #f3f4f6 !important; }
-            table, td, th { background-color: #1c1f24 !important; color: #e5e7eb !important; border-color: #2f3540 !important; }
-            h1, h2, h3, h4, p, span, li { color: #f3f4f6 !important; }
-            a { color: #38bdf8 !important; }
-          `;
+          styleTag.textContent = extractedDarkRules;
           doc.head.appendChild(styleTag);
         } else {
           doc.documentElement.style.colorScheme = "light";
         }
       } catch (err) {
-        iframe.style.filter = enable ? "invert(0.9) hue-rotate(180deg)" : "none";
+        console.warn("Dark mode preview requires same-origin iframe loading.", err);
       }
     }
 
