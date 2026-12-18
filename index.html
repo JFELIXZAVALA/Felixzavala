@@ -664,65 +664,42 @@
 
       try {
         const doc = iframe.contentDocument || iframe.contentWindow.document;
-        if (!doc || !doc.head) return;
+        if (!doc || !doc.head || !doc.body) return;
 
-        const existingStyle = doc.getElementById("portfolio-dark-mode-sim");
-        if (existingStyle) existingStyle.remove();
+        // 1. Neutralize any @media (prefers-color-scheme: dark) blocks so Chrome's OS theme can't hijack the preview
+        Array.from(doc.styleSheets).forEach(sheet => {
+          try {
+            const rules = sheet.cssRules || [];
+            for (let i = rules.length - 1; i >= 0; i--) {
+              const rule = rules[i];
+              if (rule.media && rule.media.mediaText && rule.media.mediaText.includes("prefers-color-scheme: dark")) {
+                rule.media.mediaText = "not all";
+              }
+            }
+          } catch (e) {
+            // Ignore cross-origin stylesheets like Google Fonts
+          }
+        });
 
-        doc.documentElement.style.colorScheme = enable ? "dark" : "light";
-
-        const styleTag = doc.createElement("style");
-        styleTag.id = "portfolio-dark-mode-sim";
-
-        if (enable) {
-          styleTag.textContent = `
-            /* Force dark canvas & containers */
-            :root, html, body {
-              color-scheme: dark !important;
-              background-color: #121212 !important;
-              color: #F2F2F2 !important;
-            }
-            .dm-wrapper, [bgcolor="#dfdfdf"], [bgcolor="#f2f4f7"], [bgcolor="#F2F4F7"],
-            [style*="background-color: #dfdfdf"], [style*="background-color:#dfdfdf"],
-            [style*="background-color: #F2F4F7"], [style*="background-color:#F2F4F7"] {
-              background-color: #121212 !important;
-            }
-            .dm-bg-white, [bgcolor="#ffffff"], [bgcolor="#FFFFFF"],
-            [style*="background-color: #ffffff"], [style*="background-color:#ffffff"],
-            [style*="background-color: #FFFFFF"], [style*="background-color:#FFFFFF"] {
-              background-color: #1A1A1A !important;
-            }
-            .dm-bg-surface, [bgcolor="#f7f7f7"], [bgcolor="#F7F7F7"],
-            [style*="background-color: #f7f7f7"], [style*="background-color:#f7f7f7"],
-            [style*="background-color: #F7F7F7"], [style*="background-color:#F7F7F7"] {
-              background-color: #141619 !important;
-            }
-            .dm-bg-card {
-              background-color: #1F2329 !important;
-              border-color: #2F3540 !important;
-              border-left-color: #F2F2F2 !important;
-            }
-            .dm-border-sub {
-              border-color: #333333 !important;
-            }
-            /* Text & links */
-            .dm-text-dark, h1, h2, h3, h4 { color: #F2F2F2 !important; }
-            .dm-text-body, p, li, span { color: #D1D5DB !important; }
-            .dm-text-muted { color: #9CA3AF !important; }
-            a { color: #38bdf8 !important; }
-            /* Buttons */
-            .dm-btn-dark { background-color: #F3F4F6 !important; color: #111827 !important; }
-            .dm-btn-outline { background-color: transparent !important; border-color: #F2F2F2 !important; color: #F2F2F2 !important; }
-          `;
-        } else {
-          styleTag.textContent = `
-            :root, html, body { color-scheme: light !important; }
-          `;
+        // 2. Toggle the meta color-scheme tag & body.force-dark class
+        let metaScheme = doc.querySelector('meta[name="color-scheme"]');
+        if (!metaScheme) {
+          metaScheme = doc.createElement("meta");
+          metaScheme.name = "color-scheme";
+          doc.head.appendChild(metaScheme);
         }
 
-        doc.head.appendChild(styleTag);
+        if (enable) {
+          metaScheme.content = "dark";
+          doc.documentElement.style.colorScheme = "dark";
+          doc.body.classList.add("force-dark");
+        } else {
+          metaScheme.content = "light";
+          doc.documentElement.style.colorScheme = "light";
+          doc.body.classList.remove("force-dark");
+        }
       } catch (err) {
-        console.warn("Dark mode preview blocked (likely file:// or cross-origin).", err);
+        console.warn("Dark mode preview requires same-origin iframe loading.", err);
       }
     }
 
