@@ -669,30 +669,38 @@
         const existingStyle = doc.getElementById("portfolio-dark-mode-sim");
         if (existingStyle) existingStyle.remove();
 
+        // Remove any previously injected inline dark-mode attributes
+        doc.querySelectorAll("[data-dm-orig-bg]").forEach(el => {
+          el.style.backgroundColor = el.getAttribute("data-dm-orig-bg");
+          el.removeAttribute("data-dm-orig-bg");
+        });
+
         if (enable) {
           doc.documentElement.style.colorScheme = "dark";
 
-          let extractedDarkRules = "";
-          Array.from(doc.styleSheets).forEach(sheet => {
-            try {
-              const rules = sheet.cssRules || [];
-              Array.from(rules).forEach(rule => {
-                if (rule.media && rule.media.mediaText && rule.media.mediaText.toLowerCase().includes("dark")) {
-                  Array.from(rule.cssRules || []).forEach(innerRule => {
-                    extractedDarkRules += innerRule.cssText + "\n";
-                  });
-                }
-              });
-            } catch (e) {
-              // Skip cross-origin stylesheets like Google Fonts
+          // Directly swap light inline backgrounds on tables, tds, and body
+          const lightBgMap = {
+            "rgb(255, 255, 255)": "#1A1A1A", // #ffffff
+            "rgb(223, 223, 223)": "#121212", // #dfdfdf
+            "rgb(247, 247, 247)": "#141619", // #f7f7f7
+            "rgb(242, 244, 247)": "#121417", // #f2f4f7
+            "rgb(244, 244, 244)": "#141619", // #f4f4f4
+            "rgb(245, 245, 245)": "#141619"  // #f5f5f5
+          };
+
+          const targets = [doc.documentElement, doc.body, ...doc.querySelectorAll("table, td, th, div")];
+          targets.forEach(el => {
+            const computed = doc.defaultView.getComputedStyle(el).backgroundColor;
+            if (lightBgMap[computed]) {
+              el.setAttribute("data-dm-orig-bg", el.style.backgroundColor || "");
+              el.style.setProperty("background-color", lightBgMap[computed], "important");
             }
           });
 
           const styleTag = doc.createElement("style");
           styleTag.id = "portfolio-dark-mode-sim";
           styleTag.textContent = `
-            html, body { background-color: #121212 !important; color: #F2F2F2 !important; }
-            .dm-wrapper { background-color: #121212 !important; }
+            html, body, .dm-wrapper { background-color: #121212 !important; color: #F2F2F2 !important; }
             .dm-bg-white { background-color: #1A1A1A !important; }
             .dm-bg-surface { background-color: #141619 !important; }
             .dm-bg-card { background-color: #1F2329 !important; border-color: #2F3540 !important; border-left-color: #F2F2F2 !important; }
@@ -703,7 +711,6 @@
             .dm-btn-dark { background-color: #F3F4F6 !important; color: #111827 !important; }
             .dm-btn-outline { background-color: transparent !important; border-color: #F2F2F2 !important; color: #F2F2F2 !important; }
             a { color: #38bdf8 !important; }
-            ${extractedDarkRules}
           `;
           doc.head.appendChild(styleTag);
         } else {
