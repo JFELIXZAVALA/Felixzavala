@@ -287,6 +287,28 @@
         Hi, I’m Felix. I’m an Email Developer with 5 years of experience building responsive HTML emails and managing CMS platforms like WordPress and Optimizely. I help brands connect and grow online.
       </p>
 
+      <div class="stats-strip" aria-label="Key career highlights">
+        <div class="stat-item">
+          <span class="stat-number">5 Years</span>
+          <span class="stat-label">Email &amp; Web Dev Experience</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">40+</span>
+          <span class="stat-label">Email Clients QA Tested</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">Litmus / EoA</span>
+          <span class="stat-label">Pre-Send Verification</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">CAN-SPAM</span>
+          <span class="stat-label">Compliance &amp; Accessibility</span>
+        </div>
+      </div>
+
+      <p class="hero-cta-line">
+        Currently open to full-time and contract roles &mdash; <a href="mailto:Jfelixzavala10@gmail.com">let&rsquo;s connect</a>.
+      </p>
     </header>
 
     <!-- Technical Skills & Core Stack -->
@@ -714,25 +736,41 @@
           let extractedDarkRules = "";
           Array.from(doc.styleSheets).forEach(sheet => {
             try {
-              Array.from(sheet.cssRules || []).forEach(rule => {
-                if (rule.media && rule.media.mediaText.includes("prefers-color-scheme: dark")) {
+              const rules = sheet.cssRules || [];
+              Array.from(rules).forEach(rule => {
+                if (rule.media && rule.media.mediaText && rule.media.mediaText.toLowerCase().includes("dark")) {
                   Array.from(rule.cssRules || []).forEach(innerRule => {
                     extractedDarkRules += innerRule.cssText + "\n";
                   });
                 }
               });
-            } catch (e) { /* Ignore cross-origin stylesheet restrictions */ }
+            } catch (e) {
+              // Skip external stylesheets like Google Fonts
+            }
           });
 
           const styleTag = doc.createElement("style");
           styleTag.id = "portfolio-dark-mode-sim";
-          styleTag.textContent = extractedDarkRules;
+          styleTag.textContent = extractedDarkRules.trim()
+            ? extractedDarkRules
+            : `
+              html, body, .dm-wrapper { background-color: #121212 !important; }
+              .dm-bg-white { background-color: #1A1A1A !important; }
+              .dm-bg-surface { background-color: #141619 !important; }
+              .dm-bg-card { background-color: #1F2329 !important; border-color: #2F3540 !important; border-left-color: #F2F2F2 !important; }
+              .dm-border-sub { border-color: #333333 !important; }
+              .dm-text-dark { color: #F2F2F2 !important; }
+              .dm-text-body { color: #CCCCCC !important; }
+              .dm-text-muted { color: #9CA3AF !important; }
+              .dm-btn-dark { background-color: #F3F4F6 !important; color: #111827 !important; }
+              .dm-btn-outline { background-color: transparent !important; border-color: #F2F2F2 !important; color: #F2F2F2 !important; }
+            `;
           doc.head.appendChild(styleTag);
         } else {
           doc.documentElement.style.colorScheme = "light";
         }
       } catch (err) {
-        console.warn("Dark mode preview requires same-origin iframe loading.", err);
+        console.warn("Dark mode preview blocked (likely file:// or cross-origin). Serve via Live Server or GitHub Pages.", err);
       }
     }
 
