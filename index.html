@@ -149,44 +149,6 @@
       color: var(--text-primary, #e5e7eb);
       font-weight: 500;
     }
-
-    /* Quick Stats Strip */
-    .stats-strip {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 28px;
-      margin-top: 22px;
-      padding: 16px 22px;
-      background: var(--bg-card, #1c1f24);
-      border: 1px solid var(--border-subtle, #2f3540);
-      border-radius: 10px;
-      max-width: 920px;
-    }
-    .stat-item {
-      display: flex;
-      flex-direction: column;
-    }
-    .stat-number {
-      font-size: 20px;
-      font-weight: 700;
-      color: var(--text-primary, #ffffff);
-      line-height: 1.2;
-    }
-    .stat-label {
-      font-size: 12px;
-      color: var(--text-muted, #9ca3af);
-      margin-top: 2px;
-    }
-    .hero-cta-line {
-      margin-top: 14px;
-      font-size: 14px;
-      color: var(--text-muted, #9ca3af);
-    }
-    .hero-cta-line a {
-      color: #ff6e40;
-      font-weight: 600;
-      text-decoration: underline;
-    }
   </style>
 </head>
 
@@ -285,29 +247,6 @@
       <div class="redorange" style="margin-bottom:20px;"></div>
       <p class="t18" style="max-width:920px;">
         Hi, I’m Felix. I’m an Email Developer with 5 years of experience building responsive HTML emails and managing CMS platforms like WordPress and Optimizely. I help brands connect and grow online.
-      </p>
-
-      <div class="stats-strip" aria-label="Key career highlights">
-        <div class="stat-item">
-          <span class="stat-number">5 Years</span>
-          <span class="stat-label">Email &amp; Web Dev Experience</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-number">40+</span>
-          <span class="stat-label">Email Clients QA Tested</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-number">Litmus / EoA</span>
-          <span class="stat-label">Pre-Send Verification</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-number">CAN-SPAM</span>
-          <span class="stat-label">Compliance &amp; Accessibility</span>
-        </div>
-      </div>
-
-      <p class="hero-cta-line">
-        Currently open to full-time and contract roles &mdash; <a href="mailto:Jfelixzavala10@gmail.com">let&rsquo;s connect</a>.
       </p>
     </header>
 
@@ -745,26 +684,27 @@
                 }
               });
             } catch (e) {
-              // Skip external stylesheets like Google Fonts
+              // Skip cross-origin stylesheets like Google Fonts
             }
           });
 
           const styleTag = doc.createElement("style");
           styleTag.id = "portfolio-dark-mode-sim";
-          styleTag.textContent = extractedDarkRules.trim()
-            ? extractedDarkRules
-            : `
-              html, body, .dm-wrapper { background-color: #121212 !important; }
-              .dm-bg-white { background-color: #1A1A1A !important; }
-              .dm-bg-surface { background-color: #141619 !important; }
-              .dm-bg-card { background-color: #1F2329 !important; border-color: #2F3540 !important; border-left-color: #F2F2F2 !important; }
-              .dm-border-sub { border-color: #333333 !important; }
-              .dm-text-dark { color: #F2F2F2 !important; }
-              .dm-text-body { color: #CCCCCC !important; }
-              .dm-text-muted { color: #9CA3AF !important; }
-              .dm-btn-dark { background-color: #F3F4F6 !important; color: #111827 !important; }
-              .dm-btn-outline { background-color: transparent !important; border-color: #F2F2F2 !important; color: #F2F2F2 !important; }
-            `;
+          styleTag.textContent = `
+            html, body { background-color: #121212 !important; color: #F2F2F2 !important; }
+            .dm-wrapper { background-color: #121212 !important; }
+            .dm-bg-white { background-color: #1A1A1A !important; }
+            .dm-bg-surface { background-color: #141619 !important; }
+            .dm-bg-card { background-color: #1F2329 !important; border-color: #2F3540 !important; border-left-color: #F2F2F2 !important; }
+            .dm-border-sub { border-color: #333333 !important; }
+            .dm-text-dark, h1, h2, h3, h4 { color: #F2F2F2 !important; }
+            .dm-text-body, p, li, span { color: #D1D5DB !important; }
+            .dm-text-muted { color: #9CA3AF !important; }
+            .dm-btn-dark { background-color: #F3F4F6 !important; color: #111827 !important; }
+            .dm-btn-outline { background-color: transparent !important; border-color: #F2F2F2 !important; color: #F2F2F2 !important; }
+            a { color: #38bdf8 !important; }
+            ${extractedDarkRules}
+          `;
           doc.head.appendChild(styleTag);
         } else {
           doc.documentElement.style.colorScheme = "light";
