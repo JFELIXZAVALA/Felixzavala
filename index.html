@@ -715,6 +715,14 @@
           doc.head.appendChild(styleTag);
         } else {
           doc.documentElement.style.colorScheme = "light";
+
+          // Force light mode even if the visitor's OS/browser prefers dark mode
+          const lightTag = doc.createElement("style");
+          lightTag.id = "portfolio-dark-mode-sim";
+          lightTag.textContent = `
+            :root, html, body { color-scheme: light !important; }
+          `;
+          doc.head.appendChild(lightTag);
         }
       } catch (err) {
         console.warn("Dark mode preview blocked (likely file:// or cross-origin). Serve via Live Server or GitHub Pages.", err);
