@@ -2,7 +2,7 @@
 <html lang="en" style="scroll-behavior: smooth;">
 <head>
   <title>Felix Zavala | Email Developer & Digital Marketer</title>
-  <meta name="description" content="Portfolio of Felix Zavala, Email Developer and Digital Marketer with 4+ years of experience crafting responsive HTML emails, managing WordPress and Optimizely sites, and executing Litmus and Email on Acid QA testing.">
+  <meta name="description" content="Portfolio of Felix Zavala, Email Developer and Digital Marketer with 5 years of experience crafting responsive HTML emails, managing WordPress and Optimizely sites, and executing Litmus and Email on Acid QA testing.">
   <link rel="icon" type="image/x-icon" href="https://felixzavala.com/img/26527638-1a36-4768-9522-af91c66c2818.ico">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -451,6 +451,7 @@
 
   <script>
     const REPO_BASE = "https://github.com/JFELIXZAVALA/YOUR_REPO_NAME/blob/main/";
+    const PREVIEW_CACHE_BUSTER = "?v=2";
 
     const emailProjects = [
       {
@@ -487,6 +488,7 @@
         thumb: "https://felixzavala.com/img/NeoTechEmailPreview400x460.jpg",
         tags: ["Modular Layout", "HubSpot Ready", "Cross-Client QA"],
         hasDarkMode: true,
+        versioned: true,
         lazy: false
       },
       {
@@ -505,6 +507,7 @@
         thumb: "https://felixzavala.com/img/Gamestore_preview400x460.jpg",
         tags: ["Multi-Column", "Responsive Stack", "Mailchimp Ready"],
         hasDarkMode: false,
+        versioned: true,
         lazy: true
       },
       {
@@ -521,16 +524,17 @@
         subtitle: "Minimalist Business Update",
         file: "emailtemplate1.html",
         thumb: "https://felixzavala.com/img/modernsimplethumb400x460.jpg",
-        tags: ["Clean Typography", "SFMC Ready", "Lightweight Code"],
+        tags: ["Dark Mode", "Pardot / HML", "SFMC Ready"],
         hasDarkMode: true,
+        versioned: true,
         lazy: true
       }
     ];
 
     let isEmailDarkMode = false;
 
-    document.getElementById("emailGrid").innerHTML = emailProjects.map((p, idx) => {
-      const liveUrl = `https://felixzavala.com/${p.file}`;
+    document.getElementById("emailGrid").innerHTML = emailProjects.map((p) => {
+      const liveUrl = `https://felixzavala.com/${p.file}${p.versioned ? PREVIEW_CACHE_BUSTER : ""}`;
       const modalTitle = `${p.title} — ${p.subtitle}`;
       const lazyAttr = p.lazy ? ' loading="lazy"' : '';
       const tagsHtml = p.tags.map(t => `<span class="tech-tag">${t}</span>`).join("");
