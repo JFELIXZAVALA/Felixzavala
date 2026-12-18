@@ -7,8 +7,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=yes">
     <meta name="format-detection" content="telephone=no, date=no, address=no, email=no, url=no">
     <meta name="x-apple-disable-message-reformatting">
-    <meta name="color-scheme" content="light">
-    <meta name="supported-color-schemes" content="light">
+    <meta name="color-scheme" content="light dark">
+    <meta name="supported-color-schemes" content="light dark">
 
     <title>Echno — Wealth Management Platform</title>
 
@@ -19,11 +19,12 @@
     <link href="https://fonts.googleapis.com/css2?family=Questrial&display=swap" rel="stylesheet">
     <!--<![endif]-->
 
-    <!-- Base & Reset Styles -->
+    <!-- Base, Reset & Dark Mode Styles -->
     <style>
+        :root { color-scheme: light dark; supported-color-schemes: light dark; }
         html * { box-sizing: border-box; }
         *, *::before, *::after { box-sizing: inherit; }
-        html, body { height: 100%; margin: 0 auto; padding: 0; width: 100%; min-width: 100%; font-family: 'Questrial', Arial, sans-serif; background-color: #F2F4F7; }
+        html, body { height: 100%; margin: 0 auto !important; padding: 0 !important; width: 100% !important; font-family: 'Questrial', Arial, sans-serif; background-color: #F2F4F7; }
         body, table, td, th, a { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-family: 'Questrial', Arial, sans-serif; }
         td { font-weight: normal; padding: 0; }
         p, h1, h2, h3 { margin: 0; padding: 0; }
@@ -39,16 +40,21 @@
         .hover-btn-dark:hover { background-color: #2B3440 !important; }
         .hover-btn-outline:hover { background-color: #000000 !important; color: #FFFFFF !important; }
         .hover-nav:hover { opacity: 0.75 !important; }
-    </style>
 
-    <!-- Gmail Specific -->
-    <style type="text/css" data-embed="">
-        @media only screen and (max-width: 640px) {
-            #gbt_container { transform: none !important; }
-            #gbt_innerContainer { margin: 0 auto !important; }
-            u + #body { width: 100vw !important; max-width: 100% !important; }
+        @media (prefers-color-scheme: dark) {
+            body, .dm-wrapper { background-color: #121417 !important; }
+            .dm-bg-white { background-color: #1A1D21 !important; }
+            .dm-bg-surface { background-color: #141619 !important; }
+            .dm-bg-card { background-color: #1F2329 !important; border-color: #2F3540 !important; border-left-color: #F2F2F2 !important; }
+            .dm-border-sub { border-color: #2F3540 !important; }
+            .dm-text-dark { color: #F3F4F6 !important; }
+            .dm-text-body { color: #D1D5DB !important; }
+            .dm-text-muted { color: #9CA3AF !important; }
+            .dm-btn-dark { background-color: #F3F4F6 !important; color: #111827 !important; }
+            .dm-btn-outline { background-color: transparent !important; border-color: #F3F4F6 !important; color: #F3F4F6 !important; }
+            .dm-btn-outline:hover { background-color: #F3F4F6 !important; color: #111827 !important; }
+            .dm-icon-box { background-color: #E5E7EB !important; border-radius: 6px !important; padding: 4px !important; }
         }
-        .gmailFix { display: none; display: none !important; }
     </style>
 
     <!-- Outlook Specific -->
@@ -64,13 +70,15 @@
         </o:OfficeDocumentSettings>
     </xml><![endif]-->
 
-    <!-- Mobile Styling (Aligned to 640px Container) -->
+    <!-- Mobile Styling (600px) -->
     <style>
-        @media only screen and (max-width: 640px) {
+        @media only screen and (max-width: 600px) {
             .m--hide { display: none !important; line-height: 0px !important; }
             .m--stack { width: 100% !important; display: block !important; min-width: 0px !important; max-width: 100% !important; }
             .m-width--100p { width: 100% !important; max-width: 100% !important; }
             .m-pad-lr--20 { padding-left: 20px !important; padding-right: 20px !important; }
+            .m-pad-l--0 { padding-left: 0px !important; }
+            .m-pad-r--0 { padding-right: 0px !important; }
             .m-pad-t--5 { padding-top: 5px !important; }
             .m-pad-t--15 { padding-top: 15px !important; }
             .m-pad-t--20 { padding-top: 20px !important; }
@@ -97,26 +105,26 @@
     <div role="article" aria-roledescription="email" aria-label="Echno Demo Follow-Up" lang="en" style="font-size: 1rem;">
 
         <!-- START: Email Wrapper -->
-        <table width="100%" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%; margin: 0 auto; background-color: #F2F4F7;">
+        <table class="dm-wrapper" width="100%" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 100%; margin: 0 auto; background-color: #F2F4F7;">
             <tr>
                 <td width="100%" align="center" style="padding: 20px 10px 30px 10px;">
 
                     <!-- START: Email Container (640px) -->
-                    <table class="m-width--100p" width="640" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 640px; max-width: 640px; margin: 0 auto; background-color: #FFFFFF; border: 1px solid #DCDFE4;">
+                    <table class="m-width--100p dm-bg-white dm-border-sub" width="640" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width: 640px; max-width: 640px; margin: 0 auto; background-color: #FFFFFF; border: 1px solid #DCDFE4;">
 
                         <!-- START: Top Bar (View Online) -->
                         <tr>
-                            <td pardot-region="preheader_content00" class="m-pad-lr--20" style="padding: 12px 24px; border-bottom: 1px solid #E5E7EB; background-color: #FFFFFF;">
+                            <td pardot-region="preheader_content00" class="m-pad-lr--20 dm-bg-white dm-border-sub" style="padding: 12px 24px; border-bottom: 1px solid #E5E7EB; background-color: #FFFFFF;">
                                 <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
                                     <tr>
                                         <td class="m--stack m-textAlign--center" width="50%" align="left" valign="middle" style="width: 50%;">
-                                            <p class="m-textAlign--center" style="font-family: 'Questrial', Arial, sans-serif; font-size: 11px; color: #6B7280; line-height: 1.4; text-align: left;">
+                                            <p class="m-textAlign--center dm-text-muted" style="font-family: 'Questrial', Arial, sans-serif; font-size: 11px; color: #6B7280; line-height: 1.4; text-align: left;">
                                                 Wealth Management Platform
                                             </p>
                                         </td>
                                         <td class="m--stack m-textAlign--center m-pad-t--5" width="50%" align="right" valign="middle" style="width: 50%;">
-                                            <p class="m-textAlign--center" style="font-family: 'Questrial', Arial, sans-serif; font-size: 11px; color: #6B7280; line-height: 1.4; text-align: right;">
-                                                Email not displaying correctly? <a href="{{View_Online}}" target="_blank" style="color: #111827; text-decoration: underline;">View it in your browser</a>.
+                                            <p class="m-textAlign--center dm-text-muted" style="font-family: 'Questrial', Arial, sans-serif; font-size: 11px; color: #6B7280; line-height: 1.4; text-align: right;">
+                                                Email not displaying correctly? <a class="dm-text-dark" href="{{View_Online}}" target="_blank" style="color: #111827; text-decoration: underline;">View it in your browser</a>.
                                             </p>
                                         </td>
                                     </tr>
@@ -127,7 +135,7 @@
 
                         <!-- START: Header Logo -->
                         <tr>
-                            <td pardot-region="headerlogo_content" align="center" style="padding: 28px 20px 24px 20px; background-color: #FFFFFF;">
+                            <td pardot-region="headerlogo_content" class="dm-bg-white" align="center" style="padding: 28px 20px 24px 20px; background-color: #FFFFFF;">
                                 <a href="#" target="_blank" name="Header_LogoName_image" alias="Header_LogoName_image">
                                     <img src="https://felixzavala.com/img/EchnoLogo.jpg" width="150" alt="Echno" style="display: block; margin: 0 auto; width: 150px; max-width: 150px; height: auto; border: 0;">
                                 </a>
@@ -162,11 +170,11 @@
 
                         <!-- START: Post-Demo Intro Copy & Primary CTA -->
                         <tr>
-                            <td pardot-removable="region01_content" pardot-region="region01_content" class="m-pad-lr--20" style="padding: 40px 40px 52px 40px; background-color: #FFFFFF;">
-                                <p class="m-textAlign--center" style="font-family: 'Questrial', Arial, sans-serif; font-size: 16px; color: #303030; line-height: 1.55; text-align: left;">
+                            <td pardot-removable="region01_content" pardot-region="region01_content" class="m-pad-lr--20 dm-bg-white" style="padding: 40px 40px 52px 40px; background-color: #FFFFFF;">
+                                <p class="m-textAlign--center dm-text-body" style="font-family: 'Questrial', Arial, sans-serif; font-size: 16px; color: #303030; line-height: 1.55; text-align: left;">
                                     Thank you for attending our demo session. We trust that the walkthrough showed how Echno streamlines advisor workflows, elevates client satisfaction, and drives sustainable firm growth.
                                 </p>
-                                <p class="m-textAlign--center" style="margin-top: 16px; font-family: 'Questrial', Arial, sans-serif; font-size: 16px; color: #303030; line-height: 1.55; text-align: left;">
+                                <p class="m-textAlign--center dm-text-body" style="margin-top: 16px; font-family: 'Questrial', Arial, sans-serif; font-size: 16px; color: #303030; line-height: 1.55; text-align: left;">
                                     Below is a quick recap of our core capabilities and integrations designed for modern wealth management teams. If you have questions or want to schedule a tailored follow-up, our team is ready to help.
                                 </p>
 
@@ -184,7 +192,7 @@
                                                         </v:roundrect>
                                                         <![endif]-->
                                                         <!--[if !mso]><!-->
-                                                        <a class="hover-btn-dark" href="#" target="_blank" style="background-color: #000000; border-radius: 4px; color: #FFFFFF; display: inline-block; font-family: 'Questrial', Arial, sans-serif; font-size: 14px; letter-spacing: 0.6px; line-height: 46px; text-align: center; text-decoration: none; width: 220px; -webkit-text-size-adjust: none;">
+                                                        <a class="hover-btn-dark dm-btn-dark" href="#" target="_blank" style="background-color: #000000; border-radius: 4px; color: #FFFFFF; display: inline-block; font-family: 'Questrial', Arial, sans-serif; font-size: 14px; letter-spacing: 0.6px; line-height: 46px; text-align: center; text-decoration: none; width: 220px; -webkit-text-size-adjust: none;">
                                                             Schedule a Follow-Up
                                                         </a>
                                                         <!--<![endif]-->
@@ -200,11 +208,14 @@
 
                         <!-- START: Feature List Section Header -->
                         <tr>
-                            <td pardot-removable="listheader_content" pardot-region="text" pardot-region-type="basic" class="m-pad-lr--20" style="padding: 40px 40px 24px 40px; background-color: #F7F7F7;">
-                                <h1 class="m-h1 m-textAlign--center" style="font-family: 'Questrial', Arial, sans-serif; font-size: 30px; font-weight: 400; color: #000000; line-height: 1.2; text-align: left;">
+                            <td pardot-removable="listheader_content" pardot-region="text" pardot-region-type="basic" class="m-pad-lr--20 dm-bg-surface" style="padding: 40px 40px 24px 40px; background-color: #F7F7F7;">
+                                <p class="m-textAlign--center dm-text-muted" style="font-family: 'Questrial', Arial, sans-serif; font-size: 11px; font-weight: 700; color: #6B7280; letter-spacing: 1.8px; text-transform: uppercase; text-align: left; margin-bottom: 8px;">
+                                    PLATFORM OVERVIEW
+                                </p>
+                                <h1 class="m-h1 m-textAlign--center dm-text-dark" style="font-family: 'Questrial', Arial, sans-serif; font-size: 30px; font-weight: 400; color: #000000; line-height: 1.2; text-align: left;">
                                     Built for Client-Centric Advisors
                                 </h1>
-                                <p class="m-textAlign--center" style="margin-top: 14px; font-family: 'Questrial', Arial, sans-serif; font-size: 16px; color: #303030; line-height: 1.5; text-align: left;">
+                                <p class="m-textAlign--center dm-text-body" style="margin-top: 14px; font-family: 'Questrial', Arial, sans-serif; font-size: 16px; color: #303030; line-height: 1.5; text-align: left;">
                                     Our comprehensive wealth management platform brings portfolio tools, client portals, and custodial integrations together in one unified workspace.
                                 </p>
                             </td>
@@ -213,21 +224,20 @@
 
                         <!-- START: Feature Card 1 -->
                         <tr>
-                            <td class="m-pad-lr--20" style="padding: 0 40px 14px 40px; background-color: #F7F7F7;">
-                                <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background-color: #FFFFFF; border: 1px solid #EAECEF; border-radius: 6px;">
+                            <td class="m-pad-lr--20 dm-bg-surface" style="padding: 0 40px 14px 40px; background-color: #F7F7F7;">
+                                <table class="dm-bg-card" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background-color: #FFFFFF; border: 1px solid #EAECEF; border-left: 3px solid #000000; border-radius: 6px;">
                                     <tr>
                                         <td pardot-removable="list_content_1" pardot-region="text" style="padding: 18px 20px;">
                                             <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
                                                 <tr>
                                                     <td class="m--stack" width="64" align="center" valign="middle" style="width: 64px;">
-                                                        <img src="https://felixzavala.com/img/data-driven.png" width="44" alt="Advisor Dashboard Icon" style="display: block; margin: 0 auto; width: 44px; max-width: 44px; height: auto; border: 0;">
+                                                        <img class="dm-icon-box" src="https://felixzavala.com/img/data-driven.png" width="44" height="44" alt="Advisor Dashboard Icon" style="display: block; margin: 0 auto; width: 44px; height: 44px; max-width: 44px; border: 0;">
                                                     </td>
-                                                    <td class="m--hide" width="16" style="width: 16px;">&nbsp;</td>
-                                                    <td class="m--stack m-pad-t--15 m-textAlign--center" align="left" valign="middle">
-                                                        <h3 class="m-textAlign--center" style="color: #000000; font-family: 'Questrial', Arial, sans-serif; font-size: 17px; font-weight: 400; line-height: 1.3; text-align: left;">
+                                                    <td class="m--stack m-pad-t--15 m-pad-l--0 m-textAlign--center" align="left" valign="middle" style="padding-left: 16px;">
+                                                        <h3 class="m-textAlign--center dm-text-dark" style="color: #000000; font-family: 'Questrial', Arial, sans-serif; font-size: 17px; font-weight: 400; line-height: 1.3; text-align: left;">
                                                             Advisor Dashboard
                                                         </h3>
-                                                        <p class="m-textAlign--center" style="margin-top: 5px; color: #4B5563; font-family: 'Questrial', Arial, sans-serif; font-size: 14px; line-height: 1.5; text-align: left;">
+                                                        <p class="m-textAlign--center dm-text-body" style="margin-top: 5px; color: #4B5563; font-family: 'Questrial', Arial, sans-serif; font-size: 14px; line-height: 1.5; text-align: left;">
                                                             Monitor household allocations, track client tasks, and surface real-time portfolio insights from a single command center.
                                                         </p>
                                                     </td>
@@ -242,21 +252,20 @@
 
                         <!-- START: Feature Card 2 -->
                         <tr>
-                            <td class="m-pad-lr--20" style="padding: 0 40px 14px 40px; background-color: #F7F7F7;">
-                                <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background-color: #FFFFFF; border: 1px solid #EAECEF; border-radius: 6px;">
+                            <td class="m-pad-lr--20 dm-bg-surface" style="padding: 0 40px 14px 40px; background-color: #F7F7F7;">
+                                <table class="dm-bg-card" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background-color: #FFFFFF; border: 1px solid #EAECEF; border-left: 3px solid #000000; border-radius: 6px;">
                                     <tr>
                                         <td pardot-removable="list_content_2" pardot-region="text" style="padding: 18px 20px;">
                                             <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
                                                 <tr>
                                                     <td class="m--stack" width="64" align="center" valign="middle" style="width: 64px;">
-                                                        <img src="https://felixzavala.com/img/identity.png" width="44" alt="Client Portal Icon" style="display: block; margin: 0 auto; width: 44px; max-width: 44px; height: auto; border: 0;">
+                                                        <img class="dm-icon-box" src="https://felixzavala.com/img/identity.png" width="44" height="44" alt="Client Portal Icon" style="display: block; margin: 0 auto; width: 44px; height: 44px; max-width: 44px; border: 0;">
                                                     </td>
-                                                    <td class="m--hide" width="16" style="width: 16px;">&nbsp;</td>
-                                                    <td class="m--stack m-pad-t--15 m-textAlign--center" align="left" valign="middle">
-                                                        <h3 class="m-textAlign--center" style="color: #000000; font-family: 'Questrial', Arial, sans-serif; font-size: 17px; font-weight: 400; line-height: 1.3; text-align: left;">
+                                                    <td class="m--stack m-pad-t--15 m-pad-l--0 m-textAlign--center" align="left" valign="middle" style="padding-left: 16px;">
+                                                        <h3 class="m-textAlign--center dm-text-dark" style="color: #000000; font-family: 'Questrial', Arial, sans-serif; font-size: 17px; font-weight: 400; line-height: 1.3; text-align: left;">
                                                             Client Portal
                                                         </h3>
-                                                        <p class="m-textAlign--center" style="margin-top: 5px; color: #4B5563; font-family: 'Questrial', Arial, sans-serif; font-size: 14px; line-height: 1.5; text-align: left;">
+                                                        <p class="m-textAlign--center dm-text-body" style="margin-top: 5px; color: #4B5563; font-family: 'Questrial', Arial, sans-serif; font-size: 14px; line-height: 1.5; text-align: left;">
                                                             Deliver a modern, branded client experience through a customizable web portal and mobile app.
                                                         </p>
                                                     </td>
@@ -271,21 +280,20 @@
 
                         <!-- START: Feature Card 3 -->
                         <tr>
-                            <td class="m-pad-lr--20" style="padding: 0 40px 14px 40px; background-color: #F7F7F7;">
-                                <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background-color: #FFFFFF; border: 1px solid #EAECEF; border-radius: 6px;">
+                            <td class="m-pad-lr--20 dm-bg-surface" style="padding: 0 40px 14px 40px; background-color: #F7F7F7;">
+                                <table class="dm-bg-card" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background-color: #FFFFFF; border: 1px solid #EAECEF; border-left: 3px solid #000000; border-radius: 6px;">
                                     <tr>
                                         <td pardot-removable="list_content_3" pardot-region="text" style="padding: 18px 20px;">
                                             <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
                                                 <tr>
                                                     <td class="m--stack" width="64" align="center" valign="middle" style="width: 64px;">
-                                                        <img src="https://felixzavala.com/img/digital-access.png" width="44" alt="Mobile App Icon" style="display: block; margin: 0 auto; width: 44px; max-width: 44px; height: auto; border: 0;">
+                                                        <img class="dm-icon-box" src="https://felixzavala.com/img/digital-access.png" width="44" height="44" alt="Mobile App Icon" style="display: block; margin: 0 auto; width: 44px; height: 44px; max-width: 44px; border: 0;">
                                                     </td>
-                                                    <td class="m--hide" width="16" style="width: 16px;">&nbsp;</td>
-                                                    <td class="m--stack m-pad-t--15 m-textAlign--center" align="left" valign="middle">
-                                                        <h3 class="m-textAlign--center" style="color: #000000; font-family: 'Questrial', Arial, sans-serif; font-size: 17px; font-weight: 400; line-height: 1.3; text-align: left;">
+                                                    <td class="m--stack m-pad-t--15 m-pad-l--0 m-textAlign--center" align="left" valign="middle" style="padding-left: 16px;">
+                                                        <h3 class="m-textAlign--center dm-text-dark" style="color: #000000; font-family: 'Questrial', Arial, sans-serif; font-size: 17px; font-weight: 400; line-height: 1.3; text-align: left;">
                                                             Mobile App &amp; Rebalancing
                                                         </h3>
-                                                        <p class="m-textAlign--center" style="margin-top: 5px; color: #4B5563; font-family: 'Questrial', Arial, sans-serif; font-size: 14px; line-height: 1.5; text-align: left;">
+                                                        <p class="m-textAlign--center dm-text-body" style="margin-top: 5px; color: #4B5563; font-family: 'Questrial', Arial, sans-serif; font-size: 14px; line-height: 1.5; text-align: left;">
                                                             Benefit from performance reporting, automated trading &amp; rebalancing, billing, and encrypted document vaults.
                                                         </p>
                                                     </td>
@@ -300,21 +308,20 @@
 
                         <!-- START: Feature Card 4 -->
                         <tr>
-                            <td class="m-pad-lr--20" style="padding: 0 40px 14px 40px; background-color: #F7F7F7;">
-                                <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background-color: #FFFFFF; border: 1px solid #EAECEF; border-radius: 6px;">
+                            <td class="m-pad-lr--20 dm-bg-surface" style="padding: 0 40px 14px 40px; background-color: #F7F7F7;">
+                                <table class="dm-bg-card" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background-color: #FFFFFF; border: 1px solid #EAECEF; border-left: 3px solid #000000; border-radius: 6px;">
                                     <tr>
                                         <td pardot-removable="list_content_4" pardot-region="text" style="padding: 18px 20px;">
                                             <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
                                                 <tr>
                                                     <td class="m--stack" width="64" align="center" valign="middle" style="width: 64px;">
-                                                        <img src="https://felixzavala.com/img/smart-energy.png" width="44" alt="Innovative Integrations Icon" style="display: block; margin: 0 auto; width: 44px; max-width: 44px; height: auto; border: 0;">
+                                                        <img class="dm-icon-box" src="https://felixzavala.com/img/smart-energy.png" width="44" height="44" alt="Innovative Integrations Icon" style="display: block; margin: 0 auto; width: 44px; height: 44px; max-width: 44px; border: 0;">
                                                     </td>
-                                                    <td class="m--hide" width="16" style="width: 16px;">&nbsp;</td>
-                                                    <td class="m--stack m-pad-t--15 m-textAlign--center" align="left" valign="middle">
-                                                        <h3 class="m-textAlign--center" style="color: #000000; font-family: 'Questrial', Arial, sans-serif; font-size: 17px; font-weight: 400; line-height: 1.3; text-align: left;">
+                                                    <td class="m--stack m-pad-t--15 m-pad-l--0 m-textAlign--center" align="left" valign="middle" style="padding-left: 16px;">
+                                                        <h3 class="m-textAlign--center dm-text-dark" style="color: #000000; font-family: 'Questrial', Arial, sans-serif; font-size: 17px; font-weight: 400; line-height: 1.3; text-align: left;">
                                                             Innovative Integrations
                                                         </h3>
-                                                        <p class="m-textAlign--center" style="margin-top: 5px; color: #4B5563; font-family: 'Questrial', Arial, sans-serif; font-size: 14px; line-height: 1.5; text-align: left;">
+                                                        <p class="m-textAlign--center dm-text-body" style="margin-top: 5px; color: #4B5563; font-family: 'Questrial', Arial, sans-serif; font-size: 14px; line-height: 1.5; text-align: left;">
                                                             Connect effortlessly with leading wealth-tech vendors across CRM, financial planning, and risk management.
                                                         </p>
                                                     </td>
@@ -329,21 +336,20 @@
 
                         <!-- START: Feature Card 5 -->
                         <tr>
-                            <td class="m-pad-lr--20" style="padding: 0 40px 44px 40px; background-color: #F7F7F7;">
-                                <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background-color: #FFFFFF; border: 1px solid #EAECEF; border-radius: 6px;">
+                            <td class="m-pad-lr--20 dm-bg-surface" style="padding: 0 40px 44px 40px; background-color: #F7F7F7;">
+                                <table class="dm-bg-card" width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background-color: #FFFFFF; border: 1px solid #EAECEF; border-left: 3px solid #000000; border-radius: 6px;">
                                     <tr>
                                         <td pardot-removable="list_content_5" pardot-region="text" style="padding: 18px 20px;">
                                             <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
                                                 <tr>
                                                     <td class="m--stack" width="64" align="center" valign="middle" style="width: 64px;">
-                                                        <img src="https://felixzavala.com/img/infrastructure.png" width="44" alt="Secure Data Connection Icon" style="display: block; margin: 0 auto; width: 44px; max-width: 44px; height: auto; border: 0;">
+                                                        <img class="dm-icon-box" src="https://felixzavala.com/img/infrastructure.png" width="44" height="44" alt="Secure Data Connection Icon" style="display: block; margin: 0 auto; width: 44px; height: 44px; max-width: 44px; border: 0;">
                                                     </td>
-                                                    <td class="m--hide" width="16" style="width: 16px;">&nbsp;</td>
-                                                    <td class="m--stack m-pad-t--15 m-textAlign--center" align="left" valign="middle">
-                                                        <h3 class="m-textAlign--center" style="color: #000000; font-family: 'Questrial', Arial, sans-serif; font-size: 17px; font-weight: 400; line-height: 1.3; text-align: left;">
+                                                    <td class="m--stack m-pad-t--15 m-pad-l--0 m-textAlign--center" align="left" valign="middle" style="padding-left: 16px;">
+                                                        <h3 class="m-textAlign--center dm-text-dark" style="color: #000000; font-family: 'Questrial', Arial, sans-serif; font-size: 17px; font-weight: 400; line-height: 1.3; text-align: left;">
                                                             Secure Data Connection
                                                         </h3>
-                                                        <p class="m-textAlign--center" style="margin-top: 5px; color: #4B5563; font-family: 'Questrial', Arial, sans-serif; font-size: 14px; line-height: 1.5; text-align: left;">
+                                                        <p class="m-textAlign--center dm-text-body" style="margin-top: 5px; color: #4B5563; font-family: 'Questrial', Arial, sans-serif; font-size: 14px; line-height: 1.5; text-align: left;">
                                                             Access direct custodial feeds and institution-grade data pipelines with leading financial institutions.
                                                         </p>
                                                     </td>
@@ -358,7 +364,7 @@
 
                         <!-- START: Strategic Insights S-Curve (Image Right / Text Left on Desktop, Image Top on Mobile) -->
                         <tr>
-                            <td pardot-removable="Scurve2" pardot-region="text" class="m-pad-lr--20" style="padding: 52px 40px 56px 40px; background-color: #FFFFFF; direction: rtl;">
+                            <td pardot-removable="Scurve2" pardot-region="text" class="m-pad-lr--20 dm-bg-white" style="padding: 52px 40px 56px 40px; background-color: #FFFFFF; direction: rtl;">
                                 <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
                                     <tr>
                                         <!-- Image Column -->
@@ -367,14 +373,12 @@
                                                 <img class="m-width--100p" src="https://felixzavala.com/img/Default_resource_hub_dashboard_with_blue_colors_0.jpg" width="240" alt="Echno Financial Advisor Resource Hub" style="display: block; margin: 0 auto; width: 240px; max-width: 100%; height: auto; border-radius: 6px; border: 0;">
                                             </a>
                                         </td>
-                                        <!-- Spacer -->
-                                        <td class="m--hide" width="28" style="width: 28px;">&nbsp;</td>
-                                        <!-- Text Column -->
-                                        <td class="m--stack m-pad-t--20 m-textAlign--center" width="290" align="left" valign="middle" dir="ltr" style="width: 290px; direction: ltr;">
-                                            <h2 class="m-textAlign--center" style="font-family: 'Questrial', Arial, sans-serif; font-size: 28px; font-weight: 400; color: #000000; line-height: 1.2; text-align: left;">
+                                        <!-- Text Column (Outlook-safe right padding replaces m--hide spacer) -->
+                                        <td class="m--stack m-pad-t--20 m-pad-r--0 m-textAlign--center" width="318" align="left" valign="middle" dir="ltr" style="width: 318px; padding-right: 28px; direction: ltr;">
+                                            <h2 class="m-textAlign--center dm-text-dark" style="font-family: 'Questrial', Arial, sans-serif; font-size: 28px; font-weight: 400; color: #000000; line-height: 1.2; text-align: left;">
                                                 Strategic Insights
                                             </h2>
-                                            <p class="m-textAlign--center" style="margin-top: 14px; font-family: 'Questrial', Arial, sans-serif; font-size: 14px; color: #303030; line-height: 1.55; text-align: left;">
+                                            <p class="m-textAlign--center dm-text-body" style="margin-top: 14px; font-family: 'Questrial', Arial, sans-serif; font-size: 14px; color: #303030; line-height: 1.55; text-align: left;">
                                                 Explore our Financial Advisor Resource Hub to gain exclusive access to forward-thinking strategies, emerging trends, and best practices for scaling your practice.
                                             </p>
                                             <!-- Bulletproof Outline Button (Extra Vertical Breathing Room) -->
@@ -391,7 +395,7 @@
                                                                     </v:rect>
                                                                     <![endif]-->
                                                                     <!--[if !mso]><!-->
-                                                                    <a class="hover-btn-outline" href="#resources/" target="_blank" name="LearnMore_FinancialAdvisorResource_button" alias="LearnMore_FinancialAdvisorResource_button" style="background-color: #FFFFFF; border: 1px solid #000000; color: #000000; display: inline-block; font-family: 'Questrial', Arial, sans-serif; font-size: 14px; line-height: 40px; text-align: center; text-decoration: none; width: 150px; -webkit-text-size-adjust: none;">
+                                                                    <a class="hover-btn-outline dm-btn-outline" href="#resources/" target="_blank" name="LearnMore_FinancialAdvisorResource_button" alias="LearnMore_FinancialAdvisorResource_button" style="background-color: #FFFFFF; border: 1px solid #000000; color: #000000; display: inline-block; font-family: 'Questrial', Arial, sans-serif; font-size: 14px; line-height: 40px; text-align: center; text-decoration: none; width: 150px; -webkit-text-size-adjust: none;">
                                                                         Learn More
                                                                     </a>
                                                                     <!--<![endif]-->
@@ -420,7 +424,7 @@
 
                         <!-- START: Footer -->
                         <tr>
-                            <td class="m-pad-lr--20" align="center" style="padding: 32px 40px 36px 40px; background-color: #FFFFFF;">
+                            <td class="m-pad-lr--20 dm-bg-white" align="center" style="padding: 32px 40px 36px 40px; background-color: #FFFFFF;">
                                 <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
                                     <!-- Social Icons -->
                                     <tr>
@@ -429,19 +433,19 @@
                                                 <tr>
                                                     <td width="24" align="center">
                                                         <a href="https://www.facebook.com/" target="_blank" name="Footer_Facebook_image" alias="Footer_Facebook_image">
-                                                            <img src="https://felixzavala.com/assets/img/Facebook_Black.png" width="24" alt="Facebook" style="display: block; width: 24px; max-width: 24px; height: auto; border: 0;">
+                                                            <img class="dm-icon-box" src="https://felixzavala.com/assets/img/Facebook_Black.png" width="24" height="24" alt="Facebook" style="display: block; width: 24px; height: 24px; max-width: 24px; border: 0;">
                                                         </a>
                                                     </td>
                                                     <td width="24" style="width: 24px;">&nbsp;</td>
                                                     <td width="24" align="center">
                                                         <a href="https://twitter.com/" target="_blank" name="Footer_Twitter_image" alias="Footer_Twitter_image">
-                                                            <img src="https://felixzavala.com/assets/img/Twitter_Black.png" width="24" alt="X (Twitter)" style="display: block; width: 24px; max-width: 24px; height: auto; border: 0;">
+                                                            <img class="dm-icon-box" src="https://felixzavala.com/assets/img/Twitter_Black.png" width="24" height="24" alt="X (Twitter)" style="display: block; width: 24px; height: 24px; max-width: 24px; border: 0;">
                                                         </a>
                                                     </td>
                                                     <td width="24" style="width: 24px;">&nbsp;</td>
                                                     <td width="24" align="center">
                                                         <a href="https://www.youtube.com/" target="_blank" name="Footer_YouTube_image" alias="Footer_YouTube_image">
-                                                            <img src="https://felixzavala.com/assets/img/YouTube_Black.png" width="24" alt="YouTube" style="display: block; width: 24px; max-width: 24px; height: auto; border: 0;">
+                                                            <img class="dm-icon-box" src="https://felixzavala.com/assets/img/YouTube_Black.png" width="24" height="24" alt="YouTube" style="display: block; width: 24px; height: 24px; max-width: 24px; border: 0;">
                                                         </a>
                                                     </td>
                                                 </tr>
@@ -452,15 +456,15 @@
                                     <!-- Legal & Pardot Merge Tags -->
                                     <tr>
                                         <td align="left">
-                                            <p class="m-textAlign--center" style="font-family: 'Questrial', Arial, sans-serif; font-size: 11px; color: #616D77; line-height: 1.5; text-align: left;">
+                                            <p class="m-textAlign--center dm-text-muted" style="font-family: 'Questrial', Arial, sans-serif; font-size: 11px; color: #616D77; line-height: 1.5; text-align: left;">
                                                 <em>Copyright &copy; {{Current_Year}} Echno. All rights reserved.</em><br><br>
                                                 <strong>Our mailing address is:</strong><br>
                                                 {{{Organization.Address}}}
                                             </p>
-                                            <p class="m-textAlign--center" style="margin-top: 12px; font-family: 'Questrial', Arial, sans-serif; font-size: 11px; color: #616D77; line-height: 1.5; text-align: left;">
-                                                <a href="{{Unsubscribe}}" target="_blank" style="color: #303030; text-decoration: underline;">Unsubscribe from all emails</a>
+                                            <p class="m-textAlign--center dm-text-muted" style="margin-top: 12px; font-family: 'Questrial', Arial, sans-serif; font-size: 11px; color: #616D77; line-height: 1.5; text-align: left;">
+                                                <a class="dm-text-dark" href="{{Unsubscribe}}" target="_blank" style="color: #303030; text-decoration: underline;">Unsubscribe from all emails</a>
                                                 &nbsp;&nbsp;|&nbsp;&nbsp;
-                                                <a href="{{EmailPreferenceCenter}}" target="_blank" style="color: #303030; text-decoration: underline;">Update subscription preferences</a>
+                                                <a class="dm-text-dark" href="{{EmailPreferenceCenter}}" target="_blank" style="color: #303030; text-decoration: underline;">Update subscription preferences</a>
                                             </p>
                                         </td>
                                     </tr>
@@ -476,12 +480,6 @@
             </tr>
         </table>
         <!-- END: Email Wrapper -->
-
-        <!-- START: Gmail Fix -->
-        <div class="gmailFix" style="white-space: nowrap; font: 15px courier; line-height: 0;">
-            &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
-        </div>
-        <!-- END: Gmail Fix -->
 
     </div>
     <!-- END: Accessible Article -->
