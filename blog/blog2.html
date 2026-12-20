@@ -2,83 +2,85 @@
 <html lang="en" style="scroll-behavior: smooth;">
 <head>
   <title>Designing HTML Emails for Dark Mode Without Breaking Your Brand | Felix Zavala</title>
-  <link rel="icon" type="image/x-icon" href="https://felixzavala.com/img/fx_headshot_avatar.ico">
+  <meta name="description" content="Learn how to design and QA test HTML emails for dark mode without breaking your brand colors, logos, or Outlook rendering.">
+  <link rel="icon" type="image/x-icon" href="https://felixzavala.com/img/26527638-1a36-4768-9522-af91c66c2818.ico">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lobster">
-  <link rel="stylesheet" href="/css/style.css?v=3">
-  <script src="https://kit.fontawesome.com/2ad381089d.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://felixzavala.com/css/style.css?v=5">
+  <script src="https://kit.fontawesome.com/2ad381089d.js" crossorigin="anonymous" defer></script>
 </head>
 
 <body class="greyer w3-content" style="max-width:1600px">
 
-  <!-- Sidebar / Menu (Matches Main Page) -->
-  <nav class="w3-sidebar w3-collapse charcoal w3-animate-left" style="z-index:3;width:300px;" id="mySidebar">
+  <!-- Sidebar / Menu (Matches Index Page) -->
+  <nav class="w3-sidebar w3-collapse charcoal" style="z-index:3;width:300px;" id="mySidebar" aria-label="Primary Sidebar Navigation">
     <div class="w3-container w3-padding-24 w3-center">
-      <a href="javascript:void(0)" onclick="w3_close()" class="w3-hide-large w3-right w3-xlarge w3-padding w3-hover-grey" title="Close menu">
+      <button type="button" onclick="w3_close()" class="w3-hide-large w3-right w3-xlarge w3-padding w3-hover-grey" style="background:none; border:none; color:inherit; cursor:pointer;" title="Close menu" aria-label="Close navigation menu">
         <i class="fa fa-remove"></i>
-      </a>
+      </button>
 
-      <!-- Headshot -->
       <a href="https://felixzavala.com/">
-        <img src="https://felixzavala.com/img/Gemini_Generated_Image_wqzkc9wqzkc9wqzk.png" alt="Felix Zavala" style="width:140px; height:140px; object-fit:cover;" class="avatar-ring">
+        <img src="https://felixzavala.com/img/b9e281d5-6c88-4cfb-b3a9-49b1577e0cb3.webp" alt="Felix Zavala" width="140" height="140" style="width:140px; height:140px; object-fit:cover;" class="avatar-ring">
       </a>
 
-      <h1 class="name white" style="margin-top:16px; margin-bottom:2px;">Felix Zavala</h1>
+      <h1 class="name white" style="margin:16px 0 2px;">Felix Zavala</h1>
       <p class="role-subtitle">Email Developer &amp; Digital Marketer</p>
 
-      <!-- Availability Badge -->
       <div class="status-badge">
         <span class="status-dot"></span> Available for Hire
       </div>
 
-      <!-- Social Icons -->
       <div class="w3-large" style="margin-top:18px;">
-        <a href="mailto:Jfelixzavala10@gmail.com" title="Email Felix" class="w3-hover-opacity redorangetext" style="margin: 0 8px;">
-          <i class="fa fa-envelope w3-xlarge"></i>
-        </a>
-        <a href="https://www.linkedin.com/in/felix-zavala-8a8266231" target="_blank" title="LinkedIn" class="w3-hover-opacity redorangetext" style="margin: 0 8px;">
-          <i class="fa fa-linkedin w3-xlarge"></i>
-        </a>
-        <a href="https://github.com/JFELIXZAVALA" target="_blank" title="GitHub" class="w3-hover-opacity redorangetext" style="margin: 0 8px;">
-          <i class="fa fa-github w3-xlarge"></i>
-        </a>
+        <a href="mailto:Jfelixzavala10@gmail.com" title="Email Felix" aria-label="Email Felix Zavala" class="w3-hover-opacity redorangetext" style="margin: 0 8px;"><i class="fa fa-envelope w3-xlarge"></i></a>
+        <a href="https://www.linkedin.com/in/felix-zavala-8a8266231" target="_blank" rel="noopener" title="LinkedIn" aria-label="Felix Zavala on LinkedIn" class="w3-hover-opacity redorangetext" style="margin: 0 8px;"><i class="fa fa-linkedin w3-xlarge"></i></a>
+        <a href="https://github.com/JFELIXZAVALA" target="_blank" rel="noopener" title="GitHub" aria-label="Felix Zavala on GitHub" class="w3-hover-opacity redorangetext" style="margin: 0 8px;"><i class="fa fa-github w3-xlarge"></i></a>
       </div>
 
-      <!-- Primary Resume CTA -->
-      <a href="https://felixzavala.com/img/Felix%20Zavala%20Resume%202027.pdf" target="_blank" class="btn-primary-cta">
+      <a href="https://felixzavala.com/img/Felix%20Zavala%20Resume%202027.pdf" target="_blank" rel="noopener" class="btn-primary-cta">
         <i class="fa fa-download" style="margin-right:6px;"></i> Download Resume
       </a>
     </div>
 
-    <!-- Uniform Certifications Section -->
+    <!-- Certifications -->
     <div class="w3-container" style="margin-top:8px;">
       <p style="font-size:12px; text-transform:uppercase; letter-spacing:1px; color:var(--text-muted); font-weight:600; margin-bottom:10px;">Certifications</p>
 
-      <!-- Mailchimp Badge Card -->
       <div class="cert-card-neutral">
-        <img src="/img/Mailchimp Academy Foundations Certification Badge.png" alt="Mailchimp Certified" class="cert-badge-img">
+        <img src="https://felixzavala.com/img/Mailchimp%20Academy%20Foundations%20Certification%20Badge.png" alt="Mailchimp Certified" width="38" height="38" class="cert-badge-img">
         <div>
           <div style="font-weight:600; color:var(--text-primary); line-height:1.2;">Mailchimp Certified</div>
           <div style="font-size:11px; color:var(--text-muted); margin-top:2px;">Foundations Certification</div>
         </div>
       </div>
 
-      <!-- HubSpot Badge Card -->
-      <a href="https://app-na2.hubspot.com/academy/achievements/smrs4cf6/en/1/jose-zavala/digital-marketing-certified" target="_blank" title="Verify HubSpot Digital Marketing Certification" style="display:block;">
+      <a href="https://app-na2.hubspot.com/academy/achievements/smrs4cf6/en/1/jose-zavala/digital-marketing-certified" target="_blank" rel="noopener" title="Verify HubSpot Digital Marketing Certification" style="display:block;">
         <div class="cert-card-neutral">
-          <img src="https://hubspot-credentials-na1.s3.amazonaws.com/prod/badges/user/81358e2c1b344ad091914694361ff664.png" alt="HubSpot Digital Marketing Certified" class="cert-badge-img">
+          <img src="https://hubspot-credentials-na1.s3.amazonaws.com/prod/badges/user/81358e2c1b344ad091914694361ff664.png" alt="HubSpot Digital Marketing Certified" width="38" height="38" class="cert-badge-img">
           <div>
             <div style="font-weight:600; color:var(--text-primary); line-height:1.2;">HubSpot Academy</div>
             <div style="font-size:11px; color:var(--text-muted); margin-top:2px;">Digital Marketing Certified</div>
           </div>
         </div>
       </a>
+
+      <a href="https://www.freecodecamp.org/certification/fcc871de490-2dda-4549-a424-d13b96a221d5/responsive-web-design" target="_blank" rel="noopener" title="Verify freeCodeCamp Responsive Web Design Certification" style="display:block;">
+        <div class="cert-card-neutral">
+          <div class="cert-badge-img" style="width:38px; height:38px; display:flex; align-items:center; justify-content:center; background:var(--bg-pill, #262930); border-radius:6px; color:var(--text-primary, #f3f4f6); flex-shrink:0;" aria-hidden="true">
+            <i class="fa fa-free-code-camp w3-large"></i>
+          </div>
+          <div>
+            <div style="font-weight:600; color:var(--text-primary); line-height:1.2;">freeCodeCamp</div>
+            <div style="font-size:11px; color:var(--text-muted); margin-top:2px;">Responsive Web Design</div>
+          </div>
+        </div>
+      </a>
     </div>
 
-    <!-- Sidebar Quick Navigation -->
+    <!-- Sidebar Navigation -->
     <div class="w3-bar-block w3-container" style="margin-top:16px; border-top:1px solid var(--border-subtle); padding-top:14px;">
       <a href="https://felixzavala.com/#about" onclick="w3_close()" class="w3-bar-item w3-button w3-round greyertext" style="padding:8px 12px;">About Me</a>
       <a href="https://felixzavala.com/#skills" onclick="w3_close()" class="w3-bar-item w3-button w3-round greyertext" style="padding:8px 12px;">Core Stack</a>
@@ -88,17 +90,17 @@
     </div>
   </nav>
 
-  <!-- Overlay effect when opening sidebar on small screens -->
+  <!-- Mobile Overlay -->
   <div class="w3-overlay w3-hide-large w3-animate-opacity" onclick="w3_close()" style="cursor:pointer" title="Close side menu" id="myOverlay"></div>
 
   <!-- !PAGE CONTENT! -->
-  <div class="w3-main" style="margin-left:300px; padding: 0 24px;">
+  <main class="w3-main" style="margin-left:300px; padding: 0 24px;">
 
     <!-- Mobile Top Bar -->
     <div class="w3-hide-large w3-padding-16" style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--border-subtle);">
-      <span class="w3-button w3-xlarge w3-hover-text-grey" onclick="w3_open()"><i class="fa fa-bars"></i></span>
+      <button type="button" class="w3-button w3-xlarge w3-hover-text-grey" onclick="w3_open()" aria-label="Open navigation menu"><i class="fa fa-bars"></i></button>
       <span class="name" style="font-size:20px;">Felix Zavala</span>
-      <img src="https://felixzavala.com/img/Gemini_Generated_Image_wqzkc9wqzkc9wqzk.png" alt="Felix Zavala" style="width:42px; height:42px; object-fit:cover;" class="avatar-ring">
+      <img src="https://felixzavala.com/img/b9e281d5-6c88-4cfb-b3a9-49b1577e0cb3.webp" alt="Felix Zavala" width="42" height="42" style="width:42px; height:42px; object-fit:cover;" class="avatar-ring">
     </div>
 
     <!-- BLOG ARTICLE CONTAINER -->
@@ -194,7 +196,7 @@
       <a href="https://felixzavala.com/" class="greyertext">© 2026 FelixZavala.com • Email Developer &amp; Digital Marketer</a>
     </footer>
 
-  </div>
+  </main>
 
   <script>
     function w3_open() {
