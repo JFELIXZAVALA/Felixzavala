@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en" style="scroll-behavior: smooth;">
+<head>
+  <title>The Future of Email and AI | Felix Zavala</title>
+  <link rel="icon" type="image/x-icon" href="https://felixzavala.com/img/fx_headshot_avatar.ico">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lobster">
+  <link rel="stylesheet" href="https://felixzavala.com/css/style.css?v=3">
+  <script src="https://kit.fontawesome.com/2ad381089d.js" crossorigin="anonymous"></script>
+</head>
+
+<body class="greyer w3-content" style="max-width:1600px">
+
+  <!-- Sidebar / Menu (Matches Main Page) -->
+  <nav class="w3-sidebar w3-collapse charcoal w3-animate-left" style="z-index:3;width:300px;" id="mySidebar">
+    <div class="w3-container w3-padding-24 w3-center">
+      <a href="javascript:void(0)" onclick="w3_close()" class="w3-hide-large w3-right w3-xlarge w3-padding w3-hover-grey" title="Close menu">
+        <i class="fa fa-remove"></i>
+      </a>
+
+      <!-- Headshot -->
+      <a href="https://felixzavala.com/">
+        <img src="https://felixzavala.com/img/Gemini_Generated_Image_wqzkc9wqzkc9wqzk.png" alt="Felix Zavala" style="width:140px; height:140px; object-fit:cover;" class="avatar-ring">
+      </a>
+
+      <h1 class="name white" style="margin-top:16px; margin-bottom:2px;">Felix Zavala</h1>
+      <p class="role-subtitle">Email Developer &amp; Digital Marketer</p>
+
+      <!-- Availability Badge -->
+      <div class="status-badge">
+        <span class="status-dot"></span> Available for Hire
+      </div>
+
+      <!-- Social Icons -->
+      <div class="w3-large" style="margin-top:18px;">
+        <a href="mailto:Jfelixzavala10@gmail.com" title="Email Felix" class="w3-hover-opacity redorangetext" style="margin: 0 8px;">
+          <i class="fa fa-envelope w3-xlarge"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/felix-zavala-8a8266231" target="_blank" title="LinkedIn" class="w3-hover-opacity redorangetext" style="margin: 0 8px;">
+          <i class="fa fa-linkedin w3-xlarge"></i>
+        </a>
+        <a href="https://github.com/JFELIXZAVALA" target="_blank" title="GitHub" class="w3-hover-opacity redorangetext" style="margin: 0 8px;">
+          <i class="fa fa-github w3-xlarge"></i>
+        </a>
+      </div>
+
+      <!-- Primary Resume CTA -->
+      <a href="https://felixzavala.com/img/Felix%20Zavala%20Resume%202027.pdf" target="_blank" class="btn-primary-cta">
+        <i class="fa fa-download" style="margin-right:6px;"></i> Download Resume
+      </a>
+    </div>
+
+    <!-- Uniform Certifications Section -->
+    <div class="w3-container" style="margin-top:8px;">
+      <p style="font-size:12px; text-transform:uppercase; letter-spacing:1px; color:var(--text-muted); font-weight:600; margin-bottom:10px;">Certifications</p>
+
+      <!-- Mailchimp Badge Card -->
+      <div class="cert-card-neutral">
+        <img src="https://felixzavala.com/img/Mailchimp%20Academy%20Foundations%20Certification%20Badge.png" alt="Mailchimp Certified" class="cert-badge-img">
+        <div>
+          <div style="font-weight:600; color:var(--text-primary); line-height:1.2;">Mailchimp Certified</div>
+          <div style="font-size:11px; color:var(--text-muted); margin-top:2px;">Foundations Certification</div>
+        </div>
+      </div>
+
+      <!-- HubSpot Badge Card -->
+      <a href="https://app-na2.hubspot.com/academy/achievements/smrs4cf6/en/1/jose-zavala/digital-marketing-certified" target="_blank" title="Verify HubSpot Digital Marketing Certification" style="display:block;">
+        <div class="cert-card-neutral">
+          <img src="https://hubspot-credentials-na1.s3.amazonaws.com/prod/badges/user/81358e2c1b344ad091914694361ff664.png" alt="HubSpot Digital Marketing Certified" class="cert-badge-img">
+          <div>
+            <div style="font-weight:600; color:var(--text-primary); line-height:1.2;">HubSpot Academy</div>
+            <div style="font-size:11px; color:var(--text-muted); margin-top:2px;">Digital Marketing Certified</div>
+          </div>
+        </div>
+      </a>
+    </div>
+
+    <!-- Sidebar Quick Navigation -->
+    <div class="w3-bar-block w3-container" style="margin-top:16px; border-top:1px solid var(--border-subtle); padding-top:14px;">
+      <a href="https://felixzavala.com/#about" onclick="w3_close()" class="w3-bar-item w3-button w3-round greyertext" style="padding:8px 12px;">About Me</a>
+      <a href="https://felixzavala.com/#skills" onclick="w3_close()" class="w3-bar-item w3-button w3-round greyertext" style="padding:8px 12px;">Core Stack</a>
+      <a href="https://felixzavala.com/#emails" onclick="w3_close()" class="w3-bar-item w3-button w3-round greyertext" style="padding:8px 12px;">HTML Emails</a>
+      <a href="https://felixzavala.com/#webapps" onclick="w3_close()" class="w3-bar-item w3-button w3-round greyertext" style="padding:8px 12px;">Web Apps</a>
+      <a href="https://felixzavala.com/#blog" onclick="w3_close()" class="w3-bar-item w3-button w3-round white" style="padding:8px 12px; background-color:var(--bg-pill);">Blog Posts</a>
+    </div>
+  </nav>
+
+  <!-- Overlay effect when opening sidebar on small screens -->
+  <div class="w3-overlay w3-hide-large w3-animate-opacity" onclick="w3_close()" style="cursor:pointer" title="Close side menu" id="myOverlay"></div>
+
+  <!-- !PAGE CONTENT! -->
+  <div class="w3-main" style="margin-left:300px; padding: 0 24px;">
+
+    <!-- Mobile Top Bar -->
+    <div class="w3-hide-large w3-padding-16" style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--border-subtle);">
+      <span class="w3-button w3-xlarge w3-hover-text-grey" onclick="w3_open()"><i class="fa fa-bars"></i></span>
+      <span class="name" style="font-size:20px;">Felix Zavala</span>
+      <img src="https://felixzavala.com/img/Gemini_Generated_Image_wqzkc9wqzkc9wqzk.png" alt="Felix Zavala" style="width:42px; height:42px; object-fit:cover;" class="avatar-ring">
+    </div>
+
+    <!-- BLOG ARTICLE CONTAINER -->
+    <article style="padding-top:36px; max-width:860px;">
+      <div class="w3-container">
+
+        <!-- Back Breadcrumb -->
+        <div style="margin-bottom:20px;">
+          <a href="https://felixzavala.com/#blog" style="color:var(--accent-link); font-size:14px; font-weight:500; display:inline-flex; align-items:center; gap:6px;">
+            <i class="fa fa-arrow-left"></i> Back to Portfolio
+          </a>
+        </div>
+
+        <!-- Hero Image -->
+        <div style="border:1px solid var(--border-subtle); border-radius:10px; overflow:hidden; margin-bottom:28px; background-color:var(--bg-card);">
+          <img src="https://felixzavala.com/img/Gemini_Generated_Image_11b387fa336a83d5.jpeg" alt="The Future of Email and AI" style="width:100%; max-height:380px; object-fit:cover; display:block;">
+        </div>
+
+        <!-- Article Meta & Title -->
+        <span class="tech-tag" style="display:inline-block; margin-bottom:12px;">Email Strategy &amp; AI</span>
+        <h2 style="margin-top:0; margin-bottom:10px; line-height:1.25;">The Future of Email and AI</h2>
+        <p class="blogDate" style="margin-bottom:20px;">December 20, 2026 &bull; By Felix Zavala</p>
+
+        <div class="redorange" style="margin-bottom:28px;"></div>
+
+        <!-- Article Body -->
+        <div class="t18" style="color:var(--text-secondary);">
+          <p style="margin-bottom:20px;">
+            The future of email is 100% AI. I don't mean we are all going to be out of a job in the next year. But what I do mean is that it should already be part of your email building process. Whether it be for QA or faster email building.
+          </p>
+
+          <p style="margin-bottom:28px;">
+            A lot of people still think of AI in email as just a way to write subject lines. It can do way more than that, and the teams that start using it now are going to save themselves a ton of time.
+          </p>
+
+          <h3 style="font-size:22px; font-weight:600; color:var(--text-primary); margin-top:28px; margin-bottom:10px;">1. Faster Email Building</h3>
+          <p style="margin-bottom:24px;">
+            Building responsive HTML emails from scratch every single time takes work. AI can help speed up the repetitive stuff like generating table structures, cleaning up inline CSS, writing dark mode styles, or tweaking media queries. You still need to know what you are doing to make sure the code is solid, but it definitely gets you across the finish line faster.
+          </p>
+
+          <h3 style="font-size:22px; font-weight:600; color:var(--text-primary); margin-top:28px; margin-bottom:10px;">2. Better QA and Troubleshooting</h3>
+          <p style="margin-bottom:24px;">
+            Having a second set of eyes on your code before you even upload it to Litmus or Email on Acid is huge. You can drop your HTML in and quickly catch missing alt text, broken tags, contrast issues, or accessibility problems. It won't replace testing in real email clients, but it catches the easy mistakes early.
+          </p>
+
+          <h3 style="font-size:22px; font-weight:600; color:var(--text-primary); margin-top:28px; margin-bottom:10px;">3. Inboxes Are Changing Too</h3>
+          <p style="margin-bottom:24px;">
+            AI isn't just on the developer side anymore. Email apps like Gmail and Outlook are using AI to summarize emails for readers before they even scroll down. That means using live HTML text, clear headings, and simple layouts matters even more than before. If your whole email is just one big image, both people and AI tools are going to miss the message.
+          </p>
+
+          <h3 style="font-size:22px; font-weight:600; color:var(--text-primary); margin-top:28px; margin-bottom:10px;">4. You Still Need a Human Touch</h3>
+          <p style="margin-bottom:24px;">
+            At the end of the day, AI is just a tool. It doesn't always understand brand voice, and it can still mess up tricky Outlook rendering if you blindly copy and paste whatever it gives you. The real advantage comes from knowing how to use AI to move faster while still checking the final product yourself.
+          </p>
+
+          <!-- Highlighted Readiness Checklist Box -->
+          <div style="background-color:var(--bg-card); border:1px solid var(--border-subtle); border-left:4px solid var(--accent-primary); border-radius:8px; padding:20px 24px; margin:32px 0;">
+            <h3 style="font-size:20px; font-weight:600; color:var(--text-primary); margin-top:0; margin-bottom:10px;">Easy Ways to Start Using AI in Your Workflow</h3>
+            <p style="margin-top:0; margin-bottom:12px;">If you haven't worked AI into your email process yet, here are a few simple places to start:</p>
+            <ul style="margin:0; padding-left:22px; line-height:1.8;">
+              <li>Run your HTML through AI for a quick accessibility, contrast, and typo check before QA.</li>
+              <li>Use it to speed up repetitive table code, preheaders, and dark mode CSS updates.</li>
+              <li>Keep your important text as live HTML so both subscribers and inbox summaries can read it.</li>
+              <li>Always do your final checks in real clients like Outlook, Gmail, and iOS Mail before hitting send.</li>
+            </ul>
+          </div>
+
+          <h3 style="font-size:22px; font-weight:600; color:var(--text-primary); margin-top:28px; margin-bottom:10px;">Final Thoughts</h3>
+          <p style="margin-bottom:20px;">
+            You don't need to be worried about AI taking over email development overnight. Just start learning how to work with it now so you can build cleaner emails, catch bugs faster, and spend more time on the stuff that actually needs a human. (For Now)
+          </p>
+        </div>
+
+        <!-- Bottom Action Buttons -->
+        <div style="display:flex; flex-wrap:wrap; gap:12px; padding-top:20px; border-top:1px solid var(--border-subtle);">
+          <a href="mailto:Jfelixzavala10@gmail.com" class="btn-primary-cta" style="width:auto; margin-top:0; padding:10px 22px;">
+            <i class="fa fa-envelope" style="margin-right:6px;"></i> Message Me
+          </a>
+          <a href="https://felixzavala.com/" style="display:inline-flex; align-items:center; gap:6px; background-color:var(--bg-pill); color:var(--text-primary); border:1px solid var(--border-subtle); border-radius:6px; padding:10px 22px; font-size:14px; font-weight:600;">
+            <i class="fa fa-home"></i> Back to Home
+          </a>
+        </div>
+
+      </div>
+    </article>
+
+    <!-- Footer -->
+    <footer style="margin-top:80px; border-top:1px solid var(--border-subtle);" class="w3-center w3-padding-24 footertext">
+      <a href="https://felixzavala.com/" class="greyertext">© 2026 FelixZavala.com • Email Developer &amp; Digital Marketer</a>
+    </footer>
+
+  </div>
+
+  <script>
+    function w3_open() {
+      document.getElementById("mySidebar").style.display = "block";
+      document.getElementById("myOverlay").style.display = "block";
+    }
+
+    function w3_close() {
+      document.getElementById("mySidebar").style.display = "none";
+      document.getElementById("myOverlay").style.display = "none";
+    }
+  </script>
+
+</body>
+</html>
